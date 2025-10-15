@@ -1,0 +1,5416 @@
+"department"|"hired_date"|"id"|"count"
+Administration|2021-11-01|14|130
+Administration|2019-11-01|14|130
+Administration|2003-07-01|14|154
+Administration|2020-10-01|14|157
+Administration|2017-09-01|14|145
+Administration|1998-06-01|14|137
+Administration|2001-10-01|14|156
+Administration|2019-12-01|14|154
+Administration|2002-08-01|14|157
+Administration|2009-09-01|14|144
+Administration|2006-04-01|14|142
+Administration|1998-10-01|14|137
+Administration|2006-03-01|14|152
+Administration|2010-02-01|14|131
+Administration|2002-10-01|14|136
+Administration|2003-12-01|14|144
+Administration|2017-05-01|14|164
+Administration|2013-09-01|14|136
+Administration|2010-08-01|14|157
+Administration|2000-09-01|14|126
+Administration|2021-01-01|14|173
+Administration|2013-02-01|14|121
+Administration|2009-11-01|14|129
+Administration|1998-08-01|14|158
+Administration|2011-02-01|14|135
+Administration|2015-10-01|14|151
+Administration|2023-03-01|14|126
+Administration|1995-09-01|14|147
+Administration|2023-12-01|14|141
+Administration|1996-04-01|14|153
+Administration|2023-07-01|14|156
+Administration|2021-04-01|14|128
+Administration|2019-10-01|14|142
+Administration|1996-05-01|14|144
+Administration|2022-10-01|14|130
+Administration|2017-03-01|14|151
+Administration|2018-02-01|14|131
+Administration|2012-12-01|14|152
+Administration|2022-11-01|14|130
+Administration|2008-11-01|14|151
+Administration|2014-05-01|14|134
+Administration|2007-02-01|14|117
+Administration|2004-03-01|14|134
+Administration|2008-04-01|14|152
+Administration|2003-10-01|14|144
+Administration|2010-09-01|14|153
+Administration|2018-11-01|14|136
+Administration|2025-02-01|14|127
+Administration|2024-12-01|14|119
+Administration|2019-05-01|14|165
+Administration|2013-01-01|14|129
+Administration|2000-06-01|14|157
+Administration|2003-03-01|14|152
+Administration|2013-06-01|14|140
+Administration|2001-01-01|14|147
+Administration|2005-01-01|14|130
+Administration|2008-08-01|14|156
+Administration|2018-10-01|14|144
+Administration|2011-08-01|14|141
+Administration|2020-04-01|14|158
+Administration|2022-05-01|14|147
+Administration|2016-11-01|14|142
+Administration|2003-01-01|14|113
+Administration|2019-08-01|14|146
+Administration|1999-05-01|14|135
+Administration|2016-06-01|14|108
+Administration|2020-06-01|14|138
+Administration|1996-07-01|14|164
+Administration|2013-05-01|14|157
+Administration|1997-03-01|14|162
+Administration|2019-03-01|14|121
+Administration|2002-01-01|14|128
+Administration|2009-05-01|14|122
+Administration|2018-01-01|14|171
+Administration|2020-01-01|14|156
+Administration|2015-11-01|14|159
+Administration|2011-07-01|14|117
+Administration|2013-04-01|14|141
+Administration|2019-09-01|14|145
+Administration|2011-05-01|14|122
+Administration|2013-03-01|14|153
+Administration|2002-03-01|14|147
+Administration|2003-04-01|14|147
+Administration|1997-08-01|14|119
+Administration|1999-07-01|14|161
+Administration|1999-11-01|14|162
+Administration|2006-02-01|14|129
+Administration|2024-10-01|14|128
+Administration|2004-02-01|14|114
+Administration|2007-04-01|14|144
+Administration|2005-09-01|14|128
+Administration|2006-09-01|14|124
+Administration|2005-07-01|14|152
+Administration|2014-01-01|14|144
+Administration|1997-06-01|14|146
+Administration|1998-02-01|14|125
+Administration|2007-11-01|14|149
+Administration|2021-07-01|14|134
+Administration|1996-06-01|14|153
+Administration|2004-08-01|14|148
+Administration|1995-12-01|14|137
+Administration|1997-09-01|14|123
+Administration|2010-11-01|14|113
+Administration|2024-01-01|14|138
+Administration|2003-11-01|14|155
+Administration|2021-02-01|14|144
+Administration|2012-09-01|14|131
+Administration|2006-05-01|14|155
+Administration|2020-03-01|14|150
+Administration|1999-01-01|14|122
+Administration|2010-12-01|14|121
+Administration|2014-03-01|14|123
+Administration|2012-08-01|14|155
+Administration|2002-04-01|14|138
+Administration|2007-03-01|14|143
+Administration|2015-12-01|14|130
+Administration|2006-01-01|14|140
+Administration|2004-09-01|14|141
+Administration|2001-06-01|14|123
+Administration|2008-05-01|14|145
+Administration|2018-12-01|14|161
+Administration|1997-05-01|14|140
+Administration|2008-06-01|14|113
+Administration|2017-04-01|14|149
+Administration|2023-01-01|14|140
+Administration|1996-01-01|14|155
+Administration|2000-02-01|14|130
+Administration|1998-07-01|14|161
+Administration|2020-02-01|14|129
+Administration|2023-10-01|14|152
+Administration|2012-03-01|14|147
+Administration|1996-02-01|14|125
+Administration|2014-07-01|14|152
+Administration|2021-08-01|14|159
+Administration|2019-04-01|14|135
+Administration|2020-12-01|14|149
+Administration|2012-02-01|14|120
+Administration|2013-08-01|14|152
+Administration|2015-01-01|14|145
+Administration|2023-09-01|14|142
+Administration|2015-05-01|14|158
+Administration|2013-10-01|14|123
+Administration|1996-12-01|14|128
+Administration|2016-07-01|14|142
+Administration|2008-09-01|14|149
+Administration|2007-01-01|14|130
+Administration|2011-12-01|14|138
+Administration|2022-03-01|14|146
+Administration|2006-07-01|14|127
+Administration|1995-10-01|14|159
+Administration|2011-09-01|14|136
+Administration|2017-08-01|14|127
+Administration|2024-02-01|14|120
+Administration|2002-07-01|14|143
+Administration|1998-11-01|14|151
+Administration|1995-11-01|14|144
+Administration|2004-07-01|14|143
+Administration|2000-07-01|14|160
+Administration|1995-08-01|14|129
+Administration|1997-04-01|14|123
+Administration|2017-02-01|14|130
+Administration|2018-03-01|14|136
+Administration|2007-09-01|14|130
+Administration|2014-02-01|14|140
+Administration|2010-03-01|14|142
+Administration|1998-09-01|14|148
+Administration|2021-05-01|14|151
+Administration|1999-12-01|14|145
+Administration|2012-11-01|14|150
+Administration|2016-01-01|14|146
+Administration|2012-01-01|14|159
+Administration|2016-08-01|14|136
+Administration|2017-12-01|14|154
+Administration|2014-09-01|14|127
+Administration|2006-10-01|14|142
+Administration|2012-06-01|14|136
+Administration|2001-03-01|14|142
+Administration|2008-03-01|14|141
+Administration|2000-10-01|14|133
+Administration|2019-07-01|14|144
+Administration|2024-07-01|14|162
+Administration|2003-05-01|14|148
+Administration|2020-09-01|14|162
+Administration|2018-04-01|14|138
+Administration|2015-06-01|14|150
+Administration|2013-12-01|14|130
+Administration|2025-05-01|14|133
+Administration|1997-01-01|14|165
+Administration|2011-10-01|14|144
+Administration|2023-08-01|14|145
+Administration|2020-07-01|14|142
+Administration|2017-07-01|14|145
+Administration|2006-08-01|14|135
+Administration|2025-08-01|14|17
+Administration|1998-03-01|14|145
+Administration|2016-12-01|14|144
+Administration|2024-05-01|14|138
+Administration|2001-11-01|14|136
+Administration|2023-04-01|14|139
+Administration|2024-08-01|14|134
+Administration|2015-03-01|14|128
+Administration|2008-10-01|14|122
+Administration|2000-03-01|14|157
+Administration|1997-12-01|14|142
+Administration|2005-03-01|14|178
+Administration|2021-10-01|14|153
+Administration|2025-01-01|14|143
+Administration|2006-06-01|14|131
+Administration|2020-05-01|14|141
+Administration|2006-11-01|14|129
+Administration|2022-06-01|14|122
+Administration|2012-05-01|14|146
+Administration|2020-08-01|14|137
+Administration|2010-05-01|14|126
+Administration|2008-01-01|14|132
+Administration|2012-04-01|14|137
+Administration|2009-04-01|14|146
+Administration|1997-10-01|14|117
+Administration|2022-12-01|14|161
+Administration|2025-07-01|14|133
+Administration|2022-08-01|14|160
+Administration|2025-06-01|14|149
+Administration|2023-11-01|14|143
+Administration|2014-11-01|14|139
+Administration|2009-12-01|14|153
+Administration|2018-05-01|14|137
+Administration|2000-04-01|14|140
+Administration|2010-10-01|14|145
+Administration|1999-04-01|14|139
+Administration|2014-08-01|14|140
+Administration|2014-10-01|14|130
+Administration|2009-08-01|14|142
+Administration|2002-06-01|14|136
+Administration|2018-09-01|14|158
+Administration|2022-09-01|14|134
+Administration|1996-09-01|14|136
+Administration|2005-05-01|14|144
+Administration|1998-12-01|14|159
+Administration|1999-08-01|14|158
+Administration|2004-05-01|14|158
+Administration|2021-12-01|14|139
+Administration|2001-12-01|14|124
+Administration|2012-07-01|14|145
+Administration|2015-04-01|14|151
+Administration|2024-09-01|14|120
+Administration|1998-05-01|14|158
+Administration|2014-12-01|14|148
+Administration|2004-11-01|14|140
+Administration|2025-04-01|14|140
+Administration|2020-11-01|14|131
+Administration|2008-02-01|14|111
+Administration|2017-11-01|14|131
+Administration|2016-05-01|14|148
+Administration|2003-06-01|14|122
+Administration|2010-04-01|14|131
+Administration|2003-08-01|14|135
+Administration|2023-06-01|14|121
+Administration|2013-07-01|14|123
+Administration|1996-11-01|14|126
+Administration|1999-02-01|14|146
+Administration|1999-10-01|14|127
+Administration|2018-07-01|14|133
+Administration|2005-11-01|14|152
+Administration|2004-12-01|14|148
+Administration|2002-09-01|14|130
+Administration|2021-06-01|14|123
+Administration|2001-04-01|14|131
+Administration|2001-02-01|14|133
+Administration|2003-02-01|14|134
+Administration|2002-05-01|14|144
+Administration|2022-07-01|14|135
+Administration|2000-05-01|14|144
+Administration|2000-01-01|14|129
+Administration|2018-08-01|14|159
+Administration|2019-06-01|14|143
+Administration|2004-06-01|14|116
+Administration|2024-04-01|14|131
+Administration|2022-02-01|14|129
+Administration|2007-07-01|14|168
+Administration|2024-03-01|14|126
+Administration|2007-10-01|14|150
+Administration|2017-06-01|14|143
+Administration|2011-04-01|14|144
+Administration|1996-10-01|14|143
+Administration|1997-02-01|14|141
+Administration|2011-11-01|14|141
+Administration|2015-08-01|14|130
+Administration|1997-11-01|14|160
+Administration|2009-02-01|14|132
+Administration|2019-02-01|14|128
+Administration|2015-09-01|14|142
+Administration|2016-09-01|14|149
+Administration|2009-10-01|14|150
+Administration|2011-01-01|14|143
+Administration|2002-02-01|14|141
+Administration|2005-12-01|14|160
+Administration|2016-02-01|14|123
+Administration|2010-07-01|14|143
+Administration|2009-01-01|14|135
+Administration|2002-12-01|14|125
+Administration|2001-05-01|14|139
+Administration|2013-11-01|14|143
+Administration|2014-06-01|14|129
+Administration|2015-02-01|14|136
+Administration|2012-10-01|14|148
+Administration|2017-10-01|14|155
+Administration|2009-07-01|14|150
+Administration|2010-01-01|14|157
+Administration|2000-11-01|14|137
+Administration|1996-03-01|14|150
+Administration|2006-12-01|14|149
+Administration|2015-07-01|14|151
+Administration|2000-08-01|14|132
+Administration|2019-01-01|14|146
+Administration|1996-08-01|14|125
+Administration|2007-08-01|14|150
+Administration|2007-05-01|14|173
+Administration|2023-05-01|14|147
+Administration|2023-02-01|14|133
+Administration|2014-04-01|14|138
+Administration|2001-07-01|14|143
+Administration|1999-03-01|14|137
+Administration|2022-04-01|14|139
+Administration|2005-02-01|14|125
+Administration|2004-04-01|14|128
+Administration|2011-03-01|14|153
+Administration|2004-01-01|14|145
+Administration|2009-03-01|14|137
+Administration|2016-03-01|14|149
+Administration|2001-08-01|14|162
+Administration|2022-01-01|14|135
+Administration|2021-09-01|14|154
+Administration|2021-03-01|14|132
+Administration|2003-09-01|14|126
+Administration|2000-12-01|14|132
+Administration|2002-11-01|14|134
+Administration|2025-03-01|14|150
+Administration|2024-06-01|14|129
+Administration|2008-12-01|14|142
+Administration|2005-08-01|14|144
+Administration|1999-09-01|14|155
+Administration|2016-04-01|14|135
+Administration|2024-11-01|14|150
+Administration|1999-06-01|14|160
+Administration|2007-12-01|14|156
+Administration|2011-06-01|14|121
+Administration|2005-04-01|14|146
+Administration|1997-07-01|14|147
+Administration|2009-06-01|14|158
+Administration|1998-04-01|14|144
+Administration|2005-06-01|14|118
+Administration|2001-09-01|14|110
+Administration|1998-01-01|14|135
+Administration|2010-06-01|14|139
+Administration|2016-10-01|14|146
+Administration|2005-10-01|14|149
+Administration|2018-06-01|14|128
+Administration|2008-07-01|14|127
+Administration|2004-10-01|14|158
+Administration|2017-01-01|14|145
+Administration|2007-06-01|14|123
+Customer Service|2001-01-01|8|149
+Customer Service|2000-08-01|8|154
+Customer Service|2024-04-01|8|127
+Customer Service|2001-12-01|8|137
+Customer Service|1997-10-01|8|127
+Customer Service|2005-01-01|8|130
+Customer Service|2014-04-01|8|136
+Customer Service|2021-09-01|8|129
+Customer Service|1995-09-01|8|151
+Customer Service|2016-04-01|8|156
+Customer Service|2021-07-01|8|154
+Customer Service|1997-01-01|8|152
+Customer Service|2020-05-01|8|151
+Customer Service|2008-04-01|8|144
+Customer Service|2025-01-01|8|154
+Customer Service|2016-12-01|8|140
+Customer Service|2013-05-01|8|170
+Customer Service|2021-12-01|8|154
+Customer Service|2021-06-01|8|166
+Customer Service|2019-10-01|8|137
+Customer Service|2015-06-01|8|130
+Customer Service|2021-03-01|8|141
+Customer Service|2005-05-01|8|150
+Customer Service|2011-01-01|8|162
+Customer Service|2018-05-01|8|157
+Customer Service|2012-12-01|8|136
+Customer Service|2011-12-01|8|135
+Customer Service|2009-01-01|8|146
+Customer Service|1998-05-01|8|151
+Customer Service|1996-02-01|8|127
+Customer Service|2004-08-01|8|123
+Customer Service|2018-12-01|8|138
+Customer Service|2010-03-01|8|153
+Customer Service|1999-03-01|8|138
+Customer Service|2017-06-01|8|141
+Customer Service|2000-07-01|8|160
+Customer Service|2000-05-01|8|154
+Customer Service|2019-02-01|8|131
+Customer Service|2001-10-01|8|137
+Customer Service|2011-05-01|8|135
+Customer Service|2009-04-01|8|160
+Customer Service|2004-01-01|8|126
+Customer Service|1996-11-01|8|133
+Customer Service|2002-08-01|8|143
+Customer Service|1996-06-01|8|151
+Customer Service|1999-01-01|8|140
+Customer Service|1999-05-01|8|145
+Customer Service|2007-10-01|8|170
+Customer Service|2024-09-01|8|128
+Customer Service|2009-06-01|8|142
+Customer Service|2001-07-01|8|146
+Customer Service|2010-08-01|8|135
+Customer Service|2004-05-01|8|136
+Customer Service|2005-04-01|8|135
+Customer Service|1999-12-01|8|117
+Customer Service|1999-07-01|8|147
+Customer Service|2015-10-01|8|155
+Customer Service|2014-01-01|8|151
+Customer Service|2018-04-01|8|126
+Customer Service|2013-07-01|8|142
+Customer Service|2013-10-01|8|139
+Customer Service|2001-05-01|8|142
+Customer Service|2009-08-01|8|141
+Customer Service|2013-02-01|8|116
+Customer Service|2000-03-01|8|140
+Customer Service|1998-01-01|8|130
+Customer Service|2004-02-01|8|133
+Customer Service|2017-10-01|8|152
+Customer Service|2009-12-01|8|145
+Customer Service|1997-04-01|8|157
+Customer Service|2023-07-01|8|125
+Customer Service|2005-11-01|8|139
+Customer Service|2011-04-01|8|163
+Customer Service|2020-12-01|8|151
+Customer Service|2002-06-01|8|136
+Customer Service|2015-09-01|8|135
+Customer Service|2008-02-01|8|134
+Customer Service|2001-06-01|8|134
+Customer Service|1996-08-01|8|133
+Customer Service|1996-07-01|8|144
+Customer Service|2015-11-01|8|158
+Customer Service|2018-03-01|8|146
+Customer Service|2009-05-01|8|125
+Customer Service|2006-01-01|8|137
+Customer Service|2023-06-01|8|143
+Customer Service|2022-02-01|8|132
+Customer Service|2010-02-01|8|135
+Customer Service|2013-01-01|8|146
+Customer Service|1999-09-01|8|120
+Customer Service|2020-04-01|8|135
+Customer Service|2019-11-01|8|142
+Customer Service|2008-09-01|8|145
+Customer Service|1997-07-01|8|146
+Customer Service|2021-10-01|8|132
+Customer Service|2009-03-01|8|151
+Customer Service|2000-04-01|8|135
+Customer Service|1996-05-01|8|143
+Customer Service|2010-04-01|8|155
+Customer Service|2020-08-01|8|139
+Customer Service|1997-03-01|8|143
+Customer Service|2000-09-01|8|153
+Customer Service|2011-10-01|8|145
+Customer Service|2008-10-01|8|133
+Customer Service|2017-07-01|8|130
+Customer Service|2022-01-01|8|151
+Customer Service|2016-02-01|8|142
+Customer Service|2003-03-01|8|140
+Customer Service|2002-12-01|8|141
+Customer Service|2025-07-01|8|143
+Customer Service|2007-07-01|8|131
+Customer Service|2012-05-01|8|159
+Customer Service|1997-05-01|8|144
+Customer Service|2011-02-01|8|117
+Customer Service|2006-10-01|8|146
+Customer Service|2011-08-01|8|164
+Customer Service|2010-09-01|8|123
+Customer Service|2017-01-01|8|136
+Customer Service|2007-08-01|8|137
+Customer Service|2011-07-01|8|142
+Customer Service|2020-01-01|8|140
+Customer Service|2024-07-01|8|156
+Customer Service|2003-08-01|8|138
+Customer Service|2021-05-01|8|148
+Customer Service|2005-10-01|8|157
+Customer Service|1997-09-01|8|138
+Customer Service|2015-04-01|8|147
+Customer Service|2015-02-01|8|118
+Customer Service|2018-06-01|8|152
+Customer Service|1995-11-01|8|140
+Customer Service|2015-03-01|8|141
+Customer Service|2020-07-01|8|166
+Customer Service|2014-11-01|8|145
+Customer Service|2021-11-01|8|162
+Customer Service|2022-06-01|8|144
+Customer Service|2003-04-01|8|121
+Customer Service|2004-11-01|8|132
+Customer Service|2001-02-01|8|125
+Customer Service|1998-11-01|8|131
+Customer Service|2025-04-01|8|133
+Customer Service|2004-10-01|8|150
+Customer Service|2006-12-01|8|153
+Customer Service|2003-05-01|8|140
+Customer Service|2017-11-01|8|141
+Customer Service|2025-08-01|8|8
+Customer Service|2002-10-01|8|135
+Customer Service|2014-09-01|8|135
+Customer Service|2023-04-01|8|149
+Customer Service|1999-06-01|8|130
+Customer Service|1995-10-01|8|141
+Customer Service|2008-03-01|8|166
+Customer Service|2014-12-01|8|143
+Customer Service|2008-01-01|8|122
+Customer Service|2007-06-01|8|148
+Customer Service|2024-12-01|8|142
+Customer Service|2002-07-01|8|155
+Customer Service|2017-04-01|8|143
+Customer Service|2009-11-01|8|132
+Customer Service|1997-02-01|8|127
+Customer Service|2024-02-01|8|130
+Customer Service|2016-03-01|8|168
+Customer Service|2013-11-01|8|127
+Customer Service|2019-09-01|8|142
+Customer Service|2022-11-01|8|151
+Customer Service|2002-09-01|8|134
+Customer Service|2003-02-01|8|120
+Customer Service|2014-03-01|8|155
+Customer Service|1995-08-01|8|123
+Customer Service|2004-12-01|8|127
+Customer Service|2025-02-01|8|144
+Customer Service|2001-09-01|8|153
+Customer Service|2022-04-01|8|119
+Customer Service|2016-07-01|8|135
+Customer Service|2022-07-01|8|136
+Customer Service|1995-12-01|8|135
+Customer Service|2008-05-01|8|145
+Customer Service|2010-06-01|8|154
+Customer Service|2007-05-01|8|152
+Customer Service|2014-05-01|8|148
+Customer Service|2006-02-01|8|134
+Customer Service|2022-09-01|8|150
+Customer Service|1998-09-01|8|149
+Customer Service|2014-08-01|8|168
+Customer Service|1998-07-01|8|164
+Customer Service|2015-12-01|8|139
+Customer Service|2001-11-01|8|133
+Customer Service|2014-07-01|8|167
+Customer Service|2002-02-01|8|128
+Customer Service|2004-04-01|8|130
+Customer Service|2009-10-01|8|162
+Customer Service|2023-09-01|8|129
+Customer Service|1998-08-01|8|127
+Customer Service|2012-01-01|8|171
+Customer Service|2011-09-01|8|118
+Customer Service|2022-08-01|8|138
+Customer Service|2013-12-01|8|163
+Customer Service|2007-09-01|8|135
+Customer Service|2008-11-01|8|118
+Customer Service|2020-02-01|8|123
+Customer Service|2002-11-01|8|127
+Customer Service|2006-04-01|8|153
+Customer Service|2013-09-01|8|151
+Customer Service|2011-11-01|8|129
+Customer Service|2008-08-01|8|152
+Customer Service|2019-12-01|8|157
+Customer Service|2001-03-01|8|159
+Customer Service|2012-03-01|8|162
+Customer Service|2006-09-01|8|128
+Customer Service|2016-06-01|8|127
+Customer Service|1998-04-01|8|136
+Customer Service|2011-06-01|8|133
+Customer Service|2021-01-01|8|142
+Customer Service|2020-09-01|8|128
+Customer Service|1999-02-01|8|129
+Customer Service|2003-01-01|8|167
+Customer Service|2022-03-01|8|157
+Customer Service|2020-06-01|8|143
+Customer Service|2019-07-01|8|143
+Customer Service|2007-12-01|8|137
+Customer Service|2015-05-01|8|164
+Customer Service|2022-10-01|8|139
+Customer Service|2005-12-01|8|151
+Customer Service|2006-03-01|8|140
+Customer Service|2011-03-01|8|155
+Customer Service|2003-10-01|8|128
+Customer Service|1998-03-01|8|136
+Customer Service|1996-01-01|8|160
+Customer Service|2000-12-01|8|138
+Customer Service|2019-06-01|8|146
+Customer Service|2017-08-01|8|159
+Customer Service|2004-06-01|8|132
+Customer Service|1999-04-01|8|132
+Customer Service|2002-01-01|8|163
+Customer Service|2025-03-01|8|148
+Customer Service|2008-07-01|8|157
+Customer Service|2017-12-01|8|159
+Customer Service|2018-08-01|8|141
+Customer Service|2005-06-01|8|121
+Customer Service|2016-08-01|8|148
+Customer Service|2007-04-01|8|140
+Customer Service|2007-11-01|8|158
+Customer Service|2012-08-01|8|134
+Customer Service|2023-11-01|8|128
+Customer Service|2020-11-01|8|145
+Customer Service|2018-09-01|8|160
+Customer Service|2000-01-01|8|148
+Customer Service|2024-06-01|8|147
+Customer Service|2023-05-01|8|156
+Customer Service|2016-01-01|8|146
+Customer Service|2016-10-01|8|142
+Customer Service|1998-02-01|8|150
+Customer Service|2007-01-01|8|164
+Customer Service|2009-07-01|8|145
+Customer Service|2020-10-01|8|130
+Customer Service|2014-10-01|8|147
+Customer Service|2002-05-01|8|136
+Customer Service|2023-10-01|8|142
+Customer Service|2009-02-01|8|153
+Customer Service|2024-05-01|8|148
+Customer Service|2015-01-01|8|140
+Customer Service|2000-11-01|8|127
+Customer Service|1996-10-01|8|142
+Customer Service|1996-03-01|8|126
+Customer Service|2018-11-01|8|117
+Customer Service|2010-12-01|8|144
+Customer Service|1999-10-01|8|154
+Customer Service|2007-02-01|8|134
+Customer Service|1999-11-01|8|149
+Customer Service|2024-10-01|8|136
+Customer Service|2012-07-01|8|156
+Customer Service|1997-12-01|8|143
+Customer Service|2003-06-01|8|134
+Customer Service|2017-05-01|8|119
+Customer Service|2023-12-01|8|142
+Customer Service|2025-05-01|8|147
+Customer Service|2004-09-01|8|133
+Customer Service|2005-07-01|8|154
+Customer Service|2024-11-01|8|133
+Customer Service|2000-06-01|8|150
+Customer Service|2003-12-01|8|137
+Customer Service|2003-09-01|8|137
+Customer Service|2016-09-01|8|145
+Customer Service|2024-08-01|8|173
+Customer Service|2013-04-01|8|164
+Customer Service|2013-08-01|8|161
+Customer Service|2019-03-01|8|144
+Customer Service|2018-01-01|8|145
+Customer Service|2005-09-01|8|128
+Customer Service|1998-10-01|8|147
+Customer Service|2006-05-01|8|125
+Customer Service|2023-01-01|8|134
+Customer Service|2022-12-01|8|159
+Customer Service|2000-02-01|8|145
+Customer Service|2019-05-01|8|138
+Customer Service|2006-06-01|8|136
+Customer Service|2010-07-01|8|133
+Customer Service|2010-01-01|8|145
+Customer Service|2002-03-01|8|144
+Customer Service|2019-04-01|8|144
+Customer Service|1999-08-01|8|152
+Customer Service|2023-03-01|8|174
+Customer Service|2018-02-01|8|127
+Customer Service|2021-04-01|8|148
+Customer Service|2014-02-01|8|122
+Customer Service|2000-10-01|8|134
+Customer Service|2012-09-01|8|121
+Customer Service|2004-07-01|8|128
+Customer Service|2012-10-01|8|135
+Customer Service|1997-08-01|8|155
+Customer Service|2025-06-01|8|143
+Customer Service|2001-08-01|8|146
+Customer Service|2021-08-01|8|157
+Customer Service|2007-03-01|8|155
+Customer Service|1996-12-01|8|137
+Customer Service|1996-09-01|8|115
+Customer Service|2001-04-01|8|139
+Customer Service|2023-02-01|8|124
+Customer Service|2017-03-01|8|136
+Customer Service|2002-04-01|8|144
+Customer Service|2018-07-01|8|134
+Customer Service|2016-11-01|8|128
+Customer Service|2013-03-01|8|151
+Customer Service|2005-08-01|8|139
+Customer Service|2019-08-01|8|139
+Customer Service|2010-11-01|8|145
+Customer Service|2024-03-01|8|141
+Customer Service|2023-08-01|8|144
+Customer Service|2020-03-01|8|153
+Customer Service|2008-12-01|8|136
+Customer Service|2010-10-01|8|167
+Customer Service|1997-11-01|8|140
+Customer Service|2012-04-01|8|146
+Customer Service|2015-07-01|8|143
+Customer Service|2004-03-01|8|132
+Customer Service|2012-02-01|8|127
+Customer Service|2010-05-01|8|150
+Customer Service|2012-06-01|8|142
+Customer Service|2006-11-01|8|137
+Customer Service|2017-02-01|8|127
+Customer Service|2015-08-01|8|124
+Customer Service|2008-06-01|8|143
+Customer Service|2013-06-01|8|134
+Customer Service|1996-04-01|8|146
+Customer Service|2021-02-01|8|127
+Customer Service|2009-09-01|8|133
+Customer Service|2003-07-01|8|153
+Customer Service|2005-02-01|8|111
+Customer Service|2018-10-01|8|152
+Customer Service|2012-11-01|8|140
+Customer Service|2017-09-01|8|130
+Customer Service|1997-06-01|8|160
+Customer Service|2019-01-01|8|134
+Customer Service|1998-06-01|8|138
+Customer Service|2024-01-01|8|123
+Customer Service|2005-03-01|8|144
+Customer Service|1998-12-01|8|145
+Customer Service|2016-05-01|8|141
+Customer Service|2006-08-01|8|162
+Customer Service|2006-07-01|8|126
+Customer Service|2022-05-01|8|137
+Customer Service|2003-11-01|8|129
+Customer Service|2014-06-01|8|110
+Design|2010-12-01|12|147
+Design|2001-05-01|12|125
+Design|2012-01-01|12|138
+Design|2004-10-01|12|145
+Design|2021-03-01|12|142
+Design|2005-03-01|12|150
+Design|1997-06-01|12|159
+Design|1997-05-01|12|169
+Design|2022-03-01|12|156
+Design|2016-10-01|12|154
+Design|2025-03-01|12|150
+Design|2016-11-01|12|126
+Design|2003-07-01|12|158
+Design|2023-02-01|12|140
+Design|2010-01-01|12|133
+Design|2025-02-01|12|116
+Design|1995-09-01|12|132
+Design|2007-01-01|12|148
+Design|2022-05-01|12|140
+Design|2010-09-01|12|132
+Design|1998-02-01|12|148
+Design|2020-09-01|12|145
+Design|1999-09-01|12|146
+Design|2008-01-01|12|165
+Design|2025-05-01|12|141
+Design|2002-10-01|12|154
+Design|2010-04-01|12|160
+Design|2020-01-01|12|129
+Design|2000-02-01|12|122
+Design|1998-06-01|12|156
+Design|2025-01-01|12|138
+Design|2016-01-01|12|120
+Design|2016-08-01|12|139
+Design|2014-03-01|12|152
+Design|1996-01-01|12|142
+Design|2011-10-01|12|161
+Design|1996-02-01|12|162
+Design|2023-07-01|12|131
+Design|2005-12-01|12|151
+Design|2010-10-01|12|166
+Design|2018-06-01|12|137
+Design|2000-10-01|12|146
+Design|2019-02-01|12|120
+Design|2014-06-01|12|156
+Design|2004-08-01|12|140
+Design|2003-05-01|12|155
+Design|2014-07-01|12|133
+Design|2017-11-01|12|157
+Design|2011-09-01|12|113
+Design|2001-10-01|12|129
+Design|2003-10-01|12|155
+Design|2002-05-01|12|127
+Design|2006-12-01|12|142
+Design|2014-01-01|12|139
+Design|2012-03-01|12|155
+Design|2005-04-01|12|133
+Design|2013-04-01|12|152
+Design|2005-02-01|12|138
+Design|1998-03-01|12|134
+Design|1999-04-01|12|143
+Design|2023-05-01|12|159
+Design|2005-10-01|12|140
+Design|2000-06-01|12|146
+Design|2012-07-01|12|134
+Design|2003-08-01|12|138
+Design|2004-12-01|12|140
+Design|2017-10-01|12|153
+Design|2020-05-01|12|153
+Design|2007-09-01|12|147
+Design|2025-04-01|12|144
+Design|2012-02-01|12|137
+Design|2010-05-01|12|122
+Design|2009-10-01|12|158
+Design|1997-09-01|12|143
+Design|2013-02-01|12|136
+Design|2015-07-01|12|142
+Design|2002-01-01|12|150
+Design|2018-04-01|12|117
+Design|2011-03-01|12|126
+Design|2013-05-01|12|131
+Design|2010-07-01|12|157
+Design|1998-10-01|12|140
+Design|1997-07-01|12|147
+Design|2018-09-01|12|144
+Design|2013-06-01|12|137
+Design|1999-08-01|12|147
+Design|2021-12-01|12|169
+Design|2024-03-01|12|139
+Design|1998-04-01|12|149
+Design|2014-08-01|12|125
+Design|2002-06-01|12|139
+Design|1997-11-01|12|137
+Design|2015-08-01|12|156
+Design|2007-04-01|12|158
+Design|1997-10-01|12|133
+Design|2015-03-01|12|155
+Design|2001-07-01|12|156
+Design|2007-08-01|12|123
+Design|2000-09-01|12|130
+Design|2017-09-01|12|141
+Design|2009-11-01|12|135
+Design|2021-11-01|12|141
+Design|2005-08-01|12|140
+Design|2013-10-01|12|160
+Design|2005-05-01|12|137
+Design|1996-07-01|12|149
+Design|2007-03-01|12|159
+Design|2003-11-01|12|126
+Design|2013-08-01|12|135
+Design|2018-12-01|12|149
+Design|2011-02-01|12|155
+Design|2019-08-01|12|164
+Design|2022-09-01|12|149
+Design|2014-04-01|12|134
+Design|2002-07-01|12|131
+Design|2022-10-01|12|128
+Design|2006-04-01|12|152
+Design|2004-03-01|12|138
+Design|2020-08-01|12|135
+Design|1999-06-01|12|140
+Design|2024-07-01|12|135
+Design|2022-11-01|12|113
+Design|2000-11-01|12|134
+Design|1998-11-01|12|141
+Design|1996-03-01|12|151
+Design|2016-04-01|12|132
+Design|2019-11-01|12|124
+Design|2019-07-01|12|137
+Design|2025-08-01|12|10
+Design|2001-02-01|12|123
+Design|2021-01-01|12|152
+Design|2015-12-01|12|135
+Design|2017-04-01|12|138
+Design|2001-12-01|12|126
+Design|2021-07-01|12|152
+Design|2024-06-01|12|129
+Design|2010-06-01|12|151
+Design|2014-12-01|12|137
+Design|2003-01-01|12|140
+Design|2023-08-01|12|133
+Design|1995-10-01|12|144
+Design|1999-05-01|12|167
+Design|2015-02-01|12|100
+Design|2004-11-01|12|141
+Design|1995-11-01|12|158
+Design|2023-09-01|12|165
+Design|2001-01-01|12|157
+Design|2020-11-01|12|134
+Design|2009-02-01|12|140
+Design|1998-05-01|12|128
+Design|2019-06-01|12|136
+Design|2002-02-01|12|135
+Design|2013-09-01|12|142
+Design|2024-09-01|12|159
+Design|2003-04-01|12|143
+Design|2021-09-01|12|143
+Design|2009-09-01|12|147
+Design|2022-08-01|12|134
+Design|2006-09-01|12|130
+Design|1999-12-01|12|185
+Design|2008-03-01|12|138
+Design|2021-10-01|12|130
+Design|2016-12-01|12|143
+Design|2016-05-01|12|148
+Design|2001-09-01|12|163
+Design|2002-09-01|12|122
+Design|1996-08-01|12|145
+Design|2009-06-01|12|150
+Design|2015-06-01|12|124
+Design|2009-12-01|12|127
+Design|2006-07-01|12|142
+Design|2016-07-01|12|174
+Design|2015-05-01|12|145
+Design|2019-12-01|12|159
+Design|2000-07-01|12|148
+Design|1997-03-01|12|144
+Design|1996-12-01|12|145
+Design|2022-06-01|12|170
+Design|2003-09-01|12|155
+Design|2025-07-01|12|140
+Design|2011-11-01|12|142
+Design|2020-04-01|12|149
+Design|2014-10-01|12|142
+Design|2001-04-01|12|132
+Design|2007-05-01|12|136
+Design|2000-01-01|12|137
+Design|2021-08-01|12|178
+Design|2008-12-01|12|148
+Design|2017-03-01|12|148
+Design|2007-11-01|12|123
+Design|2020-03-01|12|167
+Design|2012-12-01|12|150
+Design|2019-01-01|12|131
+Design|2005-11-01|12|115
+Design|2005-06-01|12|129
+Design|2012-04-01|12|122
+Design|2012-11-01|12|131
+Design|2004-05-01|12|139
+Design|2003-02-01|12|138
+Design|2024-11-01|12|159
+Design|2000-12-01|12|146
+Design|2015-01-01|12|176
+Design|2022-02-01|12|137
+Design|1996-09-01|12|135
+Design|2011-01-01|12|148
+Design|2022-07-01|12|172
+Design|1999-10-01|12|136
+Design|2008-09-01|12|133
+Design|2018-03-01|12|142
+Design|2004-01-01|12|144
+Design|2001-11-01|12|145
+Design|2012-08-01|12|150
+Design|2009-07-01|12|135
+Design|1998-08-01|12|121
+Design|2020-06-01|12|144
+Design|2022-01-01|12|156
+Design|2012-05-01|12|143
+Design|2022-04-01|12|121
+Design|2014-11-01|12|164
+Design|2005-07-01|12|147
+Design|2006-06-01|12|128
+Design|1997-01-01|12|137
+Design|2007-07-01|12|148
+Design|2002-04-01|12|167
+Design|2011-06-01|12|139
+Design|2018-05-01|12|156
+Design|2024-04-01|12|162
+Design|2011-07-01|12|145
+Design|1995-08-01|12|127
+Design|2002-11-01|12|140
+Design|2002-03-01|12|141
+Design|1998-12-01|12|132
+Design|2008-05-01|12|161
+Design|2005-01-01|12|133
+Design|2006-02-01|12|140
+Design|2020-12-01|12|141
+Design|2024-12-01|12|142
+Design|2021-02-01|12|148
+Design|2024-05-01|12|143
+Design|2014-09-01|12|115
+Design|2004-06-01|12|153
+Design|1998-01-01|12|122
+Design|2012-06-01|12|140
+Design|2016-06-01|12|137
+Design|1996-05-01|12|117
+Design|2006-08-01|12|130
+Design|1998-09-01|12|143
+Design|2017-05-01|12|154
+Design|2007-10-01|12|154
+Design|2003-12-01|12|139
+Design|2008-08-01|12|143
+Design|2020-02-01|12|149
+Design|2011-04-01|12|143
+Design|2003-06-01|12|161
+Design|2018-02-01|12|111
+Design|2008-11-01|12|165
+Design|2017-07-01|12|157
+Design|2004-09-01|12|139
+Design|2016-03-01|12|137
+Design|2017-12-01|12|157
+Design|2023-11-01|12|144
+Design|2013-11-01|12|126
+Design|2014-02-01|12|106
+Design|2020-07-01|12|155
+Design|1997-04-01|12|136
+Design|2010-02-01|12|115
+Design|2000-08-01|12|139
+Design|1996-04-01|12|146
+Design|2002-08-01|12|125
+Design|2016-09-01|12|131
+Design|1999-11-01|12|125
+Design|2008-04-01|12|128
+Design|1996-11-01|12|132
+Design|2017-02-01|12|135
+Design|2005-09-01|12|149
+Design|2023-04-01|12|124
+Design|2013-12-01|12|151
+Design|2001-06-01|12|160
+Design|2019-03-01|12|129
+Design|2007-12-01|12|144
+Design|2000-05-01|12|146
+Design|2024-01-01|12|165
+Design|2023-03-01|12|166
+Design|1996-06-01|12|135
+Design|2001-08-01|12|168
+Design|2018-01-01|12|142
+Design|2018-08-01|12|156
+Design|2023-01-01|12|144
+Design|2006-11-01|12|137
+Design|2019-09-01|12|139
+Design|1999-02-01|12|102
+Design|2019-04-01|12|138
+Design|2006-05-01|12|139
+Design|2010-03-01|12|148
+Design|2008-06-01|12|154
+Design|2017-01-01|12|121
+Design|2004-04-01|12|149
+Design|2012-10-01|12|139
+Design|2007-06-01|12|123
+Design|2007-02-01|12|140
+Design|2013-01-01|12|151
+Design|2000-04-01|12|129
+Design|2009-04-01|12|156
+Design|2019-10-01|12|137
+Design|1997-08-01|12|151
+Design|2009-08-01|12|156
+Design|2017-06-01|12|128
+Design|2013-03-01|12|137
+Design|2008-02-01|12|114
+Design|2011-08-01|12|129
+Design|2018-10-01|12|155
+Design|2023-12-01|12|144
+Design|2018-07-01|12|152
+Design|1999-07-01|12|136
+Design|2011-05-01|12|135
+Design|2021-04-01|12|123
+Design|2022-12-01|12|132
+Design|2016-02-01|12|133
+Design|2015-04-01|12|154
+Design|2023-06-01|12|148
+Design|2010-08-01|12|127
+Design|2000-03-01|12|145
+Design|1997-02-01|12|129
+Design|2021-05-01|12|139
+Design|2008-10-01|12|144
+Design|1999-03-01|12|152
+Design|2014-05-01|12|154
+Design|2019-05-01|12|140
+Design|1999-01-01|12|131
+Design|2006-10-01|12|144
+Design|2009-05-01|12|131
+Design|1996-10-01|12|132
+Design|2021-06-01|12|139
+Design|2006-03-01|12|133
+Design|2015-09-01|12|122
+Design|2004-07-01|12|150
+Design|2020-10-01|12|141
+Design|2010-11-01|12|135
+Design|2012-09-01|12|146
+Design|2003-03-01|12|151
+Design|2004-02-01|12|134
+Design|1997-12-01|12|144
+Design|2015-10-01|12|153
+Design|2013-07-01|12|135
+Design|1995-12-01|12|145
+Design|2008-07-01|12|169
+Design|2024-08-01|12|128
+Design|2024-10-01|12|124
+Design|2015-11-01|12|148
+Design|2025-06-01|12|148
+Design|2017-08-01|12|150
+Design|2024-02-01|12|124
+Design|2009-01-01|12|134
+Design|2006-01-01|12|160
+Design|2001-03-01|12|149
+Design|2011-12-01|12|159
+Design|2009-03-01|12|151
+Design|1998-07-01|12|145
+Design|2023-10-01|12|150
+Design|2018-11-01|12|159
+Design|2002-12-01|12|142
+Engineering|2009-10-01|6|137
+Engineering|2002-05-01|6|138
+Engineering|2012-09-01|6|137
+Engineering|2025-01-01|6|156
+Engineering|1997-08-01|6|128
+Engineering|2023-02-01|6|140
+Engineering|2005-08-01|6|152
+Engineering|2024-12-01|6|143
+Engineering|2004-04-01|6|156
+Engineering|2010-02-01|6|153
+Engineering|1995-10-01|6|142
+Engineering|2017-07-01|6|151
+Engineering|2015-12-01|6|149
+Engineering|2012-07-01|6|136
+Engineering|2003-07-01|6|150
+Engineering|2011-03-01|6|144
+Engineering|1996-05-01|6|154
+Engineering|2018-09-01|6|131
+Engineering|2017-03-01|6|154
+Engineering|2022-11-01|6|144
+Engineering|2021-10-01|6|148
+Engineering|2008-12-01|6|130
+Engineering|2018-01-01|6|137
+Engineering|2017-04-01|6|129
+Engineering|2021-01-01|6|119
+Engineering|2018-11-01|6|147
+Engineering|1997-06-01|6|147
+Engineering|2003-02-01|6|125
+Engineering|2013-06-01|6|150
+Engineering|2022-10-01|6|141
+Engineering|2010-03-01|6|155
+Engineering|2013-02-01|6|148
+Engineering|2020-01-01|6|148
+Engineering|2000-03-01|6|125
+Engineering|1995-09-01|6|149
+Engineering|2004-02-01|6|125
+Engineering|2022-12-01|6|133
+Engineering|2005-11-01|6|146
+Engineering|2000-12-01|6|139
+Engineering|2010-11-01|6|148
+Engineering|2022-01-01|6|142
+Engineering|1997-01-01|6|139
+Engineering|2005-12-01|6|147
+Engineering|2021-09-01|6|145
+Engineering|2010-05-01|6|128
+Engineering|2014-01-01|6|151
+Engineering|2000-01-01|6|157
+Engineering|1997-07-01|6|145
+Engineering|2018-08-01|6|139
+Engineering|2021-12-01|6|148
+Engineering|1999-10-01|6|150
+Engineering|2012-03-01|6|143
+Engineering|2001-10-01|6|146
+Engineering|2006-01-01|6|128
+Engineering|2010-12-01|6|138
+Engineering|2016-03-01|6|153
+Engineering|1999-09-01|6|147
+Engineering|2021-03-01|6|137
+Engineering|2012-01-01|6|163
+Engineering|2004-07-01|6|151
+Engineering|2011-06-01|6|139
+Engineering|2004-05-01|6|156
+Engineering|2007-09-01|6|119
+Engineering|2012-08-01|6|107
+Engineering|2007-04-01|6|134
+Engineering|2004-09-01|6|129
+Engineering|2021-05-01|6|140
+Engineering|2018-10-01|6|153
+Engineering|2025-08-01|6|10
+Engineering|2019-11-01|6|135
+Engineering|2023-08-01|6|130
+Engineering|2014-04-01|6|136
+Engineering|1998-01-01|6|157
+Engineering|2018-07-01|6|136
+Engineering|2011-08-01|6|158
+Engineering|2000-11-01|6|122
+Engineering|2010-07-01|6|151
+Engineering|2004-08-01|6|162
+Engineering|2011-10-01|6|169
+Engineering|2020-05-01|6|167
+Engineering|1997-10-01|6|139
+Engineering|2013-01-01|6|144
+Engineering|1998-11-01|6|160
+Engineering|2014-11-01|6|136
+Engineering|2002-11-01|6|150
+Engineering|2009-07-01|6|146
+Engineering|2015-02-01|6|122
+Engineering|2012-05-01|6|133
+Engineering|2010-04-01|6|147
+Engineering|2024-09-01|6|142
+Engineering|2020-07-01|6|137
+Engineering|2009-08-01|6|149
+Engineering|1997-05-01|6|119
+Engineering|2010-06-01|6|153
+Engineering|2020-03-01|6|139
+Engineering|2004-01-01|6|174
+Engineering|2023-04-01|6|169
+Engineering|2016-07-01|6|142
+Engineering|2023-03-01|6|148
+Engineering|2002-06-01|6|136
+Engineering|2007-11-01|6|161
+Engineering|2001-05-01|6|140
+Engineering|2015-09-01|6|146
+Engineering|2000-07-01|6|125
+Engineering|2009-05-01|6|139
+Engineering|2016-08-01|6|129
+Engineering|2008-11-01|6|163
+Engineering|2024-04-01|6|116
+Engineering|2013-05-01|6|157
+Engineering|1999-02-01|6|142
+Engineering|1998-09-01|6|165
+Engineering|2024-01-01|6|152
+Engineering|2012-11-01|6|127
+Engineering|2022-04-01|6|143
+Engineering|2024-11-01|6|153
+Engineering|2001-11-01|6|138
+Engineering|2020-12-01|6|141
+Engineering|2025-06-01|6|127
+Engineering|2021-04-01|6|158
+Engineering|2012-12-01|6|149
+Engineering|2002-04-01|6|120
+Engineering|2005-03-01|6|146
+Engineering|2022-03-01|6|149
+Engineering|2018-03-01|6|140
+Engineering|2007-01-01|6|156
+Engineering|2004-12-01|6|122
+Engineering|1998-03-01|6|135
+Engineering|2006-07-01|6|129
+Engineering|1996-01-01|6|164
+Engineering|2008-07-01|6|155
+Engineering|2018-05-01|6|148
+Engineering|2022-05-01|6|154
+Engineering|2014-10-01|6|150
+Engineering|1999-11-01|6|114
+Engineering|2006-04-01|6|144
+Engineering|2015-10-01|6|142
+Engineering|2004-10-01|6|131
+Engineering|2001-07-01|6|148
+Engineering|2016-09-01|6|119
+Engineering|2000-08-01|6|150
+Engineering|1996-10-01|6|124
+Engineering|1999-07-01|6|137
+Engineering|2002-10-01|6|142
+Engineering|1998-05-01|6|157
+Engineering|2014-08-01|6|120
+Engineering|2022-09-01|6|121
+Engineering|2011-09-01|6|130
+Engineering|2001-01-01|6|147
+Engineering|2005-09-01|6|136
+Engineering|2019-03-01|6|133
+Engineering|2014-02-01|6|129
+Engineering|2007-06-01|6|138
+Engineering|2006-05-01|6|162
+Engineering|2003-04-01|6|141
+Engineering|2017-11-01|6|155
+Engineering|1995-11-01|6|142
+Engineering|2023-09-01|6|154
+Engineering|2022-02-01|6|124
+Engineering|2009-12-01|6|139
+Engineering|2010-10-01|6|135
+Engineering|2004-03-01|6|137
+Engineering|2022-07-01|6|152
+Engineering|2018-12-01|6|142
+Engineering|2013-10-01|6|138
+Engineering|2021-07-01|6|143
+Engineering|2011-07-01|6|124
+Engineering|2019-06-01|6|145
+Engineering|2006-03-01|6|151
+Engineering|2016-01-01|6|142
+Engineering|1998-06-01|6|149
+Engineering|2020-11-01|6|146
+Engineering|1999-08-01|6|144
+Engineering|2010-08-01|6|145
+Engineering|2012-06-01|6|119
+Engineering|2018-06-01|6|151
+Engineering|2019-04-01|6|139
+Engineering|2015-01-01|6|144
+Engineering|2017-10-01|6|143
+Engineering|2023-10-01|6|163
+Engineering|1999-01-01|6|149
+Engineering|2003-11-01|6|122
+Engineering|2021-02-01|6|141
+Engineering|2024-10-01|6|161
+Engineering|2017-02-01|6|122
+Engineering|2020-02-01|6|127
+Engineering|2013-04-01|6|131
+Engineering|2019-02-01|6|130
+Engineering|2011-05-01|6|158
+Engineering|2015-08-01|6|141
+Engineering|2008-05-01|6|150
+Engineering|2016-06-01|6|149
+Engineering|2024-02-01|6|136
+Engineering|2009-11-01|6|145
+Engineering|2000-09-01|6|145
+Engineering|2004-06-01|6|140
+Engineering|2000-10-01|6|140
+Engineering|2019-07-01|6|166
+Engineering|1998-10-01|6|138
+Engineering|2017-09-01|6|146
+Engineering|2016-04-01|6|136
+Engineering|2019-08-01|6|147
+Engineering|2008-04-01|6|147
+Engineering|2020-08-01|6|162
+Engineering|1996-04-01|6|147
+Engineering|1997-09-01|6|143
+Engineering|2003-09-01|6|127
+Engineering|2014-05-01|6|132
+Engineering|2003-01-01|6|128
+Engineering|2014-12-01|6|135
+Engineering|1998-12-01|6|148
+Engineering|2019-01-01|6|142
+Engineering|2016-12-01|6|137
+Engineering|2003-12-01|6|141
+Engineering|2014-03-01|6|146
+Engineering|2012-02-01|6|134
+Engineering|2001-12-01|6|145
+Engineering|2015-03-01|6|143
+Engineering|2009-03-01|6|131
+Engineering|2006-02-01|6|132
+Engineering|1997-02-01|6|120
+Engineering|2019-05-01|6|149
+Engineering|2025-05-01|6|137
+Engineering|2020-10-01|6|131
+Engineering|2001-04-01|6|137
+Engineering|2019-12-01|6|143
+Engineering|1996-09-01|6|117
+Engineering|2023-07-01|6|170
+Engineering|2006-09-01|6|137
+Engineering|2002-12-01|6|131
+Engineering|1997-12-01|6|142
+Engineering|1996-03-01|6|133
+Engineering|2011-12-01|6|133
+Engineering|2001-02-01|6|145
+Engineering|1997-03-01|6|139
+Engineering|1996-07-01|6|127
+Engineering|2008-02-01|6|104
+Engineering|2003-03-01|6|144
+Engineering|1999-05-01|6|160
+Engineering|1998-07-01|6|140
+Engineering|2017-05-01|6|148
+Engineering|2002-07-01|6|161
+Engineering|2008-06-01|6|150
+Engineering|2021-06-01|6|152
+Engineering|2008-03-01|6|125
+Engineering|2007-08-01|6|133
+Engineering|2024-03-01|6|137
+Engineering|2013-03-01|6|155
+Engineering|1995-12-01|6|146
+Engineering|2024-08-01|6|130
+Engineering|2000-04-01|6|137
+Engineering|1995-08-01|6|119
+Engineering|1998-08-01|6|148
+Engineering|2025-04-01|6|119
+Engineering|2002-01-01|6|120
+Engineering|2022-08-01|6|153
+Engineering|2009-04-01|6|136
+Engineering|2017-12-01|6|137
+Engineering|2002-03-01|6|143
+Engineering|2007-05-01|6|128
+Engineering|2021-08-01|6|130
+Engineering|1997-11-01|6|156
+Engineering|2011-01-01|6|139
+Engineering|2005-01-01|6|140
+Engineering|2005-02-01|6|134
+Engineering|1996-02-01|6|141
+Engineering|2006-10-01|6|145
+Engineering|2017-01-01|6|160
+Engineering|2012-10-01|6|166
+Engineering|2013-09-01|6|154
+Engineering|2001-06-01|6|139
+Engineering|2018-02-01|6|115
+Engineering|2006-12-01|6|159
+Engineering|1996-08-01|6|133
+Engineering|2005-06-01|6|127
+Engineering|2017-08-01|6|145
+Engineering|2003-05-01|6|150
+Engineering|2005-05-01|6|132
+Engineering|2023-05-01|6|139
+Engineering|2015-07-01|6|149
+Engineering|2007-02-01|6|117
+Engineering|2000-05-01|6|164
+Engineering|1999-06-01|6|149
+Engineering|2001-09-01|6|146
+Engineering|2008-08-01|6|146
+Engineering|2009-06-01|6|130
+Engineering|2008-10-01|6|142
+Engineering|2003-08-01|6|142
+Engineering|2000-06-01|6|119
+Engineering|1996-06-01|6|148
+Engineering|2013-12-01|6|156
+Engineering|2007-12-01|6|114
+Engineering|2016-10-01|6|131
+Engineering|2006-08-01|6|128
+Engineering|2023-12-01|6|157
+Engineering|2006-11-01|6|145
+Engineering|1998-04-01|6|141
+Engineering|2024-05-01|6|154
+Engineering|2009-01-01|6|146
+Engineering|2015-11-01|6|126
+Engineering|2008-09-01|6|132
+Engineering|2013-11-01|6|108
+Engineering|2016-11-01|6|142
+Engineering|2011-02-01|6|129
+Engineering|2002-02-01|6|138
+Engineering|2005-07-01|6|134
+Engineering|1997-04-01|6|125
+Engineering|2002-08-01|6|146
+Engineering|1999-04-01|6|127
+Engineering|2001-03-01|6|129
+Engineering|2011-04-01|6|156
+Engineering|2000-02-01|6|138
+Engineering|2015-05-01|6|149
+Engineering|2010-01-01|6|143
+Engineering|1998-02-01|6|120
+Engineering|2018-04-01|6|135
+Engineering|2004-11-01|6|138
+Engineering|2005-04-01|6|124
+Engineering|2013-07-01|6|152
+Engineering|2015-04-01|6|137
+Engineering|2019-09-01|6|116
+Engineering|2007-03-01|6|167
+Engineering|2009-09-01|6|136
+Engineering|1996-11-01|6|162
+Engineering|2001-08-01|6|144
+Engineering|2025-03-01|6|161
+Engineering|2024-06-01|6|136
+Engineering|2015-06-01|6|149
+Engineering|2023-01-01|6|156
+Engineering|2020-04-01|6|124
+Engineering|1996-12-01|6|151
+Engineering|2003-10-01|6|139
+Engineering|2025-07-01|6|171
+Engineering|2008-01-01|6|156
+Engineering|2006-06-01|6|141
+Engineering|2005-10-01|6|142
+Engineering|2010-09-01|6|118
+Engineering|2023-11-01|6|133
+Engineering|2014-06-01|6|133
+Engineering|2014-07-01|6|139
+Engineering|2019-10-01|6|139
+Engineering|1999-12-01|6|170
+Engineering|2007-07-01|6|152
+Engineering|2016-02-01|6|151
+Engineering|2014-09-01|6|141
+Engineering|2020-09-01|6|141
+Engineering|2002-09-01|6|122
+Engineering|2024-07-01|6|156
+Engineering|2007-10-01|6|141
+Engineering|2003-06-01|6|134
+Engineering|2021-11-01|6|144
+Engineering|2025-02-01|6|131
+Engineering|2022-06-01|6|135
+Engineering|2020-06-01|6|157
+Engineering|2023-06-01|6|138
+Engineering|2017-06-01|6|132
+Engineering|2009-02-01|6|136
+Engineering|2012-04-01|6|136
+Engineering|2016-05-01|6|137
+Engineering|2011-11-01|6|142
+Engineering|2013-08-01|6|141
+Engineering|1999-03-01|6|149
+Finance|2006-08-01|5|139
+Finance|2001-01-01|5|129
+Finance|1995-10-01|5|158
+Finance|2010-09-01|5|153
+Finance|2015-12-01|5|124
+Finance|2020-10-01|5|125
+Finance|2002-03-01|5|117
+Finance|2008-01-01|5|131
+Finance|1997-09-01|5|156
+Finance|2025-08-01|5|17
+Finance|2008-03-01|5|153
+Finance|2015-06-01|5|120
+Finance|1995-11-01|5|132
+Finance|2016-05-01|5|151
+Finance|1997-02-01|5|129
+Finance|2006-11-01|5|130
+Finance|2012-03-01|5|118
+Finance|2015-07-01|5|148
+Finance|2001-04-01|5|132
+Finance|2013-08-01|5|167
+Finance|2004-11-01|5|150
+Finance|2020-04-01|5|144
+Finance|1998-05-01|5|137
+Finance|2014-09-01|5|121
+Finance|2008-09-01|5|150
+Finance|1997-11-01|5|149
+Finance|2001-11-01|5|133
+Finance|2010-05-01|5|149
+Finance|2022-08-01|5|139
+Finance|2006-05-01|5|159
+Finance|2018-05-01|5|150
+Finance|2016-10-01|5|128
+Finance|2000-10-01|5|140
+Finance|1997-08-01|5|146
+Finance|2015-03-01|5|148
+Finance|2004-04-01|5|131
+Finance|1999-05-01|5|152
+Finance|2009-06-01|5|140
+Finance|2021-07-01|5|146
+Finance|2014-05-01|5|162
+Finance|2016-01-01|5|145
+Finance|2006-03-01|5|118
+Finance|2025-05-01|5|126
+Finance|2000-12-01|5|136
+Finance|1996-10-01|5|139
+Finance|1999-06-01|5|148
+Finance|2022-03-01|5|117
+Finance|2020-03-01|5|134
+Finance|2004-07-01|5|140
+Finance|2018-09-01|5|143
+Finance|2022-01-01|5|143
+Finance|1999-10-01|5|153
+Finance|2017-09-01|5|143
+Finance|2009-11-01|5|135
+Finance|2020-05-01|5|152
+Finance|2017-10-01|5|155
+Finance|2005-09-01|5|161
+Finance|2022-06-01|5|139
+Finance|2018-08-01|5|166
+Finance|2016-04-01|5|141
+Finance|2000-08-01|5|132
+Finance|2008-05-01|5|120
+Finance|1996-04-01|5|132
+Finance|2014-03-01|5|164
+Finance|2003-10-01|5|125
+Finance|2018-06-01|5|140
+Finance|2006-12-01|5|144
+Finance|2009-12-01|5|157
+Finance|2007-04-01|5|131
+Finance|2012-12-01|5|146
+Finance|2011-08-01|5|133
+Finance|2005-08-01|5|131
+Finance|2024-03-01|5|147
+Finance|2018-01-01|5|128
+Finance|2010-10-01|5|146
+Finance|1997-04-01|5|128
+Finance|2010-03-01|5|144
+Finance|2003-05-01|5|156
+Finance|2023-05-01|5|173
+Finance|2023-06-01|5|151
+Finance|2013-09-01|5|140
+Finance|2004-12-01|5|137
+Finance|1996-02-01|5|131
+Finance|2005-03-01|5|135
+Finance|1997-05-01|5|171
+Finance|2022-07-01|5|126
+Finance|2011-09-01|5|146
+Finance|2014-12-01|5|120
+Finance|2011-07-01|5|157
+Finance|2025-07-01|5|133
+Finance|2000-01-01|5|158
+Finance|2010-04-01|5|142
+Finance|2025-06-01|5|134
+Finance|2012-10-01|5|176
+Finance|2024-04-01|5|147
+Finance|2024-08-01|5|127
+Finance|2002-04-01|5|127
+Finance|2011-03-01|5|151
+Finance|2015-01-01|5|149
+Finance|2018-11-01|5|133
+Finance|2024-06-01|5|137
+Finance|1998-02-01|5|106
+Finance|2017-02-01|5|130
+Finance|1996-07-01|5|144
+Finance|2010-08-01|5|138
+Finance|2003-02-01|5|151
+Finance|2007-06-01|5|145
+Finance|2008-02-01|5|134
+Finance|1999-12-01|5|136
+Finance|2008-06-01|5|155
+Finance|2019-11-01|5|145
+Finance|2012-11-01|5|125
+Finance|2017-11-01|5|146
+Finance|2021-11-01|5|151
+Finance|2000-07-01|5|148
+Finance|2023-07-01|5|124
+Finance|2021-03-01|5|155
+Finance|2002-01-01|5|131
+Finance|2017-12-01|5|132
+Finance|2022-04-01|5|129
+Finance|2023-12-01|5|155
+Finance|2020-02-01|5|125
+Finance|2007-11-01|5|162
+Finance|2024-02-01|5|136
+Finance|2010-11-01|5|135
+Finance|2023-10-01|5|144
+Finance|2012-04-01|5|151
+Finance|2000-04-01|5|144
+Finance|2004-05-01|5|128
+Finance|2004-10-01|5|139
+Finance|2002-06-01|5|138
+Finance|2000-11-01|5|146
+Finance|2011-05-01|5|127
+Finance|2014-06-01|5|114
+Finance|2000-09-01|5|133
+Finance|2016-08-01|5|115
+Finance|2018-03-01|5|130
+Finance|2025-01-01|5|151
+Finance|2019-03-01|5|135
+Finance|2012-02-01|5|139
+Finance|2004-01-01|5|152
+Finance|2014-04-01|5|126
+Finance|2001-06-01|5|133
+Finance|2010-07-01|5|154
+Finance|2006-02-01|5|129
+Finance|2018-07-01|5|142
+Finance|1997-03-01|5|144
+Finance|2007-12-01|5|149
+Finance|2009-02-01|5|127
+Finance|2016-06-01|5|123
+Finance|2019-08-01|5|146
+Finance|1996-11-01|5|115
+Finance|2007-03-01|5|159
+Finance|2023-04-01|5|146
+Finance|2013-05-01|5|139
+Finance|1999-01-01|5|147
+Finance|2011-02-01|5|135
+Finance|2010-12-01|5|144
+Finance|2009-10-01|5|144
+Finance|1998-06-01|5|134
+Finance|2022-10-01|5|138
+Finance|2019-02-01|5|112
+Finance|2002-11-01|5|137
+Finance|2008-08-01|5|149
+Finance|2004-03-01|5|129
+Finance|2020-06-01|5|135
+Finance|1999-09-01|5|149
+Finance|2021-04-01|5|138
+Finance|2012-06-01|5|149
+Finance|2003-09-01|5|129
+Finance|2014-11-01|5|135
+Finance|2008-12-01|5|142
+Finance|2003-04-01|5|133
+Finance|1998-11-01|5|145
+Finance|2008-11-01|5|150
+Finance|2012-08-01|5|152
+Finance|2023-09-01|5|147
+Finance|2021-06-01|5|139
+Finance|1996-03-01|5|142
+Finance|2024-10-01|5|144
+Finance|1998-08-01|5|153
+Finance|2015-08-01|5|166
+Finance|2021-01-01|5|139
+Finance|2021-12-01|5|159
+Finance|2001-02-01|5|148
+Finance|2019-10-01|5|137
+Finance|2020-11-01|5|152
+Finance|2023-11-01|5|127
+Finance|1998-09-01|5|142
+Finance|2017-03-01|5|169
+Finance|2017-04-01|5|114
+Finance|2007-01-01|5|110
+Finance|1999-04-01|5|138
+Finance|2002-05-01|5|147
+Finance|2006-04-01|5|144
+Finance|2006-09-01|5|118
+Finance|2020-12-01|5|136
+Finance|2023-01-01|5|137
+Finance|2024-01-01|5|156
+Finance|2025-03-01|5|150
+Finance|1996-01-01|5|150
+Finance|2021-10-01|5|145
+Finance|2013-03-01|5|151
+Finance|2009-07-01|5|161
+Finance|2003-06-01|5|136
+Finance|2003-01-01|5|128
+Finance|2000-05-01|5|128
+Finance|2014-02-01|5|123
+Finance|2013-04-01|5|125
+Finance|2005-02-01|5|133
+Finance|2018-10-01|5|127
+Finance|2020-08-01|5|137
+Finance|2020-07-01|5|131
+Finance|1998-07-01|5|144
+Finance|2009-05-01|5|160
+Finance|2015-10-01|5|137
+Finance|1995-09-01|5|161
+Finance|2000-02-01|5|121
+Finance|2003-08-01|5|157
+Finance|2011-11-01|5|168
+Finance|2005-12-01|5|141
+Finance|2013-06-01|5|138
+Finance|2006-07-01|5|153
+Finance|2001-03-01|5|119
+Finance|2016-12-01|5|143
+Finance|2001-07-01|5|148
+Finance|2022-11-01|5|128
+Finance|2013-01-01|5|156
+Finance|2002-07-01|5|139
+Finance|2025-04-01|5|135
+Finance|2005-05-01|5|154
+Finance|1999-07-01|5|147
+Finance|2007-08-01|5|135
+Finance|2010-02-01|5|125
+Finance|2002-08-01|5|139
+Finance|2015-04-01|5|147
+Finance|2016-07-01|5|152
+Finance|2020-09-01|5|136
+Finance|2012-05-01|5|143
+Finance|2016-02-01|5|169
+Finance|1997-06-01|5|181
+Finance|2017-07-01|5|154
+Finance|1996-08-01|5|150
+Finance|2013-02-01|5|120
+Finance|2004-06-01|5|149
+Finance|2010-06-01|5|144
+Finance|2015-09-01|5|143
+Finance|2019-04-01|5|124
+Finance|1998-12-01|5|144
+Finance|2014-01-01|5|150
+Finance|2013-10-01|5|147
+Finance|1998-10-01|5|140
+Finance|2003-07-01|5|134
+Finance|2007-09-01|5|143
+Finance|2002-09-01|5|131
+Finance|2009-03-01|5|155
+Finance|1999-02-01|5|142
+Finance|2008-04-01|5|122
+Finance|2022-02-01|5|154
+Finance|2021-08-01|5|147
+Finance|2019-05-01|5|142
+Finance|2014-08-01|5|137
+Finance|2011-06-01|5|141
+Finance|2006-10-01|5|134
+Finance|1996-12-01|5|145
+Finance|2024-05-01|5|140
+Finance|2023-02-01|5|124
+Finance|1997-07-01|5|156
+Finance|2011-01-01|5|145
+Finance|2011-10-01|5|150
+Finance|2024-11-01|5|131
+Finance|2001-12-01|5|119
+Finance|2019-09-01|5|147
+Finance|2004-08-01|5|145
+Finance|2004-02-01|5|154
+Finance|2018-04-01|5|152
+Finance|2007-05-01|5|164
+Finance|2006-01-01|5|159
+Finance|1999-08-01|5|149
+Finance|2015-05-01|5|130
+Finance|2019-07-01|5|152
+Finance|2010-01-01|5|150
+Finance|2001-08-01|5|133
+Finance|2018-02-01|5|130
+Finance|2005-01-01|5|139
+Finance|2009-01-01|5|121
+Finance|2025-02-01|5|146
+Finance|2007-07-01|5|168
+Finance|2016-11-01|5|159
+Finance|2015-02-01|5|110
+Finance|1997-12-01|5|138
+Finance|2016-03-01|5|150
+Finance|2012-07-01|5|150
+Finance|1998-03-01|5|154
+Finance|2017-05-01|5|170
+Finance|2013-11-01|5|127
+Finance|1995-08-01|5|140
+Finance|2024-07-01|5|140
+Finance|2002-02-01|5|128
+Finance|2022-09-01|5|117
+Finance|1997-01-01|5|152
+Finance|2004-09-01|5|117
+Finance|2019-06-01|5|116
+Finance|2013-07-01|5|130
+Finance|2024-12-01|5|152
+Finance|1996-09-01|5|131
+Finance|2021-09-01|5|131
+Finance|2003-12-01|5|143
+Finance|1998-04-01|5|141
+Finance|2001-10-01|5|142
+Finance|2011-12-01|5|154
+Finance|2012-09-01|5|135
+Finance|2000-03-01|5|146
+Finance|2005-04-01|5|153
+Finance|2008-07-01|5|144
+Finance|2021-02-01|5|115
+Finance|2014-10-01|5|142
+Finance|2012-01-01|5|140
+Finance|2019-12-01|5|129
+Finance|2005-11-01|5|129
+Finance|2005-06-01|5|122
+Finance|1996-05-01|5|124
+Finance|2018-12-01|5|127
+Finance|2003-11-01|5|135
+Finance|2019-01-01|5|148
+Finance|2002-10-01|5|140
+Finance|2001-05-01|5|151
+Finance|2011-04-01|5|135
+Finance|2009-04-01|5|144
+Finance|2013-12-01|5|130
+Finance|2024-09-01|5|130
+Finance|1997-10-01|5|150
+Finance|2016-09-01|5|136
+Finance|2017-06-01|5|140
+Finance|2017-08-01|5|159
+Finance|2007-02-01|5|134
+Finance|2021-05-01|5|126
+Finance|1995-12-01|5|146
+Finance|2023-08-01|5|158
+Finance|1998-01-01|5|143
+Finance|2022-05-01|5|160
+Finance|2014-07-01|5|120
+Finance|1996-06-01|5|136
+Finance|2000-06-01|5|149
+Finance|2008-10-01|5|131
+Finance|2001-09-01|5|135
+Finance|2015-11-01|5|137
+Finance|2009-08-01|5|119
+Finance|2020-01-01|5|160
+Finance|2006-06-01|5|130
+Finance|2009-09-01|5|149
+Finance|1999-03-01|5|137
+Finance|2002-12-01|5|142
+Finance|2005-07-01|5|141
+Finance|2022-12-01|5|133
+Finance|2023-03-01|5|142
+Finance|2003-03-01|5|145
+Finance|2007-10-01|5|152
+Finance|2017-01-01|5|137
+Finance|2005-10-01|5|135
+Finance|1999-11-01|5|160
+Human Resources|2004-02-01|4|138
+Human Resources|2016-11-01|4|134
+Human Resources|2002-10-01|4|138
+Human Resources|2019-11-01|4|139
+Human Resources|2018-08-01|4|147
+Human Resources|2019-12-01|4|158
+Human Resources|2021-08-01|4|133
+Human Resources|2014-06-01|4|143
+Human Resources|2013-08-01|4|149
+Human Resources|2024-09-01|4|128
+Human Resources|2000-09-01|4|144
+Human Resources|2006-10-01|4|149
+Human Resources|2006-02-01|4|129
+Human Resources|2021-07-01|4|162
+Human Resources|2003-12-01|4|140
+Human Resources|2013-11-01|4|133
+Human Resources|2006-11-01|4|131
+Human Resources|2006-12-01|4|170
+Human Resources|1998-05-01|4|132
+Human Resources|2020-01-01|4|157
+Human Resources|2008-09-01|4|133
+Human Resources|2015-04-01|4|147
+Human Resources|2005-05-01|4|111
+Human Resources|2002-02-01|4|126
+Human Resources|1999-06-01|4|144
+Human Resources|2012-10-01|4|138
+Human Resources|2010-03-01|4|145
+Human Resources|2013-03-01|4|124
+Human Resources|2000-02-01|4|129
+Human Resources|2007-09-01|4|113
+Human Resources|2025-08-01|4|12
+Human Resources|2013-07-01|4|150
+Human Resources|2000-12-01|4|153
+Human Resources|1996-01-01|4|167
+Human Resources|2018-11-01|4|147
+Human Resources|1996-09-01|4|138
+Human Resources|2022-11-01|4|153
+Human Resources|2005-06-01|4|133
+Human Resources|2004-04-01|4|140
+Human Resources|2002-08-01|4|135
+Human Resources|2005-09-01|4|129
+Human Resources|2018-01-01|4|139
+Human Resources|2015-03-01|4|141
+Human Resources|2025-02-01|4|135
+Human Resources|2001-01-01|4|130
+Human Resources|2001-05-01|4|149
+Human Resources|1997-03-01|4|133
+Human Resources|1998-04-01|4|149
+Human Resources|2005-01-01|4|130
+Human Resources|1999-02-01|4|128
+Human Resources|2020-03-01|4|127
+Human Resources|2017-06-01|4|135
+Human Resources|1999-07-01|4|142
+Human Resources|2012-11-01|4|145
+Human Resources|2015-08-01|4|141
+Human Resources|2011-11-01|4|141
+Human Resources|2007-11-01|4|136
+Human Resources|2010-04-01|4|117
+Human Resources|2001-06-01|4|130
+Human Resources|2016-04-01|4|143
+Human Resources|2003-05-01|4|140
+Human Resources|2016-02-01|4|126
+Human Resources|2006-03-01|4|136
+Human Resources|2018-09-01|4|151
+Human Resources|2020-11-01|4|135
+Human Resources|2024-04-01|4|142
+Human Resources|2009-05-01|4|157
+Human Resources|2003-03-01|4|132
+Human Resources|1996-11-01|4|152
+Human Resources|1996-12-01|4|138
+Human Resources|2019-01-01|4|165
+Human Resources|2019-09-01|4|172
+Human Resources|2001-02-01|4|131
+Human Resources|1997-08-01|4|150
+Human Resources|2002-09-01|4|147
+Human Resources|2002-04-01|4|125
+Human Resources|2000-07-01|4|157
+Human Resources|2020-02-01|4|146
+Human Resources|2018-06-01|4|143
+Human Resources|1997-06-01|4|145
+Human Resources|2003-06-01|4|128
+Human Resources|2022-06-01|4|144
+Human Resources|2010-06-01|4|125
+Human Resources|2012-05-01|4|137
+Human Resources|2010-10-01|4|163
+Human Resources|2014-05-01|4|149
+Human Resources|2011-10-01|4|134
+Human Resources|2013-06-01|4|130
+Human Resources|2017-12-01|4|120
+Human Resources|2013-01-01|4|153
+Human Resources|2014-09-01|4|140
+Human Resources|2015-07-01|4|141
+Human Resources|2016-03-01|4|166
+Human Resources|2010-08-01|4|157
+Human Resources|2018-07-01|4|136
+Human Resources|2001-12-01|4|149
+Human Resources|2010-09-01|4|131
+Human Resources|2024-08-01|4|134
+Human Resources|1997-11-01|4|155
+Human Resources|2002-07-01|4|136
+Human Resources|2015-06-01|4|180
+Human Resources|2019-05-01|4|144
+Human Resources|2012-01-01|4|150
+Human Resources|2021-05-01|4|129
+Human Resources|2000-08-01|4|129
+Human Resources|2014-04-01|4|173
+Human Resources|1995-10-01|4|148
+Human Resources|2023-10-01|4|119
+Human Resources|2019-06-01|4|119
+Human Resources|1998-02-01|4|123
+Human Resources|2008-06-01|4|164
+Human Resources|2009-08-01|4|149
+Human Resources|1997-01-01|4|152
+Human Resources|2001-08-01|4|158
+Human Resources|2017-04-01|4|168
+Human Resources|1999-05-01|4|141
+Human Resources|2005-11-01|4|131
+Human Resources|2011-06-01|4|130
+Human Resources|2006-04-01|4|148
+Human Resources|2017-03-01|4|147
+Human Resources|2021-12-01|4|147
+Human Resources|2016-10-01|4|156
+Human Resources|2014-01-01|4|123
+Human Resources|2018-04-01|4|145
+Human Resources|2011-07-01|4|130
+Human Resources|2020-12-01|4|125
+Human Resources|2018-02-01|4|128
+Human Resources|2023-06-01|4|138
+Human Resources|1996-06-01|4|133
+Human Resources|2000-11-01|4|119
+Human Resources|2006-05-01|4|148
+Human Resources|2011-04-01|4|148
+Human Resources|2010-12-01|4|142
+Human Resources|2018-10-01|4|121
+Human Resources|2022-02-01|4|82
+Human Resources|2024-01-01|4|124
+Human Resources|2017-05-01|4|136
+Human Resources|2023-11-01|4|130
+Human Resources|2025-03-01|4|145
+Human Resources|2004-06-01|4|133
+Human Resources|2017-11-01|4|140
+Human Resources|2003-01-01|4|157
+Human Resources|2025-06-01|4|161
+Human Resources|2004-05-01|4|139
+Human Resources|2008-10-01|4|137
+Human Resources|2015-09-01|4|130
+Human Resources|2010-02-01|4|125
+Human Resources|2003-11-01|4|138
+Human Resources|2021-02-01|4|116
+Human Resources|2012-02-01|4|133
+Human Resources|2014-02-01|4|125
+Human Resources|1998-09-01|4|140
+Human Resources|2012-08-01|4|145
+Human Resources|2008-04-01|4|157
+Human Resources|2024-11-01|4|138
+Human Resources|2023-02-01|4|141
+Human Resources|2007-04-01|4|151
+Human Resources|2020-04-01|4|143
+Human Resources|2022-05-01|4|139
+Human Resources|2022-04-01|4|145
+Human Resources|2017-09-01|4|141
+Human Resources|2022-07-01|4|156
+Human Resources|2016-08-01|4|133
+Human Resources|2019-03-01|4|139
+Human Resources|2015-11-01|4|140
+Human Resources|1998-01-01|4|165
+Human Resources|1998-10-01|4|150
+Human Resources|2019-10-01|4|145
+Human Resources|2024-03-01|4|150
+Human Resources|2016-06-01|4|136
+Human Resources|2013-09-01|4|163
+Human Resources|2007-06-01|4|143
+Human Resources|1999-11-01|4|136
+Human Resources|2005-12-01|4|169
+Human Resources|2014-10-01|4|139
+Human Resources|1995-11-01|4|139
+Human Resources|2011-12-01|4|134
+Human Resources|1997-05-01|4|138
+Human Resources|2000-06-01|4|149
+Human Resources|2018-12-01|4|154
+Human Resources|2000-01-01|4|149
+Human Resources|2011-01-01|4|161
+Human Resources|2011-03-01|4|136
+Human Resources|1999-09-01|4|143
+Human Resources|2008-07-01|4|146
+Human Resources|2014-11-01|4|137
+Human Resources|2014-12-01|4|134
+Human Resources|2007-12-01|4|141
+Human Resources|2004-01-01|4|142
+Human Resources|2011-08-01|4|161
+Human Resources|2023-03-01|4|157
+Human Resources|2002-11-01|4|138
+Human Resources|2010-11-01|4|139
+Human Resources|1997-09-01|4|133
+Human Resources|1998-12-01|4|157
+Human Resources|2023-01-01|4|140
+Human Resources|2024-05-01|4|147
+Human Resources|2004-09-01|4|152
+Human Resources|2003-10-01|4|152
+Human Resources|2008-12-01|4|145
+Human Resources|2021-01-01|4|152
+Human Resources|2006-06-01|4|145
+Human Resources|2017-07-01|4|142
+Human Resources|1996-07-01|4|149
+Human Resources|2013-04-01|4|162
+Human Resources|1995-08-01|4|148
+Human Resources|2013-10-01|4|142
+Human Resources|1999-10-01|4|123
+Human Resources|2001-09-01|4|143
+Human Resources|2008-05-01|4|135
+Human Resources|2024-02-01|4|132
+Human Resources|2003-07-01|4|135
+Human Resources|2009-02-01|4|137
+Human Resources|2009-12-01|4|144
+Human Resources|1997-12-01|4|139
+Human Resources|2020-06-01|4|127
+Human Resources|2022-01-01|4|134
+Human Resources|2012-07-01|4|150
+Human Resources|2012-03-01|4|131
+Human Resources|2006-09-01|4|113
+Human Resources|2022-03-01|4|157
+Human Resources|2010-05-01|4|154
+Human Resources|2013-05-01|4|152
+Human Resources|2025-01-01|4|152
+Human Resources|2016-12-01|4|139
+Human Resources|1999-01-01|4|155
+Human Resources|2008-11-01|4|152
+Human Resources|1999-08-01|4|149
+Human Resources|1997-07-01|4|149
+Human Resources|2021-06-01|4|133
+Human Resources|2004-07-01|4|148
+Human Resources|2020-09-01|4|140
+Human Resources|2009-07-01|4|145
+Human Resources|2009-01-01|4|136
+Human Resources|2014-08-01|4|146
+Human Resources|2000-05-01|4|153
+Human Resources|2023-12-01|4|137
+Human Resources|2002-06-01|4|149
+Human Resources|2023-09-01|4|146
+Human Resources|2004-12-01|4|147
+Human Resources|2002-03-01|4|126
+Human Resources|1995-09-01|4|140
+Human Resources|2015-12-01|4|151
+Human Resources|2008-02-01|4|153
+Human Resources|1996-10-01|4|152
+Human Resources|2022-12-01|4|156
+Human Resources|2023-05-01|4|139
+Human Resources|2007-07-01|4|129
+Human Resources|2017-02-01|4|133
+Human Resources|2016-01-01|4|172
+Human Resources|2019-07-01|4|135
+Human Resources|2006-01-01|4|153
+Human Resources|1996-08-01|4|122
+Human Resources|2025-04-01|4|147
+Human Resources|2014-03-01|4|130
+Human Resources|2001-11-01|4|146
+Human Resources|2023-08-01|4|141
+Human Resources|2025-05-01|4|142
+Human Resources|1996-05-01|4|131
+Human Resources|2004-08-01|4|140
+Human Resources|2009-06-01|4|129
+Human Resources|1995-12-01|4|158
+Human Resources|2018-03-01|4|144
+Human Resources|2009-04-01|4|128
+Human Resources|2003-09-01|4|145
+Human Resources|2009-09-01|4|136
+Human Resources|2019-04-01|4|132
+Human Resources|2009-11-01|4|134
+Human Resources|2020-07-01|4|150
+Human Resources|2017-01-01|4|168
+Human Resources|2021-04-01|4|163
+Human Resources|1996-03-01|4|140
+Human Resources|2017-10-01|4|131
+Human Resources|2021-03-01|4|151
+Human Resources|1998-08-01|4|163
+Human Resources|2015-05-01|4|135
+Human Resources|2014-07-01|4|166
+Human Resources|2017-08-01|4|145
+Human Resources|2024-06-01|4|132
+Human Resources|2025-07-01|4|151
+Human Resources|2006-08-01|4|150
+Human Resources|2005-02-01|4|131
+Human Resources|2002-01-01|4|137
+Human Resources|2023-07-01|4|131
+Human Resources|1998-03-01|4|161
+Human Resources|2013-02-01|4|124
+Human Resources|2012-12-01|4|140
+Human Resources|2012-09-01|4|127
+Human Resources|2001-03-01|4|141
+Human Resources|2012-06-01|4|132
+Human Resources|2023-04-01|4|140
+Human Resources|2005-04-01|4|145
+Human Resources|2002-12-01|4|127
+Human Resources|2009-03-01|4|149
+Human Resources|2020-05-01|4|147
+Human Resources|1999-12-01|4|165
+Human Resources|2004-11-01|4|158
+Human Resources|2020-10-01|4|143
+Human Resources|2002-05-01|4|151
+Human Resources|2022-10-01|4|133
+Human Resources|2003-08-01|4|135
+Human Resources|2001-07-01|4|143
+Human Resources|2011-02-01|4|138
+Human Resources|2024-12-01|4|140
+Human Resources|1997-02-01|4|150
+Human Resources|2004-03-01|4|147
+Human Resources|2007-08-01|4|139
+Human Resources|2001-10-01|4|124
+Human Resources|1999-03-01|4|131
+Human Resources|2016-09-01|4|140
+Human Resources|2021-11-01|4|163
+Human Resources|2022-08-01|4|151
+Human Resources|2019-02-01|4|147
+Human Resources|2018-05-01|4|151
+Human Resources|2006-07-01|4|156
+Human Resources|2005-08-01|4|133
+Human Resources|2019-08-01|4|153
+Human Resources|2022-09-01|4|135
+Human Resources|1998-07-01|4|168
+Human Resources|2016-07-01|4|150
+Human Resources|2020-08-01|4|148
+Human Resources|2000-03-01|4|172
+Human Resources|2011-09-01|4|166
+Human Resources|2015-02-01|4|130
+Human Resources|2015-01-01|4|162
+Human Resources|2008-01-01|4|134
+Human Resources|2013-12-01|4|156
+Human Resources|1997-10-01|4|154
+Human Resources|2021-10-01|4|159
+Human Resources|2007-02-01|4|134
+Human Resources|2010-01-01|4|146
+Human Resources|2004-10-01|4|137
+Human Resources|1998-06-01|4|151
+Human Resources|2015-10-01|4|137
+Human Resources|2000-10-01|4|134
+Human Resources|2008-03-01|4|147
+Human Resources|2024-07-01|4|116
+Human Resources|2012-04-01|4|143
+Human Resources|2007-01-01|4|134
+Human Resources|2021-09-01|4|131
+Human Resources|2007-10-01|4|135
+Human Resources|1998-11-01|4|135
+Human Resources|2000-04-01|4|125
+Human Resources|1999-04-01|4|119
+Human Resources|1996-04-01|4|156
+Human Resources|2003-02-01|4|112
+Human Resources|1996-02-01|4|148
+Human Resources|2003-04-01|4|126
+Human Resources|2005-10-01|4|143
+Human Resources|2008-08-01|4|139
+Human Resources|2009-10-01|4|131
+Human Resources|2005-03-01|4|119
+Human Resources|2005-07-01|4|145
+Human Resources|2024-10-01|4|123
+Human Resources|2007-03-01|4|124
+Human Resources|2007-05-01|4|142
+Human Resources|2010-07-01|4|158
+Human Resources|2011-05-01|4|155
+Human Resources|1997-04-01|4|140
+Human Resources|2001-04-01|4|142
+Human Resources|2016-05-01|4|149
+IT|2003-12-01|7|142
+IT|1998-06-01|7|144
+IT|2003-05-01|7|139
+IT|2010-08-01|7|141
+IT|1998-03-01|7|138
+IT|2010-07-01|7|179
+IT|2016-07-01|7|124
+IT|2002-05-01|7|150
+IT|2002-12-01|7|152
+IT|2001-04-01|7|129
+IT|2004-04-01|7|147
+IT|2006-05-01|7|173
+IT|2023-04-01|7|132
+IT|2024-01-01|7|144
+IT|2021-12-01|7|156
+IT|2020-07-01|7|132
+IT|2007-06-01|7|131
+IT|2003-02-01|7|117
+IT|2022-01-01|7|147
+IT|2014-08-01|7|143
+IT|2010-01-01|7|150
+IT|2019-06-01|7|154
+IT|2017-07-01|7|147
+IT|2003-08-01|7|143
+IT|2017-05-01|7|145
+IT|2001-02-01|7|120
+IT|2010-03-01|7|140
+IT|2010-12-01|7|142
+IT|1996-11-01|7|153
+IT|2022-07-01|7|148
+IT|2003-11-01|7|144
+IT|1995-11-01|7|141
+IT|2007-11-01|7|147
+IT|2004-10-01|7|157
+IT|2018-08-01|7|132
+IT|2007-03-01|7|156
+IT|2001-05-01|7|139
+IT|2000-07-01|7|142
+IT|2019-01-01|7|148
+IT|2007-01-01|7|133
+IT|2021-04-01|7|143
+IT|2017-09-01|7|121
+IT|2008-07-01|7|143
+IT|2015-05-01|7|134
+IT|2021-06-01|7|133
+IT|2010-05-01|7|132
+IT|1998-12-01|7|137
+IT|2003-07-01|7|121
+IT|2008-10-01|7|173
+IT|2014-02-01|7|132
+IT|1997-03-01|7|145
+IT|2002-04-01|7|130
+IT|2001-09-01|7|139
+IT|2008-01-01|7|145
+IT|2001-08-01|7|146
+IT|2013-02-01|7|134
+IT|1997-09-01|7|154
+IT|2004-06-01|7|144
+IT|2021-10-01|7|140
+IT|2015-03-01|7|143
+IT|1997-06-01|7|144
+IT|2000-11-01|7|123
+IT|2011-09-01|7|153
+IT|2014-06-01|7|153
+IT|2000-03-01|7|143
+IT|1999-02-01|7|135
+IT|1997-10-01|7|140
+IT|2003-06-01|7|153
+IT|2021-11-01|7|113
+IT|2018-11-01|7|159
+IT|2008-02-01|7|132
+IT|2020-02-01|7|115
+IT|2018-12-01|7|145
+IT|1996-08-01|7|139
+IT|2011-12-01|7|149
+IT|2022-10-01|7|146
+IT|1999-03-01|7|150
+IT|2006-07-01|7|139
+IT|1999-10-01|7|168
+IT|2013-09-01|7|148
+IT|2023-06-01|7|136
+IT|2016-10-01|7|141
+IT|2005-06-01|7|152
+IT|2008-05-01|7|139
+IT|1998-09-01|7|135
+IT|2021-02-01|7|161
+IT|2025-07-01|7|143
+IT|2008-12-01|7|163
+IT|2007-08-01|7|181
+IT|2005-09-01|7|153
+IT|2007-09-01|7|158
+IT|1996-06-01|7|167
+IT|2002-11-01|7|150
+IT|2021-01-01|7|154
+IT|2022-08-01|7|143
+IT|2010-11-01|7|155
+IT|2019-08-01|7|138
+IT|2009-08-01|7|141
+IT|1997-08-01|7|159
+IT|2009-06-01|7|132
+IT|2005-05-01|7|148
+IT|2014-01-01|7|126
+IT|2016-12-01|7|147
+IT|2023-05-01|7|144
+IT|2022-05-01|7|136
+IT|2005-01-01|7|155
+IT|2010-09-01|7|146
+IT|2023-09-01|7|151
+IT|2013-06-01|7|150
+IT|2023-03-01|7|137
+IT|2019-11-01|7|149
+IT|1996-09-01|7|139
+IT|1999-01-01|7|148
+IT|2024-03-01|7|124
+IT|2006-08-01|7|136
+IT|2004-03-01|7|155
+IT|2010-02-01|7|141
+IT|1998-05-01|7|150
+IT|2012-09-01|7|126
+IT|2023-08-01|7|156
+IT|2025-08-01|7|11
+IT|2006-11-01|7|136
+IT|2019-02-01|7|123
+IT|1997-04-01|7|122
+IT|2000-09-01|7|143
+IT|2005-04-01|7|155
+IT|2011-01-01|7|147
+IT|2009-07-01|7|144
+IT|1995-12-01|7|137
+IT|2018-02-01|7|125
+IT|2012-02-01|7|139
+IT|2001-03-01|7|144
+IT|2000-12-01|7|153
+IT|2025-01-01|7|133
+IT|2006-10-01|7|152
+IT|2017-04-01|7|133
+IT|2004-12-01|7|163
+IT|2009-11-01|7|148
+IT|2019-12-01|7|157
+IT|2002-09-01|7|119
+IT|2006-12-01|7|124
+IT|1999-04-01|7|143
+IT|1996-04-01|7|144
+IT|2013-01-01|7|137
+IT|2018-03-01|7|121
+IT|2005-12-01|7|154
+IT|2013-11-01|7|156
+IT|2001-06-01|7|129
+IT|2022-09-01|7|144
+IT|2004-02-01|7|140
+IT|2012-10-01|7|151
+IT|2015-04-01|7|144
+IT|2011-07-01|7|158
+IT|2009-09-01|7|156
+IT|2022-04-01|7|136
+IT|1998-07-01|7|167
+IT|2020-09-01|7|143
+IT|2024-10-01|7|148
+IT|2025-06-01|7|143
+IT|1999-06-01|7|139
+IT|2017-03-01|7|143
+IT|2023-02-01|7|133
+IT|2020-08-01|7|143
+IT|2021-08-01|7|128
+IT|2008-11-01|7|159
+IT|2007-07-01|7|120
+IT|1997-05-01|7|158
+IT|1998-04-01|7|142
+IT|2006-09-01|7|121
+IT|1998-08-01|7|148
+IT|2005-08-01|7|129
+IT|2017-10-01|7|145
+IT|2013-08-01|7|145
+IT|1999-11-01|7|132
+IT|2007-04-01|7|160
+IT|2014-03-01|7|121
+IT|2016-09-01|7|179
+IT|2018-05-01|7|163
+IT|2016-04-01|7|130
+IT|2019-07-01|7|141
+IT|2025-04-01|7|133
+IT|2012-03-01|7|134
+IT|2014-05-01|7|135
+IT|2008-06-01|7|121
+IT|2013-12-01|7|129
+IT|2015-11-01|7|115
+IT|2009-03-01|7|162
+IT|1996-12-01|7|143
+IT|2024-04-01|7|184
+IT|2015-10-01|7|138
+IT|2000-05-01|7|131
+IT|2020-04-01|7|141
+IT|2023-11-01|7|137
+IT|2015-08-01|7|149
+IT|2009-02-01|7|123
+IT|2011-11-01|7|151
+IT|2008-09-01|7|107
+IT|2023-07-01|7|149
+IT|2009-04-01|7|137
+IT|2024-08-01|7|139
+IT|2017-06-01|7|137
+IT|2019-04-01|7|147
+IT|2005-10-01|7|177
+IT|2020-05-01|7|152
+IT|2002-07-01|7|148
+IT|1996-05-01|7|137
+IT|2008-08-01|7|153
+IT|2016-02-01|7|140
+IT|2022-02-01|7|121
+IT|2020-06-01|7|146
+IT|2012-07-01|7|133
+IT|2013-05-01|7|161
+IT|2008-03-01|7|127
+IT|2022-11-01|7|122
+IT|2003-04-01|7|121
+IT|1998-02-01|7|144
+IT|2002-01-01|7|135
+IT|2019-05-01|7|147
+IT|2018-10-01|7|136
+IT|2020-11-01|7|140
+IT|2002-10-01|7|142
+IT|2013-07-01|7|129
+IT|2004-09-01|7|155
+IT|2015-07-01|7|156
+IT|2009-01-01|7|147
+IT|2010-10-01|7|173
+IT|1999-12-01|7|138
+IT|1997-07-01|7|142
+IT|2012-08-01|7|131
+IT|2015-09-01|7|145
+IT|1996-01-01|7|153
+IT|1999-08-01|7|132
+IT|2020-12-01|7|154
+IT|2024-05-01|7|145
+IT|2006-02-01|7|133
+IT|2009-12-01|7|140
+IT|2005-03-01|7|148
+IT|1998-11-01|7|157
+IT|2024-09-01|7|143
+IT|2022-06-01|7|165
+IT|2004-08-01|7|140
+IT|2006-06-01|7|142
+IT|2021-05-01|7|172
+IT|2009-10-01|7|173
+IT|2002-06-01|7|137
+IT|2007-05-01|7|162
+IT|2014-12-01|7|153
+IT|1997-11-01|7|132
+IT|2014-09-01|7|121
+IT|2009-05-01|7|153
+IT|2008-04-01|7|144
+IT|2024-06-01|7|129
+IT|2000-04-01|7|139
+IT|2020-01-01|7|152
+IT|1997-02-01|7|132
+IT|2017-02-01|7|161
+IT|2016-01-01|7|129
+IT|2003-01-01|7|137
+IT|1997-01-01|7|159
+IT|2024-11-01|7|135
+IT|2011-10-01|7|141
+IT|2007-12-01|7|152
+IT|2024-12-01|7|140
+IT|2003-10-01|7|141
+IT|2020-10-01|7|151
+IT|2000-10-01|7|148
+IT|2011-03-01|7|136
+IT|1996-07-01|7|139
+IT|1995-10-01|7|158
+IT|2014-10-01|7|140
+IT|1999-07-01|7|154
+IT|2002-08-01|7|145
+IT|2016-11-01|7|142
+IT|2022-12-01|7|163
+IT|2005-07-01|7|148
+IT|2012-11-01|7|144
+IT|2023-01-01|7|148
+IT|1999-09-01|7|129
+IT|2017-01-01|7|155
+IT|2012-06-01|7|142
+IT|1995-08-01|7|126
+IT|2015-06-01|7|118
+IT|2016-08-01|7|142
+IT|2011-04-01|7|144
+IT|2006-03-01|7|157
+IT|2023-10-01|7|149
+IT|2000-02-01|7|122
+IT|2021-03-01|7|152
+IT|2021-07-01|7|161
+IT|2004-01-01|7|135
+IT|2014-04-01|7|142
+IT|2019-03-01|7|140
+IT|2003-09-01|7|174
+IT|2013-03-01|7|148
+IT|2001-01-01|7|171
+IT|2015-01-01|7|162
+IT|2012-01-01|7|127
+IT|1996-10-01|7|153
+IT|2001-07-01|7|137
+IT|2024-02-01|7|134
+IT|1996-02-01|7|141
+IT|2014-07-01|7|144
+IT|1998-10-01|7|157
+IT|2022-03-01|7|142
+IT|2014-11-01|7|142
+IT|2011-08-01|7|151
+IT|2001-12-01|7|155
+IT|2002-02-01|7|129
+IT|2012-04-01|7|137
+IT|2002-03-01|7|154
+IT|2000-01-01|7|144
+IT|1996-03-01|7|149
+IT|2005-02-01|7|128
+IT|2019-10-01|7|145
+IT|2010-06-01|7|132
+IT|2016-03-01|7|138
+IT|2006-01-01|7|149
+IT|2025-02-01|7|110
+IT|2021-09-01|7|133
+IT|2017-12-01|7|138
+IT|2012-05-01|7|135
+IT|2017-11-01|7|160
+IT|2007-02-01|7|141
+IT|2018-01-01|7|151
+IT|2018-06-01|7|155
+IT|2001-11-01|7|135
+IT|2018-04-01|7|158
+IT|1997-12-01|7|158
+IT|2015-12-01|7|170
+IT|2025-03-01|7|156
+IT|2020-03-01|7|130
+IT|2015-02-01|7|135
+IT|2012-12-01|7|155
+IT|2011-05-01|7|140
+IT|2024-07-01|7|169
+IT|2006-04-01|7|146
+IT|2004-11-01|7|150
+IT|2007-10-01|7|170
+IT|2004-07-01|7|126
+IT|2000-06-01|7|128
+IT|2011-06-01|7|148
+IT|2004-05-01|7|129
+IT|2023-12-01|7|145
+IT|2019-09-01|7|151
+IT|2018-07-01|7|166
+IT|2005-11-01|7|134
+IT|1999-05-01|7|130
+IT|2017-08-01|7|121
+IT|2010-04-01|7|135
+IT|2003-03-01|7|126
+IT|2025-05-01|7|152
+IT|2011-02-01|7|145
+IT|1995-09-01|7|155
+IT|1998-01-01|7|138
+IT|2013-10-01|7|145
+IT|2018-09-01|7|139
+IT|2016-05-01|7|150
+IT|2000-08-01|7|113
+IT|2013-04-01|7|139
+IT|2001-10-01|7|152
+IT|2016-06-01|7|135
+Legal|2022-02-01|10|134
+Legal|2016-04-01|10|144
+Legal|2014-10-01|10|149
+Legal|2000-03-01|10|141
+Legal|2012-11-01|10|140
+Legal|2006-01-01|10|116
+Legal|2007-07-01|10|139
+Legal|2017-03-01|10|152
+Legal|2019-09-01|10|132
+Legal|2022-12-01|10|142
+Legal|1999-02-01|10|146
+Legal|2015-03-01|10|134
+Legal|2024-03-01|10|128
+Legal|1996-02-01|10|141
+Legal|2025-08-01|10|15
+Legal|2019-06-01|10|144
+Legal|2008-11-01|10|129
+Legal|2019-08-01|10|145
+Legal|2020-02-01|10|127
+Legal|2007-10-01|10|140
+Legal|2018-10-01|10|167
+Legal|2002-02-01|10|140
+Legal|2005-08-01|10|137
+Legal|2000-10-01|10|116
+Legal|2011-03-01|10|164
+Legal|2000-04-01|10|156
+Legal|2010-11-01|10|142
+Legal|2013-12-01|10|146
+Legal|2000-02-01|10|149
+Legal|2024-10-01|10|125
+Legal|2007-11-01|10|146
+Legal|2004-09-01|10|141
+Legal|1996-07-01|10|151
+Legal|1999-06-01|10|138
+Legal|2018-11-01|10|126
+Legal|1998-03-01|10|145
+Legal|2003-02-01|10|144
+Legal|2006-12-01|10|141
+Legal|2016-02-01|10|132
+Legal|2011-09-01|10|155
+Legal|2003-09-01|10|136
+Legal|2009-10-01|10|144
+Legal|2005-04-01|10|152
+Legal|2019-12-01|10|144
+Legal|2015-02-01|10|138
+Legal|2003-12-01|10|144
+Legal|2005-01-01|10|153
+Legal|2009-01-01|10|165
+Legal|2018-08-01|10|144
+Legal|2008-09-01|10|171
+Legal|2021-02-01|10|133
+Legal|2014-01-01|10|130
+Legal|2013-05-01|10|117
+Legal|2016-08-01|10|148
+Legal|2003-08-01|10|140
+Legal|2017-08-01|10|148
+Legal|1996-01-01|10|158
+Legal|2014-02-01|10|121
+Legal|1995-11-01|10|139
+Legal|2013-10-01|10|151
+Legal|2013-06-01|10|116
+Legal|1997-04-01|10|138
+Legal|2021-05-01|10|142
+Legal|2001-07-01|10|134
+Legal|2014-05-01|10|151
+Legal|2015-09-01|10|130
+Legal|1996-05-01|10|161
+Legal|2003-06-01|10|150
+Legal|2025-07-01|10|152
+Legal|1997-03-01|10|147
+Legal|2016-11-01|10|144
+Legal|2004-02-01|10|137
+Legal|2025-02-01|10|125
+Legal|2006-06-01|10|137
+Legal|2007-02-01|10|127
+Legal|2024-07-01|10|113
+Legal|2018-02-01|10|133
+Legal|1999-04-01|10|137
+Legal|2023-12-01|10|137
+Legal|1995-09-01|10|142
+Legal|2015-04-01|10|157
+Legal|1998-11-01|10|149
+Legal|2025-06-01|10|148
+Legal|2006-02-01|10|151
+Legal|2009-09-01|10|138
+Legal|2024-11-01|10|135
+Legal|2011-05-01|10|121
+Legal|2014-03-01|10|150
+Legal|2012-03-01|10|138
+Legal|2014-07-01|10|156
+Legal|1999-10-01|10|139
+Legal|1997-08-01|10|151
+Legal|2020-01-01|10|132
+Legal|2023-09-01|10|143
+Legal|2001-02-01|10|141
+Legal|2024-02-01|10|137
+Legal|2009-12-01|10|137
+Legal|2024-08-01|10|134
+Legal|2024-06-01|10|134
+Legal|2010-02-01|10|131
+Legal|2018-06-01|10|141
+Legal|1998-05-01|10|166
+Legal|2003-01-01|10|125
+Legal|2010-09-01|10|141
+Legal|2010-12-01|10|150
+Legal|2012-08-01|10|147
+Legal|2000-01-01|10|147
+Legal|2018-09-01|10|133
+Legal|2005-05-01|10|151
+Legal|1996-11-01|10|165
+Legal|2025-04-01|10|132
+Legal|2003-11-01|10|151
+Legal|2000-08-01|10|156
+Legal|2001-03-01|10|132
+Legal|2008-10-01|10|131
+Legal|2009-08-01|10|137
+Legal|2001-05-01|10|127
+Legal|2010-04-01|10|140
+Legal|2011-08-01|10|143
+Legal|2009-02-01|10|122
+Legal|2007-05-01|10|134
+Legal|2000-05-01|10|140
+Legal|2008-05-01|10|136
+Legal|2001-08-01|10|130
+Legal|2010-07-01|10|143
+Legal|2004-01-01|10|158
+Legal|2015-06-01|10|147
+Legal|1995-08-01|10|129
+Legal|2011-10-01|10|135
+Legal|2017-11-01|10|143
+Legal|2002-11-01|10|121
+Legal|2014-08-01|10|143
+Legal|2020-10-01|10|124
+Legal|2004-05-01|10|150
+Legal|2002-04-01|10|132
+Legal|2004-12-01|10|149
+Legal|2018-12-01|10|165
+Legal|2004-04-01|10|155
+Legal|2021-01-01|10|164
+Legal|2010-10-01|10|136
+Legal|2016-07-01|10|142
+Legal|2014-04-01|10|137
+Legal|2007-06-01|10|126
+Legal|1998-08-01|10|135
+Legal|2013-09-01|10|133
+Legal|2007-12-01|10|144
+Legal|2013-08-01|10|142
+Legal|2006-11-01|10|143
+Legal|1997-01-01|10|135
+Legal|2004-06-01|10|151
+Legal|1996-09-01|10|151
+Legal|2009-06-01|10|151
+Legal|2019-05-01|10|141
+Legal|2022-04-01|10|133
+Legal|2021-04-01|10|129
+Legal|2015-10-01|10|128
+Legal|2020-11-01|10|134
+Legal|2011-04-01|10|139
+Legal|2005-03-01|10|154
+Legal|2015-11-01|10|121
+Legal|2007-09-01|10|132
+Legal|2024-01-01|10|143
+Legal|2004-07-01|10|166
+Legal|1995-10-01|10|139
+Legal|2012-07-01|10|167
+Legal|2005-10-01|10|153
+Legal|1996-04-01|10|136
+Legal|2002-07-01|10|148
+Legal|2022-03-01|10|153
+Legal|2018-07-01|10|144
+Legal|2008-06-01|10|122
+Legal|2014-06-01|10|150
+Legal|2009-04-01|10|159
+Legal|2016-05-01|10|138
+Legal|1997-12-01|10|153
+Legal|2009-05-01|10|152
+Legal|2005-12-01|10|134
+Legal|2021-12-01|10|149
+Legal|2017-05-01|10|147
+Legal|2012-04-01|10|134
+Legal|1998-06-01|10|147
+Legal|2011-12-01|10|149
+Legal|2020-07-01|10|161
+Legal|2003-05-01|10|143
+Legal|2000-12-01|10|130
+Legal|1996-08-01|10|135
+Legal|2019-03-01|10|130
+Legal|2000-09-01|10|138
+Legal|1997-11-01|10|140
+Legal|2016-01-01|10|130
+Legal|1999-03-01|10|148
+Legal|1999-05-01|10|153
+Legal|1996-03-01|10|154
+Legal|1998-12-01|10|149
+Legal|1997-10-01|10|136
+Legal|1997-02-01|10|119
+Legal|1996-06-01|10|139
+Legal|2023-04-01|10|125
+Legal|2025-03-01|10|170
+Legal|2023-10-01|10|155
+Legal|2017-01-01|10|127
+Legal|2022-05-01|10|134
+Legal|2001-10-01|10|143
+Legal|2015-12-01|10|148
+Legal|2000-06-01|10|123
+Legal|2014-09-01|10|148
+Legal|1998-10-01|10|131
+Legal|2017-10-01|10|156
+Legal|2020-06-01|10|118
+Legal|2012-12-01|10|124
+Legal|2017-02-01|10|111
+Legal|2011-01-01|10|156
+Legal|2021-10-01|10|143
+Legal|2012-09-01|10|126
+Legal|2006-08-01|10|129
+Legal|2000-07-01|10|145
+Legal|2024-12-01|10|132
+Legal|2023-08-01|10|150
+Legal|2002-01-01|10|142
+Legal|2002-06-01|10|160
+Legal|2018-04-01|10|123
+Legal|1998-01-01|10|139
+Legal|1998-04-01|10|119
+Legal|2018-03-01|10|117
+Legal|2020-05-01|10|138
+Legal|2005-06-01|10|115
+Legal|2010-01-01|10|140
+Legal|2025-01-01|10|147
+Legal|2013-11-01|10|131
+Legal|2003-10-01|10|150
+Legal|1997-05-01|10|131
+Legal|2001-06-01|10|132
+Legal|2021-06-01|10|128
+Legal|2010-03-01|10|160
+Legal|2012-02-01|10|116
+Legal|2018-05-01|10|143
+Legal|2022-07-01|10|159
+Legal|1999-01-01|10|151
+Legal|2007-08-01|10|153
+Legal|2000-11-01|10|147
+Legal|2010-05-01|10|140
+Legal|2015-05-01|10|140
+Legal|2008-07-01|10|156
+Legal|2015-07-01|10|169
+Legal|2023-06-01|10|140
+Legal|2009-03-01|10|160
+Legal|2001-12-01|10|149
+Legal|2019-02-01|10|122
+Legal|2010-08-01|10|146
+Legal|2019-04-01|10|137
+Legal|2008-03-01|10|161
+Legal|2019-01-01|10|150
+Legal|2006-10-01|10|125
+Legal|1998-02-01|10|145
+Legal|2024-04-01|10|140
+Legal|2020-04-01|10|146
+Legal|2013-04-01|10|137
+Legal|2023-07-01|10|143
+Legal|2006-07-01|10|173
+Legal|2012-06-01|10|144
+Legal|2001-01-01|10|148
+Legal|2008-04-01|10|141
+Legal|2016-10-01|10|145
+Legal|2017-06-01|10|132
+Legal|1999-07-01|10|148
+Legal|2013-03-01|10|136
+Legal|2017-09-01|10|134
+Legal|2021-09-01|10|158
+Legal|2004-03-01|10|131
+Legal|2023-03-01|10|126
+Legal|2016-12-01|10|138
+Legal|2008-08-01|10|118
+Legal|2025-05-01|10|137
+Legal|2018-01-01|10|180
+Legal|2011-11-01|10|155
+Legal|2021-08-01|10|140
+Legal|2001-09-01|10|163
+Legal|2024-09-01|10|144
+Legal|2006-03-01|10|165
+Legal|2008-02-01|10|133
+Legal|2010-06-01|10|124
+Legal|2022-01-01|10|150
+Legal|2001-04-01|10|135
+Legal|2017-12-01|10|136
+Legal|2007-03-01|10|151
+Legal|2007-04-01|10|123
+Legal|2008-12-01|10|139
+Legal|2019-11-01|10|140
+Legal|2007-01-01|10|127
+Legal|2022-10-01|10|123
+Legal|2004-11-01|10|144
+Legal|2022-08-01|10|149
+Legal|1999-09-01|10|140
+Legal|2014-12-01|10|148
+Legal|2012-10-01|10|136
+Legal|2012-05-01|10|167
+Legal|2023-02-01|10|126
+Legal|2002-09-01|10|129
+Legal|2005-07-01|10|139
+Legal|2006-04-01|10|120
+Legal|2022-11-01|10|130
+Legal|2004-08-01|10|147
+Legal|2022-09-01|10|133
+Legal|2014-11-01|10|128
+Legal|2015-01-01|10|164
+Legal|2013-01-01|10|159
+Legal|2009-07-01|10|133
+Legal|2016-03-01|10|153
+Legal|2004-10-01|10|145
+Legal|2023-11-01|10|136
+Legal|2020-08-01|10|120
+Legal|2016-06-01|10|131
+Legal|2011-07-01|10|137
+Legal|2002-05-01|10|136
+Legal|2003-04-01|10|133
+Legal|1997-06-01|10|127
+Legal|1999-08-01|10|157
+Legal|1997-09-01|10|156
+Legal|2001-11-01|10|146
+Legal|2003-03-01|10|147
+Legal|2020-12-01|10|140
+Legal|2023-05-01|10|149
+Legal|1996-10-01|10|138
+Legal|1998-09-01|10|142
+Legal|1996-12-01|10|161
+Legal|2002-08-01|10|137
+Legal|2019-07-01|10|148
+Legal|2023-01-01|10|134
+Legal|2002-12-01|10|154
+Legal|2019-10-01|10|152
+Legal|2011-02-01|10|117
+Legal|2008-01-01|10|150
+Legal|1999-11-01|10|149
+Legal|2011-06-01|10|144
+Legal|2020-03-01|10|155
+Legal|1997-07-01|10|149
+Legal|2006-05-01|10|138
+Legal|1999-12-01|10|144
+Legal|2006-09-01|10|156
+Legal|2009-11-01|10|138
+Legal|2012-01-01|10|133
+Legal|2005-09-01|10|155
+Legal|2017-04-01|10|126
+Legal|2020-09-01|10|128
+Legal|2002-10-01|10|142
+Legal|2003-07-01|10|146
+Legal|2013-07-01|10|139
+Legal|2021-03-01|10|158
+Legal|2017-07-01|10|150
+Legal|2005-02-01|10|150
+Legal|2024-05-01|10|131
+Legal|2016-09-01|10|145
+Legal|1998-07-01|10|146
+Legal|2002-03-01|10|161
+Legal|1995-12-01|10|132
+Legal|2005-11-01|10|141
+Legal|2013-02-01|10|134
+Legal|2021-07-01|10|128
+Legal|2015-08-01|10|152
+Legal|2022-06-01|10|134
+Legal|2021-11-01|10|146
+Logistics|2014-11-01|15|146
+Logistics|2019-01-01|15|137
+Logistics|2021-05-01|15|162
+Logistics|2019-06-01|15|137
+Logistics|1996-09-01|15|152
+Logistics|2001-02-01|15|141
+Logistics|2010-12-01|15|151
+Logistics|2014-10-01|15|144
+Logistics|2007-07-01|15|161
+Logistics|2010-11-01|15|146
+Logistics|2004-11-01|15|141
+Logistics|2013-11-01|15|147
+Logistics|2001-01-01|15|159
+Logistics|2005-06-01|15|140
+Logistics|2014-09-01|15|121
+Logistics|2000-10-01|15|143
+Logistics|2012-08-01|15|131
+Logistics|2011-12-01|15|163
+Logistics|1999-02-01|15|131
+Logistics|2014-07-01|15|129
+Logistics|2014-02-01|15|115
+Logistics|2016-01-01|15|157
+Logistics|2012-09-01|15|157
+Logistics|1999-07-01|15|163
+Logistics|2002-02-01|15|122
+Logistics|1995-08-01|15|139
+Logistics|2018-11-01|15|126
+Logistics|2022-07-01|15|139
+Logistics|2010-08-01|15|147
+Logistics|2025-08-01|15|15
+Logistics|2018-04-01|15|144
+Logistics|2005-01-01|15|149
+Logistics|2011-03-01|15|144
+Logistics|1997-08-01|15|131
+Logistics|2015-02-01|15|121
+Logistics|2011-06-01|15|147
+Logistics|2005-03-01|15|141
+Logistics|2024-06-01|15|156
+Logistics|2008-09-01|15|117
+Logistics|2001-10-01|15|153
+Logistics|1997-01-01|15|153
+Logistics|2005-09-01|15|131
+Logistics|1997-02-01|15|142
+Logistics|2009-01-01|15|156
+Logistics|2007-05-01|15|153
+Logistics|2004-12-01|15|124
+Logistics|1996-03-01|15|161
+Logistics|2013-07-01|15|157
+Logistics|2012-12-01|15|149
+Logistics|2003-11-01|15|158
+Logistics|1996-08-01|15|142
+Logistics|2024-07-01|15|136
+Logistics|2009-03-01|15|133
+Logistics|2009-08-01|15|142
+Logistics|2021-07-01|15|154
+Logistics|2000-06-01|15|145
+Logistics|2003-07-01|15|138
+Logistics|2020-06-01|15|134
+Logistics|2004-10-01|15|138
+Logistics|2022-02-01|15|119
+Logistics|2023-12-01|15|140
+Logistics|2018-09-01|15|142
+Logistics|2003-01-01|15|148
+Logistics|2008-06-01|15|138
+Logistics|1999-10-01|15|150
+Logistics|2008-05-01|15|134
+Logistics|2009-11-01|15|141
+Logistics|1995-09-01|15|135
+Logistics|2020-07-01|15|134
+Logistics|2015-10-01|15|128
+Logistics|2001-08-01|15|131
+Logistics|2004-04-01|15|138
+Logistics|2010-02-01|15|131
+Logistics|2016-10-01|15|146
+Logistics|1998-03-01|15|144
+Logistics|2018-03-01|15|147
+Logistics|2001-05-01|15|162
+Logistics|2012-05-01|15|163
+Logistics|2012-04-01|15|138
+Logistics|2004-03-01|15|153
+Logistics|2017-12-01|15|145
+Logistics|1999-06-01|15|142
+Logistics|1998-05-01|15|158
+Logistics|2019-10-01|15|157
+Logistics|2021-04-01|15|127
+Logistics|2013-12-01|15|135
+Logistics|2010-01-01|15|146
+Logistics|2020-03-01|15|162
+Logistics|2015-09-01|15|145
+Logistics|2023-09-01|15|129
+Logistics|2020-05-01|15|146
+Logistics|2007-02-01|15|142
+Logistics|2014-01-01|15|147
+Logistics|1998-11-01|15|137
+Logistics|2019-02-01|15|111
+Logistics|2017-01-01|15|139
+Logistics|2000-12-01|15|134
+Logistics|2018-02-01|15|150
+Logistics|2000-09-01|15|136
+Logistics|2009-02-01|15|134
+Logistics|2016-02-01|15|141
+Logistics|2020-09-01|15|138
+Logistics|2013-02-01|15|127
+Logistics|2017-03-01|15|139
+Logistics|2024-02-01|15|160
+Logistics|2015-03-01|15|134
+Logistics|2017-04-01|15|133
+Logistics|2024-12-01|15|150
+Logistics|2024-05-01|15|157
+Logistics|2021-11-01|15|134
+Logistics|2009-09-01|15|154
+Logistics|2006-12-01|15|148
+Logistics|2024-03-01|15|145
+Logistics|2017-08-01|15|146
+Logistics|2015-01-01|15|175
+Logistics|2022-04-01|15|133
+Logistics|2012-01-01|15|122
+Logistics|2006-03-01|15|139
+Logistics|2011-01-01|15|142
+Logistics|1995-12-01|15|139
+Logistics|2000-02-01|15|106
+Logistics|1999-08-01|15|134
+Logistics|2008-08-01|15|140
+Logistics|2007-09-01|15|134
+Logistics|2014-06-01|15|139
+Logistics|2018-07-01|15|166
+Logistics|2002-08-01|15|161
+Logistics|2025-05-01|15|127
+Logistics|1995-10-01|15|138
+Logistics|1999-04-01|15|141
+Logistics|2021-10-01|15|149
+Logistics|2002-12-01|15|136
+Logistics|2011-05-01|15|141
+Logistics|2024-01-01|15|172
+Logistics|2000-08-01|15|144
+Logistics|2017-06-01|15|155
+Logistics|2014-08-01|15|130
+Logistics|2002-11-01|15|150
+Logistics|1998-09-01|15|147
+Logistics|1997-11-01|15|146
+Logistics|2016-11-01|15|151
+Logistics|2007-04-01|15|143
+Logistics|2002-03-01|15|145
+Logistics|2011-11-01|15|154
+Logistics|2003-08-01|15|133
+Logistics|2010-06-01|15|131
+Logistics|2006-07-01|15|147
+Logistics|1997-07-01|15|136
+Logistics|2015-11-01|15|137
+Logistics|2020-04-01|15|127
+Logistics|1998-12-01|15|123
+Logistics|2021-09-01|15|129
+Logistics|2016-04-01|15|140
+Logistics|2008-11-01|15|132
+Logistics|2020-11-01|15|146
+Logistics|2005-10-01|15|157
+Logistics|2025-02-01|15|161
+Logistics|2013-10-01|15|127
+Logistics|2005-07-01|15|135
+Logistics|1997-09-01|15|135
+Logistics|2001-12-01|15|145
+Logistics|2021-03-01|15|137
+Logistics|2013-09-01|15|165
+Logistics|1996-01-01|15|154
+Logistics|2016-05-01|15|134
+Logistics|1999-03-01|15|140
+Logistics|2016-07-01|15|119
+Logistics|2002-09-01|15|122
+Logistics|2018-01-01|15|129
+Logistics|2016-03-01|15|154
+Logistics|2005-12-01|15|140
+Logistics|2024-09-01|15|137
+Logistics|2017-11-01|15|122
+Logistics|2002-06-01|15|152
+Logistics|2012-11-01|15|135
+Logistics|2019-12-01|15|147
+Logistics|2025-01-01|15|153
+Logistics|2008-07-01|15|143
+Logistics|2004-08-01|15|155
+Logistics|2008-10-01|15|108
+Logistics|2013-04-01|15|144
+Logistics|2017-09-01|15|160
+Logistics|2008-12-01|15|149
+Logistics|2010-03-01|15|149
+Logistics|2017-02-01|15|125
+Logistics|2023-10-01|15|149
+Logistics|2002-10-01|15|166
+Logistics|2016-12-01|15|142
+Logistics|2009-10-01|15|156
+Logistics|2015-07-01|15|151
+Logistics|2007-08-01|15|159
+Logistics|2015-06-01|15|137
+Logistics|2017-07-01|15|143
+Logistics|2014-04-01|15|153
+Logistics|2005-04-01|15|148
+Logistics|2004-05-01|15|148
+Logistics|2021-12-01|15|152
+Logistics|2020-01-01|15|118
+Logistics|2005-02-01|15|143
+Logistics|2001-11-01|15|136
+Logistics|2015-05-01|15|152
+Logistics|2006-08-01|15|164
+Logistics|2022-06-01|15|139
+Logistics|1998-02-01|15|116
+Logistics|2023-07-01|15|132
+Logistics|2006-05-01|15|147
+Logistics|2023-08-01|15|143
+Logistics|2010-10-01|15|138
+Logistics|2022-11-01|15|137
+Logistics|2012-02-01|15|138
+Logistics|2003-10-01|15|147
+Logistics|2013-01-01|15|134
+Logistics|2007-12-01|15|134
+Logistics|2022-08-01|15|140
+Logistics|2023-01-01|15|133
+Logistics|2019-08-01|15|143
+Logistics|2016-06-01|15|140
+Logistics|1998-04-01|15|139
+Logistics|2023-02-01|15|124
+Logistics|2004-02-01|15|164
+Logistics|1997-04-01|15|151
+Logistics|1996-12-01|15|133
+Logistics|2014-12-01|15|140
+Logistics|2021-02-01|15|146
+Logistics|2014-05-01|15|144
+Logistics|2001-06-01|15|147
+Logistics|2024-04-01|15|150
+Logistics|2001-03-01|15|134
+Logistics|2022-01-01|15|146
+Logistics|2022-05-01|15|166
+Logistics|2007-06-01|15|148
+Logistics|2024-08-01|15|119
+Logistics|2023-11-01|15|140
+Logistics|2014-03-01|15|159
+Logistics|2012-10-01|15|141
+Logistics|2009-04-01|15|149
+Logistics|2019-04-01|15|146
+Logistics|1999-01-01|15|128
+Logistics|2022-10-01|15|140
+Logistics|2012-03-01|15|145
+Logistics|1998-06-01|15|135
+Logistics|1996-11-01|15|137
+Logistics|2022-09-01|15|144
+Logistics|2009-12-01|15|138
+Logistics|2006-11-01|15|138
+Logistics|1999-11-01|15|145
+Logistics|2006-06-01|15|148
+Logistics|2013-08-01|15|125
+Logistics|2005-11-01|15|138
+Logistics|2007-01-01|15|134
+Logistics|2025-04-01|15|139
+Logistics|2011-02-01|15|128
+Logistics|1998-01-01|15|124
+Logistics|2002-05-01|15|143
+Logistics|1996-05-01|15|146
+Logistics|2004-01-01|15|141
+Logistics|2002-01-01|15|171
+Logistics|2025-03-01|15|128
+Logistics|2000-01-01|15|152
+Logistics|2005-05-01|15|146
+Logistics|2020-12-01|15|125
+Logistics|1997-10-01|15|138
+Logistics|2020-02-01|15|119
+Logistics|1999-12-01|15|123
+Logistics|2002-07-01|15|129
+Logistics|2015-12-01|15|136
+Logistics|2008-02-01|15|134
+Logistics|2018-10-01|15|146
+Logistics|1998-07-01|15|154
+Logistics|2019-03-01|15|151
+Logistics|2011-07-01|15|135
+Logistics|2022-03-01|15|152
+Logistics|2012-06-01|15|139
+Logistics|2006-09-01|15|171
+Logistics|1996-10-01|15|156
+Logistics|2011-09-01|15|142
+Logistics|2018-06-01|15|143
+Logistics|2018-05-01|15|142
+Logistics|2001-04-01|15|112
+Logistics|1996-07-01|15|148
+Logistics|2023-03-01|15|147
+Logistics|2011-04-01|15|141
+Logistics|2015-04-01|15|142
+Logistics|2008-04-01|15|129
+Logistics|1995-11-01|15|133
+Logistics|1996-04-01|15|148
+Logistics|2000-05-01|15|129
+Logistics|2010-07-01|15|135
+Logistics|2018-12-01|15|140
+Logistics|2019-09-01|15|148
+Logistics|2003-06-01|15|146
+Logistics|2021-01-01|15|142
+Logistics|2000-07-01|15|149
+Logistics|1997-03-01|15|151
+Logistics|2013-03-01|15|138
+Logistics|2017-05-01|15|139
+Logistics|2000-11-01|15|147
+Logistics|2020-08-01|15|145
+Logistics|2006-04-01|15|145
+Logistics|1999-05-01|15|164
+Logistics|2010-04-01|15|137
+Logistics|2005-08-01|15|164
+Logistics|2020-10-01|15|138
+Logistics|2016-09-01|15|137
+Logistics|2025-06-01|15|133
+Logistics|1998-10-01|15|154
+Logistics|2024-10-01|15|143
+Logistics|2023-05-01|15|153
+Logistics|2013-05-01|15|156
+Logistics|2019-11-01|15|138
+Logistics|2017-10-01|15|167
+Logistics|2003-05-01|15|133
+Logistics|2004-07-01|15|156
+Logistics|2000-04-01|15|133
+Logistics|2009-07-01|15|140
+Logistics|2007-03-01|15|138
+Logistics|2007-10-01|15|153
+Logistics|2001-07-01|15|136
+Logistics|1997-06-01|15|128
+Logistics|2003-09-01|15|146
+Logistics|2000-03-01|15|149
+Logistics|2009-05-01|15|156
+Logistics|2008-01-01|15|144
+Logistics|2022-12-01|15|153
+Logistics|1996-06-01|15|145
+Logistics|1999-09-01|15|134
+Logistics|2013-06-01|15|138
+Logistics|2025-07-01|15|147
+Logistics|2006-01-01|15|137
+Logistics|1997-12-01|15|134
+Logistics|2016-08-01|15|144
+Logistics|2003-04-01|15|127
+Logistics|2006-10-01|15|138
+Logistics|2024-11-01|15|140
+Logistics|1998-08-01|15|147
+Logistics|2006-02-01|15|115
+Logistics|2010-05-01|15|149
+Logistics|2004-09-01|15|139
+Logistics|2008-03-01|15|154
+Logistics|2003-03-01|15|137
+Logistics|2012-07-01|15|173
+Logistics|2011-10-01|15|137
+Logistics|2003-12-01|15|141
+Logistics|2023-04-01|15|119
+Logistics|2009-06-01|15|136
+Logistics|2019-07-01|15|169
+Logistics|2021-08-01|15|149
+Logistics|1996-02-01|15|118
+Logistics|2007-11-01|15|155
+Logistics|2015-08-01|15|132
+Logistics|2004-06-01|15|143
+Logistics|2002-04-01|15|161
+Logistics|2003-02-01|15|106
+Logistics|1997-05-01|15|149
+Logistics|2001-09-01|15|139
+Logistics|2010-09-01|15|146
+Logistics|2021-06-01|15|135
+Logistics|2019-05-01|15|135
+Logistics|2023-06-01|15|124
+Logistics|2011-08-01|15|144
+Logistics|2018-08-01|15|143
+Marketing|2022-01-01|2|148
+Marketing|2014-06-01|2|138
+Marketing|2018-06-01|2|154
+Marketing|1996-01-01|2|151
+Marketing|1997-02-01|2|121
+Marketing|2015-02-01|2|154
+Marketing|1995-09-01|2|143
+Marketing|2013-07-01|2|155
+Marketing|2023-06-01|2|161
+Marketing|1996-11-01|2|155
+Marketing|2007-02-01|2|128
+Marketing|2012-12-01|2|159
+Marketing|2009-08-01|2|156
+Marketing|1999-05-01|2|152
+Marketing|2013-06-01|2|108
+Marketing|2020-08-01|2|155
+Marketing|2000-09-01|2|127
+Marketing|2019-09-01|2|118
+Marketing|2021-10-01|2|141
+Marketing|1997-07-01|2|131
+Marketing|2011-04-01|2|108
+Marketing|2023-12-01|2|141
+Marketing|2005-06-01|2|141
+Marketing|2005-05-01|2|113
+Marketing|2020-12-01|2|125
+Marketing|1997-01-01|2|157
+Marketing|2025-07-01|2|147
+Marketing|2004-10-01|2|122
+Marketing|2017-04-01|2|137
+Marketing|1999-08-01|2|154
+Marketing|2021-02-01|2|140
+Marketing|2009-07-01|2|150
+Marketing|2007-06-01|2|117
+Marketing|2000-08-01|2|155
+Marketing|2017-01-01|2|151
+Marketing|2007-03-01|2|146
+Marketing|2015-07-01|2|133
+Marketing|2025-08-01|2|10
+Marketing|2009-12-01|2|157
+Marketing|2021-06-01|2|135
+Marketing|1999-09-01|2|152
+Marketing|2014-11-01|2|141
+Marketing|1996-09-01|2|154
+Marketing|1996-10-01|2|129
+Marketing|2003-07-01|2|142
+Marketing|2014-05-01|2|129
+Marketing|2005-01-01|2|141
+Marketing|1995-11-01|2|147
+Marketing|2004-06-01|2|134
+Marketing|1999-03-01|2|168
+Marketing|2011-05-01|2|140
+Marketing|2010-07-01|2|156
+Marketing|2018-03-01|2|138
+Marketing|2016-01-01|2|142
+Marketing|2003-05-01|2|127
+Marketing|2002-06-01|2|132
+Marketing|2008-09-01|2|122
+Marketing|2016-05-01|2|148
+Marketing|2021-04-01|2|123
+Marketing|2010-06-01|2|132
+Marketing|2008-07-01|2|142
+Marketing|2004-04-01|2|104
+Marketing|2019-11-01|2|137
+Marketing|2013-05-01|2|145
+Marketing|2015-01-01|2|149
+Marketing|1997-12-01|2|139
+Marketing|1999-11-01|2|162
+Marketing|2000-10-01|2|141
+Marketing|2002-11-01|2|142
+Marketing|1997-08-01|2|137
+Marketing|2025-06-01|2|140
+Marketing|2023-02-01|2|137
+Marketing|2019-04-01|2|117
+Marketing|2016-03-01|2|134
+Marketing|1996-04-01|2|127
+Marketing|2021-05-01|2|154
+Marketing|2022-08-01|2|160
+Marketing|2005-07-01|2|133
+Marketing|2012-07-01|2|125
+Marketing|2009-10-01|2|141
+Marketing|2010-04-01|2|119
+Marketing|2007-05-01|2|141
+Marketing|2019-03-01|2|138
+Marketing|2019-01-01|2|138
+Marketing|2008-06-01|2|154
+Marketing|2002-08-01|2|153
+Marketing|1998-10-01|2|125
+Marketing|2024-06-01|2|135
+Marketing|2021-01-01|2|145
+Marketing|2001-02-01|2|132
+Marketing|2022-03-01|2|159
+Marketing|1999-07-01|2|157
+Marketing|2009-03-01|2|153
+Marketing|2024-09-01|2|148
+Marketing|2006-02-01|2|123
+Marketing|2000-12-01|2|146
+Marketing|2013-03-01|2|144
+Marketing|2017-12-01|2|147
+Marketing|2007-10-01|2|136
+Marketing|2001-06-01|2|132
+Marketing|2018-04-01|2|139
+Marketing|2019-10-01|2|127
+Marketing|2018-02-01|2|127
+Marketing|2021-09-01|2|136
+Marketing|2011-08-01|2|143
+Marketing|2025-05-01|2|152
+Marketing|2011-12-01|2|161
+Marketing|2003-04-01|2|131
+Marketing|2025-02-01|2|117
+Marketing|1998-06-01|2|164
+Marketing|2006-07-01|2|146
+Marketing|2018-12-01|2|144
+Marketing|2025-01-01|2|133
+Marketing|2000-05-01|2|126
+Marketing|1998-11-01|2|135
+Marketing|2009-02-01|2|110
+Marketing|2000-02-01|2|127
+Marketing|1998-09-01|2|142
+Marketing|2020-09-01|2|158
+Marketing|2011-06-01|2|139
+Marketing|2002-12-01|2|141
+Marketing|2022-07-01|2|144
+Marketing|2007-04-01|2|158
+Marketing|2004-07-01|2|145
+Marketing|2022-10-01|2|143
+Marketing|2006-05-01|2|142
+Marketing|2010-05-01|2|156
+Marketing|2021-08-01|2|137
+Marketing|1998-08-01|2|150
+Marketing|2021-11-01|2|147
+Marketing|2001-07-01|2|147
+Marketing|2004-02-01|2|135
+Marketing|2006-12-01|2|138
+Marketing|2006-09-01|2|148
+Marketing|2001-04-01|2|132
+Marketing|2016-12-01|2|137
+Marketing|2012-09-01|2|113
+Marketing|2005-09-01|2|143
+Marketing|2017-07-01|2|145
+Marketing|2022-04-01|2|159
+Marketing|2010-09-01|2|157
+Marketing|2005-11-01|2|145
+Marketing|2008-12-01|2|140
+Marketing|2020-01-01|2|144
+Marketing|2001-11-01|2|146
+Marketing|2003-09-01|2|154
+Marketing|2000-03-01|2|157
+Marketing|2002-07-01|2|158
+Marketing|2012-03-01|2|130
+Marketing|2012-02-01|2|128
+Marketing|2012-10-01|2|148
+Marketing|2002-09-01|2|127
+Marketing|2023-03-01|2|137
+Marketing|2001-09-01|2|132
+Marketing|2006-10-01|2|115
+Marketing|1999-01-01|2|156
+Marketing|2014-09-01|2|123
+Marketing|2013-10-01|2|155
+Marketing|2003-12-01|2|155
+Marketing|2008-02-01|2|143
+Marketing|2019-06-01|2|159
+Marketing|2013-11-01|2|137
+Marketing|2018-01-01|2|145
+Marketing|2024-11-01|2|141
+Marketing|2023-08-01|2|156
+Marketing|2014-02-01|2|113
+Marketing|2024-12-01|2|143
+Marketing|1995-10-01|2|140
+Marketing|2016-02-01|2|130
+Marketing|2001-08-01|2|166
+Marketing|2009-04-01|2|147
+Marketing|2024-04-01|2|131
+Marketing|2001-12-01|2|160
+Marketing|2021-12-01|2|171
+Marketing|2011-03-01|2|158
+Marketing|2020-10-01|2|149
+Marketing|2015-04-01|2|141
+Marketing|2008-05-01|2|156
+Marketing|2023-01-01|2|164
+Marketing|2008-10-01|2|159
+Marketing|2016-09-01|2|130
+Marketing|2013-08-01|2|144
+Marketing|2010-10-01|2|141
+Marketing|2024-07-01|2|137
+Marketing|2005-04-01|2|135
+Marketing|2010-11-01|2|138
+Marketing|2010-02-01|2|123
+Marketing|2024-01-01|2|146
+Marketing|1996-06-01|2|147
+Marketing|1999-06-01|2|152
+Marketing|2016-07-01|2|165
+Marketing|2007-08-01|2|146
+Marketing|2012-06-01|2|142
+Marketing|2009-05-01|2|148
+Marketing|2022-06-01|2|139
+Marketing|2020-02-01|2|137
+Marketing|2008-08-01|2|151
+Marketing|1999-12-01|2|128
+Marketing|2016-06-01|2|142
+Marketing|2006-03-01|2|140
+Marketing|2000-06-01|2|147
+Marketing|2007-07-01|2|135
+Marketing|2011-01-01|2|133
+Marketing|2010-12-01|2|141
+Marketing|2017-08-01|2|144
+Marketing|2017-11-01|2|155
+Marketing|2024-02-01|2|142
+Marketing|2017-10-01|2|134
+Marketing|2012-01-01|2|125
+Marketing|2020-03-01|2|131
+Marketing|2008-03-01|2|161
+Marketing|2011-10-01|2|153
+Marketing|2002-02-01|2|116
+Marketing|1996-05-01|2|157
+Marketing|2016-04-01|2|117
+Marketing|2014-08-01|2|129
+Marketing|2013-02-01|2|123
+Marketing|2019-08-01|2|166
+Marketing|2019-05-01|2|138
+Marketing|2002-05-01|2|154
+Marketing|2015-03-01|2|146
+Marketing|2010-01-01|2|172
+Marketing|2024-10-01|2|128
+Marketing|1996-12-01|2|146
+Marketing|2011-09-01|2|128
+Marketing|2022-12-01|2|126
+Marketing|2025-03-01|2|132
+Marketing|1998-02-01|2|119
+Marketing|2023-09-01|2|128
+Marketing|2003-02-01|2|121
+Marketing|2000-01-01|2|161
+Marketing|2003-06-01|2|149
+Marketing|2023-04-01|2|119
+Marketing|2008-01-01|2|144
+Marketing|2012-11-01|2|132
+Marketing|2002-03-01|2|143
+Marketing|1998-05-01|2|142
+Marketing|2003-10-01|2|138
+Marketing|2007-11-01|2|126
+Marketing|2022-09-01|2|151
+Marketing|2014-07-01|2|146
+Marketing|2018-11-01|2|146
+Marketing|2006-04-01|2|122
+Marketing|2015-10-01|2|141
+Marketing|2015-11-01|2|134
+Marketing|2015-06-01|2|116
+Marketing|1996-08-01|2|150
+Marketing|2020-11-01|2|132
+Marketing|2005-12-01|2|153
+Marketing|2018-07-01|2|151
+Marketing|1998-03-01|2|159
+Marketing|2002-01-01|2|142
+Marketing|2022-02-01|2|127
+Marketing|2008-11-01|2|120
+Marketing|2007-09-01|2|138
+Marketing|2024-08-01|2|159
+Marketing|2005-02-01|2|134
+Marketing|2009-06-01|2|131
+Marketing|2013-01-01|2|136
+Marketing|2009-01-01|2|138
+Marketing|2012-08-01|2|132
+Marketing|1996-03-01|2|161
+Marketing|2001-01-01|2|141
+Marketing|1999-04-01|2|153
+Marketing|2011-11-01|2|143
+Marketing|2018-10-01|2|137
+Marketing|2014-04-01|2|137
+Marketing|2002-10-01|2|149
+Marketing|2014-10-01|2|133
+Marketing|2018-09-01|2|134
+Marketing|2021-07-01|2|155
+Marketing|1998-04-01|2|134
+Marketing|1997-04-01|2|155
+Marketing|2001-03-01|2|147
+Marketing|2000-04-01|2|152
+Marketing|2018-05-01|2|148
+Marketing|2009-11-01|2|165
+Marketing|1997-09-01|2|135
+Marketing|2021-03-01|2|146
+Marketing|2003-08-01|2|139
+Marketing|2005-03-01|2|148
+Marketing|1996-02-01|2|115
+Marketing|2015-09-01|2|126
+Marketing|2019-12-01|2|146
+Marketing|2019-07-01|2|129
+Marketing|2016-10-01|2|137
+Marketing|2010-03-01|2|123
+Marketing|2014-01-01|2|156
+Marketing|2014-03-01|2|128
+Marketing|1999-10-01|2|161
+Marketing|2020-05-01|2|154
+Marketing|1997-05-01|2|139
+Marketing|2015-08-01|2|153
+Marketing|1997-06-01|2|137
+Marketing|2023-05-01|2|144
+Marketing|2017-02-01|2|113
+Marketing|2001-05-01|2|171
+Marketing|2005-10-01|2|129
+Marketing|1995-08-01|2|149
+Marketing|2004-05-01|2|144
+Marketing|2012-05-01|2|134
+Marketing|2011-07-01|2|149
+Marketing|2001-10-01|2|136
+Marketing|2020-06-01|2|142
+Marketing|2015-05-01|2|131
+Marketing|2002-04-01|2|134
+Marketing|2023-07-01|2|142
+Marketing|2010-08-01|2|176
+Marketing|2020-07-01|2|157
+Marketing|2017-05-01|2|156
+Marketing|2004-09-01|2|169
+Marketing|2004-11-01|2|125
+Marketing|1998-07-01|2|156
+Marketing|2004-01-01|2|165
+Marketing|2006-11-01|2|134
+Marketing|2017-06-01|2|145
+Marketing|2003-03-01|2|159
+Marketing|2019-02-01|2|115
+Marketing|2013-09-01|2|152
+Marketing|2004-12-01|2|157
+Marketing|1996-07-01|2|148
+Marketing|2023-11-01|2|129
+Marketing|1998-01-01|2|147
+Marketing|2006-08-01|2|140
+Marketing|2017-03-01|2|134
+Marketing|1997-03-01|2|152
+Marketing|2007-01-01|2|134
+Marketing|2016-11-01|2|141
+Marketing|2011-02-01|2|127
+Marketing|2023-10-01|2|146
+Marketing|2017-09-01|2|124
+Marketing|2018-08-01|2|159
+Marketing|1998-12-01|2|144
+Marketing|2007-12-01|2|147
+Marketing|2016-08-01|2|161
+Marketing|2022-11-01|2|136
+Marketing|2015-12-01|2|149
+Marketing|2008-04-01|2|137
+Marketing|2006-01-01|2|154
+Marketing|2005-08-01|2|145
+Marketing|2014-12-01|2|127
+Marketing|2003-11-01|2|146
+Marketing|2024-05-01|2|127
+Marketing|1995-12-01|2|134
+Marketing|2003-01-01|2|154
+Marketing|2000-11-01|2|156
+Marketing|2020-04-01|2|146
+Marketing|2012-04-01|2|134
+Marketing|2025-04-01|2|148
+Marketing|2013-04-01|2|149
+Marketing|2024-03-01|2|151
+Marketing|2004-03-01|2|157
+Marketing|2022-05-01|2|106
+Marketing|2006-06-01|2|138
+Marketing|2000-07-01|2|144
+Marketing|2009-09-01|2|128
+Marketing|2013-12-01|2|133
+Marketing|1999-02-01|2|132
+Marketing|1997-11-01|2|174
+Marketing|1997-10-01|2|131
+Marketing|2004-08-01|2|144
+Operations|2021-07-01|9|146
+Operations|1996-09-01|9|136
+Operations|2019-03-01|9|158
+Operations|2016-02-01|9|141
+Operations|2019-08-01|9|162
+Operations|1998-02-01|9|129
+Operations|2011-02-01|9|100
+Operations|1996-06-01|9|143
+Operations|2014-12-01|9|150
+Operations|2003-10-01|9|147
+Operations|2023-08-01|9|137
+Operations|2004-06-01|9|151
+Operations|2003-12-01|9|148
+Operations|2014-01-01|9|138
+Operations|1999-10-01|9|145
+Operations|2010-08-01|9|143
+Operations|2019-05-01|9|122
+Operations|2016-11-01|9|166
+Operations|2015-12-01|9|162
+Operations|2018-01-01|9|128
+Operations|2024-07-01|9|145
+Operations|2011-10-01|9|154
+Operations|2013-12-01|9|145
+Operations|2008-07-01|9|154
+Operations|2009-10-01|9|139
+Operations|2017-07-01|9|152
+Operations|2020-05-01|9|158
+Operations|2002-08-01|9|149
+Operations|2009-09-01|9|148
+Operations|2002-12-01|9|128
+Operations|2000-07-01|9|144
+Operations|2021-04-01|9|142
+Operations|2016-04-01|9|133
+Operations|1998-09-01|9|149
+Operations|2001-11-01|9|136
+Operations|2003-03-01|9|146
+Operations|2019-07-01|9|144
+Operations|2007-01-01|9|132
+Operations|2010-06-01|9|138
+Operations|2012-01-01|9|138
+Operations|2012-10-01|9|143
+Operations|2016-05-01|9|143
+Operations|2009-07-01|9|143
+Operations|1997-07-01|9|147
+Operations|1997-09-01|9|146
+Operations|2014-11-01|9|138
+Operations|2006-09-01|9|130
+Operations|1995-09-01|9|142
+Operations|2003-06-01|9|136
+Operations|2014-06-01|9|145
+Operations|2024-06-01|9|137
+Operations|2000-12-01|9|157
+Operations|1996-04-01|9|113
+Operations|1996-03-01|9|157
+Operations|1997-04-01|9|142
+Operations|2012-09-01|9|141
+Operations|2016-10-01|9|130
+Operations|2010-10-01|9|144
+Operations|2018-06-01|9|139
+Operations|2024-12-01|9|144
+Operations|2009-08-01|9|153
+Operations|2019-09-01|9|166
+Operations|2014-07-01|9|140
+Operations|2018-09-01|9|128
+Operations|2024-09-01|9|140
+Operations|2021-01-01|9|156
+Operations|2020-06-01|9|128
+Operations|2005-05-01|9|173
+Operations|2007-05-01|9|138
+Operations|1996-01-01|9|146
+Operations|2004-02-01|9|149
+Operations|2005-02-01|9|121
+Operations|2008-05-01|9|137
+Operations|2012-08-01|9|141
+Operations|2013-02-01|9|144
+Operations|1997-06-01|9|161
+Operations|2008-06-01|9|140
+Operations|2022-02-01|9|132
+Operations|2021-09-01|9|136
+Operations|2012-04-01|9|132
+Operations|2008-09-01|9|143
+Operations|1995-10-01|9|133
+Operations|2017-10-01|9|118
+Operations|2008-02-01|9|132
+Operations|2005-06-01|9|149
+Operations|2003-01-01|9|167
+Operations|2011-05-01|9|142
+Operations|2011-11-01|9|125
+Operations|2007-10-01|9|142
+Operations|2004-11-01|9|141
+Operations|2001-08-01|9|158
+Operations|2011-09-01|9|136
+Operations|2018-02-01|9|135
+Operations|1998-08-01|9|128
+Operations|2015-07-01|9|128
+Operations|2000-06-01|9|146
+Operations|2004-12-01|9|149
+Operations|2020-03-01|9|127
+Operations|2004-09-01|9|130
+Operations|2007-11-01|9|151
+Operations|2025-05-01|9|154
+Operations|2001-10-01|9|156
+Operations|2022-05-01|9|127
+Operations|2004-05-01|9|154
+Operations|2010-11-01|9|143
+Operations|2003-08-01|9|144
+Operations|2006-12-01|9|154
+Operations|2019-10-01|9|130
+Operations|2024-02-01|9|147
+Operations|2020-10-01|9|128
+Operations|2013-04-01|9|166
+Operations|2009-02-01|9|130
+Operations|2024-01-01|9|158
+Operations|2004-08-01|9|146
+Operations|2013-06-01|9|138
+Operations|2017-09-01|9|129
+Operations|2012-11-01|9|147
+Operations|2010-07-01|9|133
+Operations|2022-11-01|9|134
+Operations|2001-01-01|9|144
+Operations|2007-04-01|9|155
+Operations|2019-12-01|9|162
+Operations|2001-03-01|9|148
+Operations|2015-02-01|9|140
+Operations|2010-01-01|9|161
+Operations|1998-04-01|9|142
+Operations|2002-03-01|9|144
+Operations|2010-05-01|9|143
+Operations|2020-01-01|9|143
+Operations|2010-03-01|9|164
+Operations|2013-08-01|9|147
+Operations|2006-10-01|9|131
+Operations|2009-12-01|9|142
+Operations|2014-05-01|9|147
+Operations|2009-04-01|9|145
+Operations|2009-11-01|9|133
+Operations|2001-05-01|9|150
+Operations|2016-09-01|9|134
+Operations|2011-03-01|9|148
+Operations|1996-07-01|9|150
+Operations|1998-01-01|9|164
+Operations|2022-09-01|9|122
+Operations|2018-12-01|9|154
+Operations|2000-09-01|9|136
+Operations|2004-01-01|9|154
+Operations|2017-02-01|9|138
+Operations|1999-07-01|9|144
+Operations|2021-11-01|9|125
+Operations|1997-03-01|9|143
+Operations|2002-05-01|9|145
+Operations|1999-12-01|9|148
+Operations|2003-05-01|9|140
+Operations|2007-09-01|9|124
+Operations|2019-02-01|9|106
+Operations|2011-01-01|9|129
+Operations|2014-02-01|9|133
+Operations|2008-08-01|9|142
+Operations|2023-07-01|9|136
+Operations|1996-12-01|9|148
+Operations|1996-08-01|9|173
+Operations|2017-08-01|9|147
+Operations|1997-05-01|9|150
+Operations|2006-05-01|9|155
+Operations|2018-11-01|9|136
+Operations|2019-04-01|9|158
+Operations|2002-04-01|9|129
+Operations|1998-11-01|9|131
+Operations|2015-08-01|9|159
+Operations|2001-12-01|9|130
+Operations|2016-08-01|9|166
+Operations|2023-10-01|9|126
+Operations|2007-07-01|9|147
+Operations|2015-10-01|9|163
+Operations|2004-07-01|9|135
+Operations|2011-04-01|9|143
+Operations|2017-01-01|9|148
+Operations|2002-01-01|9|122
+Operations|2005-01-01|9|121
+Operations|2003-04-01|9|136
+Operations|1998-03-01|9|137
+Operations|2010-04-01|9|142
+Operations|2010-12-01|9|154
+Operations|2005-03-01|9|157
+Operations|2002-06-01|9|147
+Operations|2011-12-01|9|166
+Operations|2001-02-01|9|132
+Operations|1998-06-01|9|145
+Operations|2004-03-01|9|142
+Operations|2023-09-01|9|139
+Operations|1999-01-01|9|139
+Operations|2007-02-01|9|130
+Operations|2021-03-01|9|153
+Operations|2000-02-01|9|129
+Operations|2021-10-01|9|169
+Operations|2020-02-01|9|143
+Operations|2001-09-01|9|149
+Operations|2022-06-01|9|127
+Operations|1996-10-01|9|142
+Operations|2006-11-01|9|136
+Operations|2006-08-01|9|149
+Operations|2019-06-01|9|134
+Operations|2005-12-01|9|131
+Operations|2006-06-01|9|128
+Operations|2007-06-01|9|131
+Operations|1998-05-01|9|115
+Operations|2005-04-01|9|144
+Operations|2001-04-01|9|151
+Operations|1999-02-01|9|122
+Operations|1996-05-01|9|144
+Operations|2013-05-01|9|122
+Operations|2022-04-01|9|150
+Operations|1996-02-01|9|124
+Operations|1999-05-01|9|137
+Operations|2018-03-01|9|142
+Operations|2006-07-01|9|153
+Operations|2012-07-01|9|154
+Operations|2003-07-01|9|156
+Operations|2020-07-01|9|150
+Operations|2012-05-01|9|136
+Operations|2018-05-01|9|131
+Operations|2023-02-01|9|140
+Operations|2009-01-01|9|134
+Operations|2006-01-01|9|171
+Operations|2005-11-01|9|142
+Operations|2011-08-01|9|135
+Operations|2011-06-01|9|155
+Operations|2020-09-01|9|135
+Operations|1998-10-01|9|147
+Operations|2000-03-01|9|156
+Operations|2005-09-01|9|120
+Operations|2000-01-01|9|149
+Operations|2005-08-01|9|150
+Operations|1996-11-01|9|142
+Operations|2002-11-01|9|153
+Operations|2012-06-01|9|131
+Operations|2022-12-01|9|128
+Operations|2013-07-01|9|138
+Operations|2015-11-01|9|133
+Operations|2022-08-01|9|135
+Operations|2013-03-01|9|147
+Operations|1998-12-01|9|123
+Operations|2020-11-01|9|144
+Operations|2008-04-01|9|155
+Operations|2012-02-01|9|131
+Operations|2000-10-01|9|143
+Operations|2025-06-01|9|141
+Operations|2007-08-01|9|139
+Operations|2020-04-01|9|130
+Operations|2000-05-01|9|141
+Operations|2009-06-01|9|129
+Operations|2007-12-01|9|152
+Operations|2002-02-01|9|136
+Operations|2000-08-01|9|133
+Operations|2021-02-01|9|131
+Operations|2025-04-01|9|150
+Operations|2013-11-01|9|144
+Operations|2008-01-01|9|151
+Operations|2024-03-01|9|145
+Operations|2018-08-01|9|126
+Operations|1999-08-01|9|163
+Operations|2019-11-01|9|134
+Operations|2025-01-01|9|170
+Operations|2023-04-01|9|138
+Operations|2024-05-01|9|125
+Operations|1999-04-01|9|122
+Operations|1995-12-01|9|135
+Operations|2025-03-01|9|148
+Operations|2009-05-01|9|143
+Operations|2012-12-01|9|122
+Operations|2024-11-01|9|135
+Operations|2014-04-01|9|149
+Operations|2002-07-01|9|141
+Operations|2014-08-01|9|163
+Operations|2000-11-01|9|162
+Operations|2008-03-01|9|156
+Operations|2006-04-01|9|147
+Operations|2022-01-01|9|147
+Operations|2007-03-01|9|112
+Operations|2012-03-01|9|143
+Operations|2008-10-01|9|134
+Operations|2008-12-01|9|145
+Operations|2015-03-01|9|144
+Operations|2018-10-01|9|140
+Operations|2017-03-01|9|149
+Operations|2016-06-01|9|134
+Operations|1997-08-01|9|134
+Operations|2023-05-01|9|142
+Operations|2000-04-01|9|147
+Operations|2021-08-01|9|135
+Operations|2023-03-01|9|150
+Operations|2011-07-01|9|144
+Operations|2010-09-01|9|147
+Operations|2022-10-01|9|132
+Operations|2014-10-01|9|126
+Operations|2016-12-01|9|132
+Operations|2021-05-01|9|126
+Operations|2005-10-01|9|124
+Operations|2003-02-01|9|125
+Operations|2023-11-01|9|113
+Operations|2017-12-01|9|106
+Operations|2024-08-01|9|160
+Operations|2021-06-01|9|143
+Operations|2018-04-01|9|139
+Operations|1997-11-01|9|133
+Operations|2014-03-01|9|165
+Operations|2020-12-01|9|147
+Operations|1997-12-01|9|127
+Operations|2021-12-01|9|130
+Operations|1997-01-01|9|126
+Operations|2009-03-01|9|152
+Operations|1999-03-01|9|150
+Operations|2019-01-01|9|146
+Operations|2016-07-01|9|174
+Operations|2018-07-01|9|166
+Operations|2015-04-01|9|142
+Operations|2016-01-01|9|141
+Operations|2003-11-01|9|151
+Operations|2023-12-01|9|152
+Operations|2017-06-01|9|156
+Operations|2017-04-01|9|138
+Operations|2017-11-01|9|142
+Operations|2004-04-01|9|158
+Operations|2001-06-01|9|162
+Operations|2025-02-01|9|135
+Operations|2015-09-01|9|151
+Operations|2013-01-01|9|125
+Operations|2022-07-01|9|147
+Operations|2014-09-01|9|149
+Operations|2015-05-01|9|132
+Operations|1999-11-01|9|157
+Operations|2025-08-01|9|17
+Operations|2006-03-01|9|149
+Operations|2020-08-01|9|140
+Operations|1997-02-01|9|143
+Operations|2004-10-01|9|127
+Operations|1995-11-01|9|122
+Operations|2024-10-01|9|152
+Operations|1999-09-01|9|132
+Operations|1997-10-01|9|130
+Operations|2013-10-01|9|143
+Operations|2001-07-01|9|113
+Operations|2025-07-01|9|156
+Operations|2005-07-01|9|153
+Operations|2023-01-01|9|151
+Operations|2008-11-01|9|121
+Operations|2024-04-01|9|129
+Operations|2002-10-01|9|134
+Operations|2013-09-01|9|133
+Operations|2010-02-01|9|155
+Operations|1998-07-01|9|136
+Operations|2022-03-01|9|154
+Operations|2006-02-01|9|131
+Operations|2015-01-01|9|145
+Operations|1995-08-01|9|106
+Operations|1999-06-01|9|128
+Operations|2017-05-01|9|145
+Operations|2003-09-01|9|141
+Operations|2015-06-01|9|133
+Operations|2016-03-01|9|122
+Operations|2002-09-01|9|136
+Operations|2023-06-01|9|140
+Product|2009-06-01|11|140
+Product|2010-10-01|11|135
+Product|1998-12-01|11|150
+Product|2025-08-01|11|12
+Product|1996-01-01|11|148
+Product|2003-05-01|11|141
+Product|2012-09-01|11|150
+Product|2011-09-01|11|120
+Product|2021-03-01|11|155
+Product|2021-09-01|11|146
+Product|1996-02-01|11|153
+Product|1997-07-01|11|151
+Product|2004-09-01|11|136
+Product|2013-02-01|11|137
+Product|1999-01-01|11|137
+Product|2024-10-01|11|129
+Product|2010-04-01|11|130
+Product|2000-09-01|11|145
+Product|2001-09-01|11|128
+Product|2019-03-01|11|160
+Product|2009-02-01|11|131
+Product|2017-01-01|11|154
+Product|2003-01-01|11|138
+Product|2007-05-01|11|143
+Product|2024-04-01|11|131
+Product|1999-11-01|11|154
+Product|2017-02-01|11|135
+Product|1996-04-01|11|133
+Product|2021-02-01|11|134
+Product|2018-08-01|11|136
+Product|2017-04-01|11|140
+Product|2004-05-01|11|147
+Product|2016-05-01|11|138
+Product|2013-05-01|11|151
+Product|2024-08-01|11|144
+Product|2014-02-01|11|125
+Product|2009-05-01|11|151
+Product|2016-11-01|11|155
+Product|2002-06-01|11|134
+Product|2012-06-01|11|128
+Product|2003-07-01|11|165
+Product|1998-09-01|11|133
+Product|2015-03-01|11|131
+Product|2000-06-01|11|154
+Product|2011-07-01|11|138
+Product|2013-11-01|11|132
+Product|2013-09-01|11|135
+Product|1996-08-01|11|142
+Product|2017-03-01|11|139
+Product|2002-12-01|11|141
+Product|2023-07-01|11|155
+Product|2017-06-01|11|151
+Product|2018-12-01|11|139
+Product|2019-09-01|11|143
+Product|1999-07-01|11|142
+Product|2001-06-01|11|144
+Product|2025-03-01|11|119
+Product|2014-07-01|11|151
+Product|2008-01-01|11|130
+Product|1998-03-01|11|142
+Product|1998-07-01|11|149
+Product|2014-10-01|11|130
+Product|1999-05-01|11|160
+Product|2012-05-01|11|138
+Product|2025-06-01|11|150
+Product|1995-11-01|11|159
+Product|2011-01-01|11|172
+Product|2006-02-01|11|140
+Product|2001-02-01|11|138
+Product|2015-08-01|11|132
+Product|2004-02-01|11|137
+Product|2002-08-01|11|142
+Product|2001-01-01|11|149
+Product|2022-01-01|11|151
+Product|1996-10-01|11|151
+Product|2020-03-01|11|149
+Product|2008-03-01|11|141
+Product|1997-09-01|11|137
+Product|2021-04-01|11|157
+Product|2018-03-01|11|135
+Product|2003-03-01|11|167
+Product|2011-10-01|11|148
+Product|2023-09-01|11|135
+Product|1998-05-01|11|123
+Product|2004-06-01|11|148
+Product|1997-02-01|11|130
+Product|2004-10-01|11|158
+Product|2019-08-01|11|152
+Product|2013-06-01|11|142
+Product|2000-05-01|11|133
+Product|1997-05-01|11|152
+Product|2006-10-01|11|121
+Product|2025-05-01|11|148
+Product|2007-01-01|11|140
+Product|2015-05-01|11|156
+Product|2013-03-01|11|131
+Product|2023-10-01|11|160
+Product|2001-11-01|11|145
+Product|2001-05-01|11|128
+Product|2019-12-01|11|113
+Product|2009-03-01|11|132
+Product|2016-07-01|11|139
+Product|1997-12-01|11|170
+Product|2010-12-01|11|132
+Product|2016-09-01|11|114
+Product|2018-05-01|11|136
+Product|2008-10-01|11|151
+Product|2012-08-01|11|151
+Product|2023-08-01|11|135
+Product|2013-04-01|11|132
+Product|2019-10-01|11|114
+Product|2020-08-01|11|128
+Product|2019-06-01|11|145
+Product|2016-04-01|11|131
+Product|2001-04-01|11|149
+Product|2012-03-01|11|147
+Product|1998-06-01|11|146
+Product|2005-11-01|11|130
+Product|1995-12-01|11|143
+Product|2014-03-01|11|133
+Product|2005-04-01|11|172
+Product|2024-09-01|11|136
+Product|2022-08-01|11|154
+Product|2022-07-01|11|139
+Product|2018-02-01|11|140
+Product|2006-04-01|11|150
+Product|2012-10-01|11|170
+Product|2010-09-01|11|145
+Product|1996-12-01|11|166
+Product|2016-06-01|11|148
+Product|2024-11-01|11|145
+Product|2020-06-01|11|136
+Product|2010-11-01|11|131
+Product|2024-02-01|11|143
+Product|2002-10-01|11|149
+Product|2014-12-01|11|150
+Product|2022-02-01|11|150
+Product|2010-07-01|11|157
+Product|1999-03-01|11|138
+Product|2014-08-01|11|137
+Product|2005-05-01|11|151
+Product|2020-12-01|11|154
+Product|2018-07-01|11|164
+Product|2002-05-01|11|139
+Product|1999-10-01|11|161
+Product|1997-06-01|11|148
+Product|2002-07-01|11|145
+Product|2006-08-01|11|117
+Product|2005-10-01|11|123
+Product|1996-07-01|11|136
+Product|2002-02-01|11|121
+Product|2000-10-01|11|143
+Product|2008-07-01|11|151
+Product|1997-04-01|11|124
+Product|1997-08-01|11|146
+Product|2013-07-01|11|147
+Product|2001-10-01|11|150
+Product|2009-10-01|11|146
+Product|2006-12-01|11|141
+Product|2004-07-01|11|153
+Product|1997-03-01|11|133
+Product|2011-06-01|11|148
+Product|2019-07-01|11|139
+Product|2023-05-01|11|137
+Product|2004-01-01|11|147
+Product|1997-01-01|11|154
+Product|2002-11-01|11|154
+Product|2008-06-01|11|151
+Product|1995-09-01|11|127
+Product|1999-09-01|11|146
+Product|2010-05-01|11|134
+Product|2014-09-01|11|120
+Product|2012-01-01|11|152
+Product|2004-11-01|11|126
+Product|2003-11-01|11|134
+Product|2006-07-01|11|143
+Product|2007-10-01|11|144
+Product|2007-06-01|11|137
+Product|1996-06-01|11|146
+Product|2006-11-01|11|143
+Product|2020-04-01|11|146
+Product|2009-04-01|11|127
+Product|2024-06-01|11|141
+Product|2008-12-01|11|158
+Product|1998-04-01|11|138
+Product|2002-04-01|11|133
+Product|1997-10-01|11|148
+Product|2014-05-01|11|147
+Product|2023-03-01|11|133
+Product|2023-06-01|11|152
+Product|1997-11-01|11|149
+Product|2013-10-01|11|124
+Product|1995-08-01|11|129
+Product|2022-12-01|11|145
+Product|2004-08-01|11|127
+Product|2012-12-01|11|162
+Product|2005-12-01|11|131
+Product|1998-02-01|11|138
+Product|2023-04-01|11|140
+Product|2018-11-01|11|137
+Product|2007-04-01|11|132
+Product|2017-09-01|11|143
+Product|2022-11-01|11|159
+Product|2003-10-01|11|132
+Product|2003-04-01|11|126
+Product|2017-11-01|11|119
+Product|2010-02-01|11|131
+Product|2015-02-01|11|119
+Product|2024-07-01|11|147
+Product|2023-02-01|11|108
+Product|2021-01-01|11|148
+Product|2017-12-01|11|142
+Product|2007-12-01|11|154
+Product|2000-08-01|11|137
+Product|2015-04-01|11|128
+Product|1999-08-01|11|148
+Product|2009-07-01|11|154
+Product|2001-07-01|11|129
+Product|2021-05-01|11|158
+Product|2001-12-01|11|133
+Product|2015-09-01|11|139
+Product|2022-03-01|11|141
+Product|2016-10-01|11|134
+Product|2001-03-01|11|148
+Product|2021-11-01|11|123
+Product|2016-02-01|11|134
+Product|2011-02-01|11|136
+Product|2025-07-01|11|146
+Product|2008-04-01|11|143
+Product|1999-02-01|11|134
+Product|1998-11-01|11|149
+Product|2010-08-01|11|125
+Product|2020-02-01|11|124
+Product|2012-11-01|11|155
+Product|2022-10-01|11|163
+Product|2017-10-01|11|124
+Product|1996-09-01|11|160
+Product|2000-11-01|11|131
+Product|2011-08-01|11|151
+Product|2020-09-01|11|126
+Product|2025-04-01|11|139
+Product|2000-07-01|11|137
+Product|2021-10-01|11|144
+Product|2008-11-01|11|139
+Product|2000-02-01|11|132
+Product|2005-06-01|11|129
+Product|2009-11-01|11|145
+Product|1999-06-01|11|150
+Product|2013-08-01|11|151
+Product|2025-02-01|11|132
+Product|2020-10-01|11|130
+Product|2013-01-01|11|141
+Product|2004-04-01|11|132
+Product|2015-11-01|11|155
+Product|2008-09-01|11|142
+Product|2009-12-01|11|145
+Product|2015-06-01|11|143
+Product|2012-02-01|11|135
+Product|2019-05-01|11|141
+Product|2007-07-01|11|146
+Product|2016-08-01|11|143
+Product|2006-01-01|11|152
+Product|2006-06-01|11|139
+Product|2018-01-01|11|147
+Product|2019-02-01|11|148
+Product|2008-02-01|11|135
+Product|2020-01-01|11|129
+Product|2015-12-01|11|151
+Product|2005-09-01|11|158
+Product|2004-03-01|11|162
+Product|2019-11-01|11|131
+Product|2003-06-01|11|120
+Product|2018-10-01|11|132
+Product|2008-08-01|11|153
+Product|2014-06-01|11|150
+Product|2005-08-01|11|146
+Product|2024-12-01|11|137
+Product|2010-06-01|11|133
+Product|2023-01-01|11|155
+Product|2008-05-01|11|136
+Product|2007-03-01|11|143
+Product|2011-05-01|11|144
+Product|2011-12-01|11|146
+Product|2020-05-01|11|126
+Product|2014-01-01|11|134
+Product|2002-03-01|11|136
+Product|2022-06-01|11|150
+Product|2000-03-01|11|149
+Product|2021-08-01|11|132
+Product|2024-01-01|11|136
+Product|2005-01-01|11|141
+Product|2021-06-01|11|128
+Product|2002-01-01|11|126
+Product|1998-01-01|11|118
+Product|2011-04-01|11|144
+Product|1999-12-01|11|167
+Product|2018-06-01|11|128
+Product|2005-02-01|11|134
+Product|2016-12-01|11|157
+Product|2009-08-01|11|144
+Product|1996-11-01|11|124
+Product|1998-08-01|11|157
+Product|2005-03-01|11|126
+Product|2022-05-01|11|125
+Product|2016-03-01|11|149
+Product|2006-03-01|11|146
+Product|2003-09-01|11|134
+Product|2018-09-01|11|152
+Product|2017-05-01|11|161
+Product|2007-02-01|11|133
+Product|2023-11-01|11|148
+Product|2011-11-01|11|145
+Product|2017-07-01|11|165
+Product|1999-04-01|11|122
+Product|1998-10-01|11|130
+Product|2017-08-01|11|139
+Product|2019-01-01|11|140
+Product|2023-12-01|11|147
+Product|2020-07-01|11|159
+Product|1996-03-01|11|157
+Product|2000-01-01|11|154
+Product|2000-12-01|11|143
+Product|2007-09-01|11|146
+Product|2006-05-01|11|138
+Product|2009-01-01|11|164
+Product|2015-10-01|11|136
+Product|2004-12-01|11|153
+Product|2012-04-01|11|124
+Product|2014-11-01|11|126
+Product|2002-09-01|11|137
+Product|2015-01-01|11|145
+Product|2010-03-01|11|131
+Product|2010-01-01|11|146
+Product|2001-08-01|11|141
+Product|2024-05-01|11|144
+Product|2024-03-01|11|141
+Product|2016-01-01|11|134
+Product|2014-04-01|11|144
+Product|1996-05-01|11|129
+Product|2005-07-01|11|130
+Product|2021-12-01|11|153
+Product|2006-09-01|11|147
+Product|2022-04-01|11|148
+Product|2000-04-01|11|162
+Product|2009-09-01|11|150
+Product|2022-09-01|11|159
+Product|2003-02-01|11|138
+Product|2007-11-01|11|129
+Product|2025-01-01|11|127
+Product|2003-08-01|11|127
+Product|2007-08-01|11|134
+Product|2013-12-01|11|138
+Product|2021-07-01|11|126
+Product|2020-11-01|11|134
+Product|2018-04-01|11|150
+Product|1995-10-01|11|111
+Product|2019-04-01|11|130
+Product|2011-03-01|11|130
+Product|2015-07-01|11|138
+Product|2012-07-01|11|159
+Product|2003-12-01|11|151
+Research|2000-08-01|13|157
+Research|2000-09-01|13|147
+Research|1996-12-01|13|151
+Research|2018-08-01|13|140
+Research|2005-07-01|13|143
+Research|1997-10-01|13|145
+Research|1995-11-01|13|144
+Research|1998-12-01|13|140
+Research|2009-10-01|13|128
+Research|2002-06-01|13|145
+Research|2024-12-01|13|140
+Research|2012-03-01|13|157
+Research|2024-09-01|13|161
+Research|2014-03-01|13|152
+Research|2024-04-01|13|148
+Research|2025-08-01|13|18
+Research|2004-10-01|13|141
+Research|2009-09-01|13|114
+Research|2007-02-01|13|127
+Research|2010-08-01|13|140
+Research|2002-09-01|13|141
+Research|2014-10-01|13|145
+Research|2007-05-01|13|135
+Research|1999-12-01|13|160
+Research|2021-01-01|13|126
+Research|2001-01-01|13|110
+Research|2004-06-01|13|160
+Research|2009-07-01|13|142
+Research|2016-08-01|13|148
+Research|2015-09-01|13|149
+Research|2023-07-01|13|136
+Research|2011-07-01|13|143
+Research|2013-05-01|13|147
+Research|2020-03-01|13|141
+Research|1999-03-01|13|130
+Research|2002-03-01|13|121
+Research|2022-05-01|13|140
+Research|2010-01-01|13|142
+Research|2021-06-01|13|138
+Research|2007-12-01|13|129
+Research|2016-02-01|13|140
+Research|2017-07-01|13|130
+Research|2001-07-01|13|147
+Research|2008-06-01|13|138
+Research|2001-06-01|13|145
+Research|2001-05-01|13|159
+Research|2018-04-01|13|137
+Research|2023-03-01|13|168
+Research|2000-05-01|13|122
+Research|2020-05-01|13|150
+Research|2017-12-01|13|162
+Research|1999-02-01|13|130
+Research|1998-04-01|13|146
+Research|2013-04-01|13|146
+Research|1996-10-01|13|166
+Research|2014-02-01|13|136
+Research|2003-01-01|13|145
+Research|2016-10-01|13|147
+Research|1997-08-01|13|148
+Research|2007-08-01|13|164
+Research|2022-06-01|13|147
+Research|2019-09-01|13|127
+Research|2012-04-01|13|181
+Research|1998-03-01|13|149
+Research|2008-03-01|13|162
+Research|2006-10-01|13|149
+Research|2001-03-01|13|137
+Research|1999-09-01|13|126
+Research|2017-08-01|13|160
+Research|2002-07-01|13|129
+Research|2012-12-01|13|160
+Research|2012-11-01|13|142
+Research|2023-05-01|13|149
+Research|2009-12-01|13|129
+Research|2020-10-01|13|150
+Research|2005-05-01|13|161
+Research|2015-08-01|13|161
+Research|2024-10-01|13|123
+Research|2003-09-01|13|130
+Research|2008-09-01|13|145
+Research|2001-12-01|13|163
+Research|2011-01-01|13|151
+Research|2001-02-01|13|122
+Research|2002-08-01|13|162
+Research|2022-12-01|13|151
+Research|2005-02-01|13|145
+Research|2007-01-01|13|139
+Research|2019-11-01|13|139
+Research|2025-01-01|13|158
+Research|1996-11-01|13|126
+Research|2005-12-01|13|139
+Research|2004-07-01|13|155
+Research|1995-10-01|13|143
+Research|2001-10-01|13|155
+Research|2019-06-01|13|126
+Research|2009-06-01|13|147
+Research|2006-03-01|13|147
+Research|2019-07-01|13|148
+Research|2013-06-01|13|130
+Research|2002-05-01|13|135
+Research|2003-02-01|13|117
+Research|2004-08-01|13|138
+Research|2010-10-01|13|150
+Research|2012-05-01|13|128
+Research|2008-10-01|13|180
+Research|2023-10-01|13|141
+Research|2020-02-01|13|137
+Research|2016-09-01|13|144
+Research|1999-11-01|13|148
+Research|2011-10-01|13|128
+Research|2022-03-01|13|136
+Research|2001-09-01|13|133
+Research|1999-04-01|13|145
+Research|1998-10-01|13|141
+Research|1997-03-01|13|154
+Research|2024-01-01|13|160
+Research|2000-11-01|13|130
+Research|2004-11-01|13|133
+Research|2011-04-01|13|163
+Research|2013-10-01|13|136
+Research|2020-08-01|13|148
+Research|2019-08-01|13|139
+Research|2008-11-01|13|158
+Research|2000-04-01|13|119
+Research|2022-08-01|13|164
+Research|2006-12-01|13|138
+Research|1998-05-01|13|139
+Research|2015-12-01|13|145
+Research|2000-12-01|13|159
+Research|2024-03-01|13|126
+Research|2000-03-01|13|150
+Research|1997-01-01|13|165
+Research|2010-03-01|13|137
+Research|2024-11-01|13|160
+Research|2024-08-01|13|142
+Research|2018-07-01|13|130
+Research|2009-05-01|13|129
+Research|1998-01-01|13|129
+Research|2003-12-01|13|136
+Research|2008-01-01|13|156
+Research|2020-07-01|13|125
+Research|2022-01-01|13|140
+Research|2003-08-01|13|125
+Research|1996-03-01|13|156
+Research|2025-03-01|13|171
+Research|2009-02-01|13|155
+Research|1997-07-01|13|154
+Research|1998-07-01|13|119
+Research|2003-11-01|13|125
+Research|2021-07-01|13|148
+Research|2010-11-01|13|136
+Research|1997-12-01|13|165
+Research|2017-06-01|13|131
+Research|2010-09-01|13|151
+Research|2015-03-01|13|139
+Research|2013-07-01|13|153
+Research|2014-05-01|13|125
+Research|1995-08-01|13|122
+Research|2023-01-01|13|152
+Research|2016-05-01|13|160
+Research|2016-06-01|13|141
+Research|2008-12-01|13|138
+Research|2006-04-01|13|135
+Research|2005-08-01|13|144
+Research|2021-02-01|13|134
+Research|2004-03-01|13|125
+Research|2003-03-01|13|156
+Research|2014-12-01|13|136
+Research|2015-05-01|13|149
+Research|2006-06-01|13|143
+Research|2022-11-01|13|131
+Research|2022-02-01|13|126
+Research|1998-02-01|13|115
+Research|1998-08-01|13|128
+Research|1997-09-01|13|153
+Research|2021-04-01|13|138
+Research|2008-02-01|13|140
+Research|2006-08-01|13|159
+Research|2023-04-01|13|148
+Research|2000-06-01|13|138
+Research|1996-07-01|13|147
+Research|2008-08-01|13|155
+Research|2000-07-01|13|142
+Research|2025-06-01|13|137
+Research|2014-04-01|13|138
+Research|2023-02-01|13|138
+Research|2008-07-01|13|121
+Research|2018-10-01|13|142
+Research|2022-10-01|13|146
+Research|2005-10-01|13|141
+Research|1996-06-01|13|126
+Research|1997-04-01|13|138
+Research|2020-12-01|13|135
+Research|2011-03-01|13|166
+Research|2003-04-01|13|153
+Research|2014-11-01|13|115
+Research|2006-02-01|13|141
+Research|2015-02-01|13|156
+Research|2011-06-01|13|138
+Research|2007-03-01|13|122
+Research|1995-09-01|13|160
+Research|2002-12-01|13|151
+Research|2020-04-01|13|145
+Research|2007-11-01|13|139
+Research|2016-07-01|13|143
+Research|2011-05-01|13|134
+Research|1998-09-01|13|141
+Research|2017-10-01|13|152
+Research|2013-08-01|13|146
+Research|2001-08-01|13|149
+Research|2022-04-01|13|128
+Research|2003-10-01|13|123
+Research|2022-09-01|13|155
+Research|2002-02-01|13|92
+Research|2016-01-01|13|143
+Research|2023-06-01|13|142
+Research|2013-11-01|13|131
+Research|2010-04-01|13|149
+Research|2010-12-01|13|158
+Research|2005-01-01|13|152
+Research|2006-09-01|13|146
+Research|1999-01-01|13|140
+Research|2004-05-01|13|139
+Research|2014-01-01|13|161
+Research|2020-09-01|13|126
+Research|2011-02-01|13|124
+Research|2020-11-01|13|150
+Research|2016-04-01|13|143
+Research|2025-02-01|13|114
+Research|1995-12-01|13|145
+Research|2021-10-01|13|137
+Research|2021-11-01|13|119
+Research|2019-03-01|13|145
+Research|1999-05-01|13|149
+Research|2018-02-01|13|144
+Research|2012-06-01|13|132
+Research|2024-02-01|13|121
+Research|2012-01-01|13|149
+Research|2025-05-01|13|124
+Research|2016-03-01|13|155
+Research|2014-07-01|13|149
+Research|1997-06-01|13|131
+Research|2017-04-01|13|133
+Research|2019-12-01|13|167
+Research|2012-07-01|13|169
+Research|1997-11-01|13|156
+Research|2012-10-01|13|145
+Research|2015-01-01|13|133
+Research|2009-11-01|13|159
+Research|2012-09-01|13|136
+Research|1996-01-01|13|116
+Research|2018-05-01|13|143
+Research|2018-09-01|13|158
+Research|1997-05-01|13|140
+Research|2013-09-01|13|129
+Research|1996-09-01|13|129
+Research|2017-09-01|13|142
+Research|2007-09-01|13|133
+Research|1996-05-01|13|145
+Research|2006-05-01|13|151
+Research|2000-01-01|13|139
+Research|2011-09-01|13|147
+Research|2025-04-01|13|132
+Research|2016-12-01|13|153
+Research|2010-06-01|13|150
+Research|2004-09-01|13|137
+Research|2017-05-01|13|146
+Research|2020-06-01|13|128
+Research|2024-07-01|13|181
+Research|2019-01-01|13|144
+Research|2015-11-01|13|145
+Research|2003-05-01|13|147
+Research|2019-02-01|13|121
+Research|2010-07-01|13|155
+Research|2023-11-01|13|146
+Research|2000-10-01|13|165
+Research|2011-08-01|13|146
+Research|2023-09-01|13|143
+Research|2005-11-01|13|131
+Research|2022-07-01|13|158
+Research|2005-04-01|13|132
+Research|2018-06-01|13|149
+Research|2013-12-01|13|154
+Research|2012-02-01|13|144
+Research|2024-06-01|13|120
+Research|2019-10-01|13|164
+Research|2006-07-01|13|158
+Research|2015-10-01|13|147
+Research|2009-01-01|13|149
+Research|2014-06-01|13|158
+Research|1996-08-01|13|143
+Research|2023-08-01|13|145
+Research|2007-10-01|13|146
+Research|1999-08-01|13|154
+Research|2011-12-01|13|129
+Research|2018-03-01|13|141
+Research|2017-02-01|13|135
+Research|2004-04-01|13|148
+Research|2003-07-01|13|169
+Research|1999-10-01|13|130
+Research|2004-12-01|13|148
+Research|2006-11-01|13|144
+Research|2020-01-01|13|170
+Research|2008-05-01|13|145
+Research|2015-06-01|13|158
+Research|2000-02-01|13|124
+Research|2009-08-01|13|134
+Research|1996-04-01|13|137
+Research|2007-07-01|13|154
+Research|2012-08-01|13|147
+Research|2009-04-01|13|138
+Research|2021-03-01|13|135
+Research|2014-09-01|13|136
+Research|2019-04-01|13|137
+Research|2018-01-01|13|159
+Research|2011-11-01|13|124
+Research|2025-07-01|13|128
+Research|1997-02-01|13|129
+Research|2005-03-01|13|123
+Research|2016-11-01|13|129
+Research|2021-12-01|13|125
+Research|2015-07-01|13|145
+Research|2021-08-01|13|125
+Research|2014-08-01|13|143
+Research|2005-06-01|13|138
+Research|2004-01-01|13|157
+Research|2024-05-01|13|134
+Research|2001-11-01|13|147
+Research|1999-07-01|13|154
+Research|2010-02-01|13|142
+Research|2023-12-01|13|173
+Research|2018-11-01|13|130
+Research|2015-04-01|13|129
+Research|2001-04-01|13|147
+Research|2021-09-01|13|157
+Research|1998-11-01|13|147
+Research|2010-05-01|13|141
+Research|2017-03-01|13|156
+Research|2004-02-01|13|123
+Research|2002-11-01|13|158
+Research|2013-02-01|13|119
+Research|2021-05-01|13|132
+Research|2002-01-01|13|143
+Research|2018-12-01|13|134
+Research|2013-03-01|13|143
+Research|2019-05-01|13|154
+Research|2013-01-01|13|159
+Research|1996-02-01|13|129
+Research|2005-09-01|13|154
+Research|1999-06-01|13|150
+Research|2007-04-01|13|126
+Research|2007-06-01|13|151
+Research|2002-10-01|13|159
+Research|2008-04-01|13|127
+Research|2017-01-01|13|133
+Research|2009-03-01|13|142
+Research|2006-01-01|13|142
+Research|2002-04-01|13|120
+Research|1998-06-01|13|124
+Research|2003-06-01|13|134
+Research|2017-11-01|13|148
+Sales|2022-11-01|1|143
+Sales|2014-11-01|1|153
+Sales|2002-12-01|1|125
+Sales|2019-07-01|1|126
+Sales|2005-09-01|1|151
+Sales|2011-02-01|1|134
+Sales|1996-10-01|1|154
+Sales|1997-02-01|1|134
+Sales|2021-02-01|1|119
+Sales|2015-07-01|1|113
+Sales|2010-09-01|1|126
+Sales|2019-12-01|1|152
+Sales|1996-08-01|1|150
+Sales|2002-10-01|1|170
+Sales|2005-12-01|1|143
+Sales|2006-07-01|1|151
+Sales|2024-12-01|1|130
+Sales|1999-10-01|1|132
+Sales|2000-04-01|1|144
+Sales|2000-09-01|1|135
+Sales|2015-04-01|1|130
+Sales|2013-09-01|1|154
+Sales|2019-02-01|1|148
+Sales|2003-04-01|1|167
+Sales|2001-03-01|1|169
+Sales|2015-11-01|1|137
+Sales|2002-02-01|1|130
+Sales|2016-08-01|1|153
+Sales|2008-01-01|1|154
+Sales|2022-12-01|1|162
+Sales|1999-11-01|1|141
+Sales|2021-03-01|1|133
+Sales|2006-08-01|1|124
+Sales|1997-07-01|1|133
+Sales|2003-09-01|1|148
+Sales|2012-11-01|1|119
+Sales|2009-02-01|1|129
+Sales|1997-08-01|1|164
+Sales|2011-01-01|1|150
+Sales|2008-08-01|1|143
+Sales|2009-12-01|1|145
+Sales|2014-03-01|1|152
+Sales|2001-04-01|1|145
+Sales|2014-06-01|1|161
+Sales|2021-05-01|1|142
+Sales|2010-07-01|1|146
+Sales|2019-05-01|1|161
+Sales|2023-05-01|1|145
+Sales|2012-03-01|1|139
+Sales|2023-06-01|1|123
+Sales|2017-07-01|1|143
+Sales|2003-12-01|1|144
+Sales|2020-01-01|1|144
+Sales|2015-03-01|1|161
+Sales|2012-04-01|1|125
+Sales|2024-05-01|1|142
+Sales|2006-03-01|1|130
+Sales|2001-05-01|1|135
+Sales|2010-08-01|1|143
+Sales|2019-10-01|1|162
+Sales|2017-03-01|1|137
+Sales|2008-07-01|1|150
+Sales|2017-01-01|1|144
+Sales|2018-06-01|1|134
+Sales|2024-01-01|1|155
+Sales|2016-11-01|1|144
+Sales|2013-11-01|1|120
+Sales|2002-09-01|1|130
+Sales|2020-12-01|1|129
+Sales|1995-09-01|1|131
+Sales|2004-11-01|1|147
+Sales|1998-03-01|1|165
+Sales|2008-04-01|1|145
+Sales|2018-01-01|1|153
+Sales|2002-11-01|1|134
+Sales|2003-05-01|1|135
+Sales|2010-12-01|1|136
+Sales|2001-08-01|1|158
+Sales|2017-05-01|1|156
+Sales|2005-05-01|1|136
+Sales|2001-02-01|1|126
+Sales|2011-09-01|1|124
+Sales|2015-05-01|1|131
+Sales|2005-02-01|1|124
+Sales|2019-06-01|1|161
+Sales|2020-11-01|1|147
+Sales|2004-08-01|1|134
+Sales|2004-01-01|1|158
+Sales|2000-02-01|1|137
+Sales|2012-09-01|1|151
+Sales|2005-11-01|1|139
+Sales|2018-08-01|1|136
+Sales|2014-02-01|1|140
+Sales|2020-07-01|1|142
+Sales|2019-11-01|1|137
+Sales|1997-01-01|1|154
+Sales|1996-01-01|1|146
+Sales|2012-01-01|1|159
+Sales|2014-01-01|1|136
+Sales|2005-10-01|1|147
+Sales|2006-09-01|1|128
+Sales|2001-06-01|1|161
+Sales|2006-02-01|1|125
+Sales|2002-05-01|1|144
+Sales|2011-12-01|1|113
+Sales|2016-02-01|1|148
+Sales|2008-09-01|1|137
+Sales|2005-03-01|1|124
+Sales|2021-08-01|1|137
+Sales|2012-12-01|1|150
+Sales|2025-05-01|1|146
+Sales|1995-10-01|1|133
+Sales|2020-02-01|1|113
+Sales|2015-09-01|1|150
+Sales|2015-06-01|1|136
+Sales|2009-11-01|1|136
+Sales|2018-03-01|1|126
+Sales|1998-11-01|1|151
+Sales|2011-11-01|1|149
+Sales|2016-01-01|1|161
+Sales|2006-11-01|1|142
+Sales|2008-02-01|1|146
+Sales|2025-02-01|1|150
+Sales|2023-02-01|1|98
+Sales|2005-01-01|1|146
+Sales|2006-10-01|1|148
+Sales|2023-08-01|1|166
+Sales|2023-03-01|1|143
+Sales|2000-12-01|1|156
+Sales|2007-08-01|1|151
+Sales|2000-11-01|1|155
+Sales|1998-12-01|1|142
+Sales|2022-07-01|1|145
+Sales|2018-02-01|1|125
+Sales|2002-01-01|1|144
+Sales|2022-04-01|1|144
+Sales|2024-10-01|1|160
+Sales|2017-10-01|1|152
+Sales|2014-04-01|1|136
+Sales|1997-09-01|1|131
+Sales|1997-03-01|1|146
+Sales|2000-05-01|1|143
+Sales|2022-02-01|1|113
+Sales|2004-03-01|1|124
+Sales|2006-05-01|1|163
+Sales|2024-02-01|1|157
+Sales|2020-05-01|1|133
+Sales|1999-04-01|1|128
+Sales|2014-08-01|1|136
+Sales|2019-09-01|1|143
+Sales|2008-06-01|1|144
+Sales|2011-08-01|1|130
+Sales|2014-12-01|1|132
+Sales|2010-05-01|1|125
+Sales|2018-11-01|1|132
+Sales|2023-10-01|1|142
+Sales|2018-05-01|1|158
+Sales|2013-02-01|1|137
+Sales|2013-10-01|1|153
+Sales|2012-10-01|1|144
+Sales|2023-07-01|1|157
+Sales|2000-08-01|1|141
+Sales|1996-06-01|1|144
+Sales|2022-01-01|1|154
+Sales|2012-06-01|1|184
+Sales|2004-12-01|1|147
+Sales|2009-09-01|1|132
+Sales|1998-06-01|1|150
+Sales|1999-06-01|1|117
+Sales|2022-08-01|1|152
+Sales|2017-06-01|1|137
+Sales|2024-04-01|1|135
+Sales|2008-10-01|1|136
+Sales|2025-07-01|1|140
+Sales|2020-09-01|1|146
+Sales|2017-11-01|1|137
+Sales|1998-01-01|1|147
+Sales|2022-03-01|1|162
+Sales|2004-04-01|1|139
+Sales|2019-08-01|1|145
+Sales|2011-10-01|1|139
+Sales|2019-04-01|1|140
+Sales|2002-06-01|1|123
+Sales|2004-10-01|1|154
+Sales|2024-11-01|1|118
+Sales|2018-10-01|1|140
+Sales|2005-04-01|1|132
+Sales|2004-05-01|1|121
+Sales|2025-01-01|1|139
+Sales|2016-06-01|1|127
+Sales|2023-12-01|1|155
+Sales|2005-07-01|1|168
+Sales|2003-10-01|1|142
+Sales|2000-03-01|1|147
+Sales|2010-01-01|1|137
+Sales|2012-05-01|1|161
+Sales|2004-09-01|1|153
+Sales|1996-11-01|1|142
+Sales|2007-11-01|1|146
+Sales|1998-10-01|1|137
+Sales|2001-12-01|1|142
+Sales|2017-09-01|1|135
+Sales|2017-02-01|1|131
+Sales|2020-03-01|1|160
+Sales|2002-03-01|1|149
+Sales|1998-02-01|1|143
+Sales|2001-07-01|1|143
+Sales|2014-09-01|1|126
+Sales|1997-12-01|1|175
+Sales|2024-09-01|1|138
+Sales|2000-07-01|1|157
+Sales|1997-06-01|1|135
+Sales|2001-09-01|1|147
+Sales|2007-04-01|1|147
+Sales|2010-06-01|1|123
+Sales|2024-03-01|1|150
+Sales|2002-07-01|1|153
+Sales|2006-12-01|1|125
+Sales|2018-04-01|1|143
+Sales|2015-08-01|1|141
+Sales|2010-10-01|1|132
+Sales|2009-08-01|1|130
+Sales|2024-08-01|1|133
+Sales|2012-07-01|1|145
+Sales|2015-12-01|1|142
+Sales|2009-07-01|1|133
+Sales|2013-06-01|1|124
+Sales|2009-10-01|1|139
+Sales|1996-07-01|1|132
+Sales|2023-09-01|1|147
+Sales|2009-01-01|1|148
+Sales|2006-06-01|1|129
+Sales|2024-07-01|1|155
+Sales|2003-08-01|1|144
+Sales|1996-12-01|1|124
+Sales|2019-01-01|1|163
+Sales|2003-11-01|1|132
+Sales|2014-10-01|1|130
+Sales|2020-10-01|1|135
+Sales|2004-06-01|1|142
+Sales|1999-08-01|1|133
+Sales|2022-05-01|1|141
+Sales|1999-09-01|1|129
+Sales|2018-12-01|1|125
+Sales|2018-09-01|1|129
+Sales|2008-05-01|1|155
+Sales|2021-09-01|1|139
+Sales|2017-04-01|1|140
+Sales|2025-08-01|1|13
+Sales|1998-09-01|1|132
+Sales|2003-06-01|1|124
+Sales|2008-03-01|1|165
+Sales|2010-04-01|1|130
+Sales|2000-10-01|1|148
+Sales|2008-12-01|1|169
+Sales|2009-04-01|1|147
+Sales|2005-06-01|1|147
+Sales|2016-05-01|1|148
+Sales|1996-05-01|1|143
+Sales|2025-04-01|1|115
+Sales|2002-04-01|1|123
+Sales|2007-03-01|1|138
+Sales|2015-01-01|1|156
+Sales|2016-12-01|1|146
+Sales|2011-03-01|1|149
+Sales|2023-11-01|1|146
+Sales|1995-12-01|1|150
+Sales|2021-12-01|1|153
+Sales|2024-06-01|1|138
+Sales|2009-06-01|1|157
+Sales|1997-10-01|1|151
+Sales|2015-10-01|1|164
+Sales|2018-07-01|1|157
+Sales|1999-05-01|1|141
+Sales|1995-08-01|1|136
+Sales|1998-08-01|1|137
+Sales|2022-06-01|1|152
+Sales|2013-07-01|1|152
+Sales|2021-04-01|1|128
+Sales|2021-06-01|1|138
+Sales|2001-11-01|1|146
+Sales|2011-04-01|1|150
+Sales|2008-11-01|1|119
+Sales|1996-02-01|1|158
+Sales|1997-11-01|1|149
+Sales|2007-09-01|1|144
+Sales|2007-02-01|1|118
+Sales|2003-01-01|1|140
+Sales|2016-04-01|1|137
+Sales|2022-09-01|1|148
+Sales|2001-10-01|1|137
+Sales|2000-01-01|1|132
+Sales|1999-03-01|1|163
+Sales|2000-06-01|1|158
+Sales|2019-03-01|1|139
+Sales|1998-04-01|1|138
+Sales|2023-04-01|1|124
+Sales|1998-07-01|1|137
+Sales|2012-08-01|1|167
+Sales|2021-11-01|1|133
+Sales|1999-01-01|1|139
+Sales|2007-07-01|1|147
+Sales|1999-07-01|1|157
+Sales|2016-09-01|1|136
+Sales|2025-03-01|1|139
+Sales|2006-01-01|1|152
+Sales|1998-05-01|1|139
+Sales|2020-08-01|1|145
+Sales|1999-02-01|1|124
+Sales|2021-10-01|1|140
+Sales|2023-01-01|1|130
+Sales|2013-04-01|1|149
+Sales|2014-05-01|1|128
+Sales|2025-06-01|1|161
+Sales|2015-02-01|1|131
+Sales|2003-02-01|1|128
+Sales|2013-03-01|1|160
+Sales|2006-04-01|1|155
+Sales|2020-04-01|1|129
+Sales|2005-08-01|1|130
+Sales|2009-03-01|1|155
+Sales|1996-03-01|1|149
+Sales|2020-06-01|1|125
+Sales|2010-02-01|1|126
+Sales|2013-12-01|1|170
+Sales|1996-09-01|1|135
+Sales|2016-10-01|1|149
+Sales|2021-07-01|1|137
+Sales|2009-05-01|1|143
+Sales|2010-03-01|1|152
+Sales|2002-08-01|1|157
+Sales|2017-08-01|1|139
+Sales|2004-07-01|1|147
+Sales|2012-02-01|1|132
+Sales|2022-10-01|1|134
+Sales|2007-06-01|1|145
+Sales|2016-03-01|1|126
+Sales|1995-11-01|1|137
+Sales|2011-06-01|1|131
+Sales|2007-05-01|1|130
+Sales|2004-02-01|1|126
+Sales|2010-11-01|1|127
+Sales|2014-07-01|1|149
+Sales|2007-01-01|1|158
+Sales|2007-12-01|1|165
+Sales|2011-07-01|1|153
+Sales|2016-07-01|1|128
+Sales|1997-05-01|1|131
+Sales|1996-04-01|1|146
+Sales|2007-10-01|1|149
+Sales|2003-07-01|1|150
+Sales|2017-12-01|1|157
+Sales|1997-04-01|1|149
+Sales|2021-01-01|1|142
+Sales|2011-05-01|1|159
+Sales|2003-03-01|1|141
+Sales|2013-05-01|1|147
+Sales|2013-08-01|1|145
+Sales|2001-01-01|1|115
+Sales|1999-12-01|1|125
+Sales|2013-01-01|1|176
+Support|1999-12-01|3|136
+Support|2003-02-01|3|116
+Support|2003-07-01|3|146
+Support|2015-07-01|3|129
+Support|1996-04-01|3|162
+Support|2010-03-01|3|153
+Support|2020-02-01|3|136
+Support|1996-09-01|3|122
+Support|2010-02-01|3|142
+Support|1997-04-01|3|147
+Support|1996-11-01|3|132
+Support|2019-02-01|3|141
+Support|1998-12-01|3|148
+Support|2011-06-01|3|144
+Support|2021-01-01|3|173
+Support|2021-02-01|3|166
+Support|2008-10-01|3|141
+Support|2025-05-01|3|170
+Support|2003-05-01|3|131
+Support|2016-04-01|3|143
+Support|2015-12-01|3|136
+Support|1999-05-01|3|140
+Support|2012-12-01|3|156
+Support|2012-05-01|3|148
+Support|2009-03-01|3|126
+Support|2022-05-01|3|147
+Support|2010-05-01|3|162
+Support|2015-10-01|3|143
+Support|2008-05-01|3|160
+Support|2012-02-01|3|150
+Support|2001-10-01|3|126
+Support|1998-06-01|3|141
+Support|2005-12-01|3|148
+Support|2007-09-01|3|142
+Support|2000-12-01|3|140
+Support|2015-06-01|3|140
+Support|2004-01-01|3|160
+Support|2011-11-01|3|135
+Support|2004-11-01|3|147
+Support|2014-05-01|3|133
+Support|1997-06-01|3|135
+Support|2014-06-01|3|135
+Support|2003-06-01|3|141
+Support|2012-07-01|3|162
+Support|2018-09-01|3|148
+Support|2023-11-01|3|157
+Support|2020-01-01|3|152
+Support|2006-08-01|3|158
+Support|2020-05-01|3|147
+Support|2001-09-01|3|127
+Support|2000-02-01|3|133
+Support|2000-03-01|3|146
+Support|1995-10-01|3|159
+Support|2024-08-01|3|125
+Support|2008-03-01|3|138
+Support|2005-01-01|3|149
+Support|2016-10-01|3|155
+Support|2000-11-01|3|120
+Support|2017-12-01|3|140
+Support|2024-06-01|3|155
+Support|2000-07-01|3|125
+Support|2004-12-01|3|129
+Support|2017-01-01|3|148
+Support|2018-06-01|3|137
+Support|2004-06-01|3|123
+Support|2023-04-01|3|160
+Support|1996-08-01|3|149
+Support|2022-08-01|3|152
+Support|2004-09-01|3|139
+Support|2009-04-01|3|135
+Support|2003-04-01|3|161
+Support|1998-10-01|3|156
+Support|2025-04-01|3|153
+Support|2002-03-01|3|142
+Support|2001-06-01|3|155
+Support|2016-12-01|3|152
+Support|1999-01-01|3|187
+Support|2022-03-01|3|144
+Support|2018-02-01|3|137
+Support|2002-10-01|3|148
+Support|2004-05-01|3|156
+Support|2025-08-01|3|13
+Support|2007-11-01|3|139
+Support|2021-11-01|3|136
+Support|2001-08-01|3|149
+Support|2024-11-01|3|145
+Support|2017-11-01|3|123
+Support|2007-05-01|3|149
+Support|2004-04-01|3|153
+Support|2020-12-01|3|142
+Support|2017-09-01|3|147
+Support|2013-12-01|3|142
+Support|1997-03-01|3|142
+Support|2010-04-01|3|167
+Support|2012-10-01|3|124
+Support|2006-09-01|3|120
+Support|1995-12-01|3|148
+Support|2008-02-01|3|164
+Support|1995-09-01|3|151
+Support|2023-06-01|3|134
+Support|2018-05-01|3|143
+Support|2014-10-01|3|155
+Support|2021-10-01|3|150
+Support|2020-11-01|3|168
+Support|2012-01-01|3|149
+Support|2018-01-01|3|151
+Support|1999-06-01|3|140
+Support|2012-11-01|3|136
+Support|2002-11-01|3|140
+Support|2004-02-01|3|153
+Support|2009-06-01|3|142
+Support|2023-09-01|3|134
+Support|2011-03-01|3|149
+Support|2015-02-01|3|129
+Support|1999-07-01|3|162
+Support|2014-02-01|3|132
+Support|2021-05-01|3|143
+Support|2025-06-01|3|131
+Support|2014-07-01|3|138
+Support|2023-08-01|3|143
+Support|2024-04-01|3|135
+Support|2009-08-01|3|132
+Support|2017-02-01|3|123
+Support|2003-12-01|3|132
+Support|2024-03-01|3|122
+Support|2024-07-01|3|149
+Support|2002-09-01|3|143
+Support|2008-06-01|3|133
+Support|2008-01-01|3|145
+Support|1996-12-01|3|153
+Support|2019-06-01|3|145
+Support|2002-12-01|3|144
+Support|2013-01-01|3|152
+Support|2015-11-01|3|133
+Support|2020-06-01|3|137
+Support|2016-01-01|3|152
+Support|2011-04-01|3|126
+Support|2000-10-01|3|144
+Support|2022-02-01|3|125
+Support|1997-12-01|3|137
+Support|2010-11-01|3|134
+Support|1998-08-01|3|146
+Support|2023-07-01|3|149
+Support|2010-01-01|3|128
+Support|2006-03-01|3|142
+Support|2019-01-01|3|153
+Support|1996-07-01|3|159
+Support|2011-02-01|3|123
+Support|1997-08-01|3|147
+Support|2024-01-01|3|144
+Support|1999-11-01|3|152
+Support|2004-10-01|3|146
+Support|2007-02-01|3|145
+Support|1998-09-01|3|131
+Support|2024-10-01|3|121
+Support|2017-06-01|3|135
+Support|2021-09-01|3|135
+Support|2001-03-01|3|130
+Support|1998-04-01|3|130
+Support|2001-01-01|3|131
+Support|2003-08-01|3|129
+Support|2016-05-01|3|146
+Support|2023-01-01|3|158
+Support|2001-05-01|3|137
+Support|2014-03-01|3|149
+Support|2002-01-01|3|125
+Support|1998-07-01|3|162
+Support|2021-12-01|3|143
+Support|2006-12-01|3|158
+Support|2009-10-01|3|135
+Support|2004-07-01|3|149
+Support|2009-05-01|3|142
+Support|2020-03-01|3|116
+Support|2002-05-01|3|150
+Support|2001-12-01|3|138
+Support|1999-04-01|3|129
+Support|2018-03-01|3|137
+Support|2000-04-01|3|135
+Support|1997-07-01|3|130
+Support|1996-05-01|3|136
+Support|2011-07-01|3|153
+Support|2010-10-01|3|152
+Support|2014-09-01|3|135
+Support|2018-07-01|3|139
+Support|2002-02-01|3|131
+Support|2006-06-01|3|132
+Support|2009-01-01|3|136
+Support|2006-10-01|3|155
+Support|1998-11-01|3|133
+Support|2008-12-01|3|139
+Support|1996-02-01|3|153
+Support|2011-10-01|3|140
+Support|2013-03-01|3|144
+Support|2010-08-01|3|147
+Support|2012-04-01|3|133
+Support|1997-01-01|3|151
+Support|2003-09-01|3|140
+Support|2003-03-01|3|155
+Support|2022-11-01|3|141
+Support|2011-01-01|3|160
+Support|2025-07-01|3|132
+Support|2013-10-01|3|122
+Support|2014-04-01|3|123
+Support|2006-02-01|3|157
+Support|2019-09-01|3|148
+Support|2018-11-01|3|120
+Support|2004-03-01|3|159
+Support|2010-09-01|3|147
+Support|2011-12-01|3|158
+Support|2011-05-01|3|153
+Support|2025-02-01|3|120
+Support|2006-01-01|3|142
+Support|2013-11-01|3|144
+Support|2001-02-01|3|131
+Support|2001-11-01|3|126
+Support|2005-09-01|3|145
+Support|2020-09-01|3|148
+Support|1997-09-01|3|129
+Support|1996-06-01|3|155
+Support|2005-06-01|3|160
+Support|2008-09-01|3|148
+Support|2006-07-01|3|145
+Support|2008-04-01|3|151
+Support|2015-04-01|3|130
+Support|2013-04-01|3|146
+Support|2016-09-01|3|136
+Support|2018-08-01|3|137
+Support|1999-10-01|3|138
+Support|2021-04-01|3|163
+Support|1998-02-01|3|133
+Support|2003-01-01|3|154
+Support|2016-08-01|3|132
+Support|2024-02-01|3|130
+Support|2007-06-01|3|123
+Support|1999-02-01|3|142
+Support|2001-04-01|3|161
+Support|2012-08-01|3|123
+Support|2006-04-01|3|149
+Support|1999-09-01|3|133
+Support|2013-05-01|3|145
+Support|2018-04-01|3|144
+Support|1997-10-01|3|140
+Support|2013-09-01|3|148
+Support|2021-08-01|3|152
+Support|2013-07-01|3|141
+Support|2007-03-01|3|162
+Support|2009-02-01|3|145
+Support|2014-01-01|3|142
+Support|2020-10-01|3|145
+Support|2020-08-01|3|162
+Support|2013-06-01|3|147
+Support|2018-10-01|3|156
+Support|2008-11-01|3|126
+Support|2005-08-01|3|146
+Support|2002-07-01|3|130
+Support|2007-12-01|3|151
+Support|2021-03-01|3|141
+Support|1996-10-01|3|136
+Support|2022-12-01|3|138
+Support|2017-04-01|3|144
+Support|2019-04-01|3|142
+Support|2007-04-01|3|156
+Support|1997-05-01|3|163
+Support|2007-08-01|3|115
+Support|2011-09-01|3|139
+Support|2017-05-01|3|148
+Support|2017-07-01|3|131
+Support|2016-03-01|3|161
+Support|2000-09-01|3|129
+Support|2021-06-01|3|134
+Support|2009-09-01|3|135
+Support|2023-12-01|3|128
+Support|2023-10-01|3|141
+Support|2015-03-01|3|158
+Support|1998-05-01|3|140
+Support|2008-08-01|3|160
+Support|1997-11-01|3|143
+Support|2007-01-01|3|144
+Support|2007-07-01|3|150
+Support|2023-05-01|3|171
+Support|2024-12-01|3|154
+Support|2011-08-01|3|154
+Support|2021-07-01|3|146
+Support|2009-12-01|3|155
+Support|2005-11-01|3|138
+Support|2019-07-01|3|146
+Support|2019-03-01|3|131
+Support|2019-08-01|3|145
+Support|2005-05-01|3|146
+Support|2019-11-01|3|161
+Support|2000-05-01|3|141
+Support|2016-07-01|3|170
+Support|2024-09-01|3|162
+Support|2019-12-01|3|138
+Support|2016-06-01|3|126
+Support|2020-07-01|3|154
+Support|2022-10-01|3|147
+Support|2022-01-01|3|131
+Support|2007-10-01|3|124
+Support|2005-07-01|3|141
+Support|2000-01-01|3|144
+Support|2010-06-01|3|136
+Support|2012-06-01|3|115
+Support|2003-11-01|3|146
+Support|1998-03-01|3|147
+Support|2013-02-01|3|135
+Support|2001-07-01|3|145
+Support|2005-03-01|3|143
+Support|2017-10-01|3|137
+Support|1996-01-01|3|141
+Support|2002-04-01|3|129
+Support|2017-03-01|3|144
+Support|2012-09-01|3|122
+Support|1995-11-01|3|137
+Support|2019-10-01|3|140
+Support|2019-05-01|3|139
+Support|2002-08-01|3|142
+Support|2014-11-01|3|151
+Support|2023-02-01|3|105
+Support|2005-10-01|3|153
+Support|2015-08-01|3|150
+Support|2016-11-01|3|122
+Support|2015-01-01|3|155
+Support|2009-11-01|3|133
+Support|2018-12-01|3|147
+Support|2022-06-01|3|143
+Support|1997-02-01|3|125
+Support|2025-01-01|3|160
+Support|2004-08-01|3|149
+Support|2024-05-01|3|138
+Support|2017-08-01|3|132
+Support|2023-03-01|3|155
+Support|2013-08-01|3|140
+Support|2020-04-01|3|151
+Support|2025-03-01|3|168
+Support|2022-09-01|3|159
+Support|2014-08-01|3|159
+Support|2000-06-01|3|125
+Support|1998-01-01|3|162
+Support|2009-07-01|3|150
+Support|2010-12-01|3|135
+Support|2016-02-01|3|144
+Support|2000-08-01|3|154
+Support|1999-03-01|3|153
+Support|2015-09-01|3|145
+Support|2012-03-01|3|129
+Support|2008-07-01|3|140
+Support|1999-08-01|3|134
+Support|2010-07-01|3|140
+Support|2005-02-01|3|101
+Support|2006-11-01|3|138
+Support|2006-05-01|3|136
+Support|2022-04-01|3|151
+Support|2002-06-01|3|134
+Support|1996-03-01|3|174
+Support|2015-05-01|3|152
+Support|2014-12-01|3|128
+Support|2003-10-01|3|148
+Support|2005-04-01|3|138
+Support|2022-07-01|3|157
+Support|1995-08-01|3|126
